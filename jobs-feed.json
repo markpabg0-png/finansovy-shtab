@@ -1,11 +1,31 @@
 {
-  "updatedAt": "2026-11-28T21:02:09.521677+00:00",
+  "updatedAt": "2026-11-29T01:30:39.987655+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-5448a1f7cb3457",
+      "title": "Создание статьи о компании FILIKO в Википедии",
+      "url": "https://freelancehunt.com/project/stvorennya-statti-pro-kompaniyu-filiko/1667148.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-28T22:08:30+00:00",
+      "summary": "Ищу специалиста с опытом создания и редактирования статей в украинской Википедии. Компания FILIKO — производство и аренда фотобудок, интерактивных фото- и видеоаттракционов для мероприятий. Сайт: https://filiko.com.ua Необходимо: • Провести аудит энциклопедической значимости компании. • Проанализировать...",
+      "budget": 0,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ed7c7d035c1892",
+      "title": "Обработка 6 119 фото автозапчастей через ИИ (замена фона) + готовый Excel-прайс для Хорошоп «под клю - 4000UAH",
+      "url": "https://freelancehunt.com/project/obrabotka-119-foto-avtozapchastey-cherez/1667144.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-28T21:15:56+00:00",
+      "summary": "Здравствуйте! Нужен специалист, который «под ключ» заменит фон на фотографиях автозапчастей с помощью нейросети и вернет готовый архив с фото и обновленный Excel-файл для импорта на сайт (платформа Хорошоп).Исходные данные: Объем: 6 119 фотографий (для 2 633 товарных позиций). Есть таблица Excel, где...",
+      "budget": 4000,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-8c52bb2476e07a",
       "title": "Создать универсальный сайт для товаров",
@@ -37,26 +57,6 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-41f24e4a3d15ce",
-      "title": "Верстка интернет-магазина на Wix Studio по готовому дизайну (премиум-бренд шоколада, США)",
-      "url": "https://freelancehunt.com/project/verstka-internet-magazinu-na-wix-studio-za/1666986.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T16:12:19+00:00",
-      "summary": "Ищем опытного разработчика Wix Studio для сборки сайта премиального бренда шоколада, который выходит на рынок США. Дизайн делаем мы, от вас — верстка в Wix Studio по нашему макету в Figma.Что нужно сделать: Собрать сайт в Wix Studio по макету Настроить и стилизовать Wix Stores: страницы товаров, корзина,...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3881814de6d397",
-      "title": "Внедрение микроразметки на сайт Wix",
-      "url": "https://freelancehunt.com/project/vprovadzhennya-mikrorozmitki-na-sayt-wix/1666978.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T15:19:35+00:00",
-      "summary": "Нужен специалист с опытом работы на платформе Wix для добавления микроразметки JSON-LD на сайт интернет-магазина. Краткое ТЗ: Добавить разметку хлебных крошек для страниц категорий и товаров. На страницу контактов добавить JSON-LD На главной странице обновить существующий объект LocalBusiness и связать...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-68200a7946af3b",
       "title": "Крауд-ссылки (форумы, блоги) для аниме-портала",
       "url": "https://www.fl.ru/projects/5530790/kraud-ssyilki-forumyi-blogi-dlya-anime-portala.html",
@@ -73,26 +73,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-27T14:48:13+00:00",
       "summary": "Ищу разработчика с опытом запуска Telegram Mini Apps для проекта. Это городская афиша Самарканда на русском и узбекском языках. Посетители смогут выбирать, куда пойти, а организаторы - самостоятельно размещать и обновлять мероприятия. Есть подробное ТЗ и визуальный пример интерфейса. Что нужно разработать - Мини-приложение для посетителей. Лента мероприятий, календарь, подборки «Сегодня», «Завтра» и «Выходные», поиск",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-2b5d0cd90a1e9e",
-      "title": "Автоматизация переписок в Direct (Instagram / Facebook)",
-      "url": "https://freelancehunt.com/project/avtomatiztsiya-perepisok-direct-instagram/1666964.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T14:42:11+00:00",
-      "summary": "Суть задания:Сейчас клиенты приходят с таргетированной рекламы в Direct, где менеджеры ведут их по готовому скрипту продаж. Нужно автоматизировать этот процесс с помощью ИИ-ассистента, чтобы бот вел диалог вместо менеджера, а живой сотрудник подключался только на ключевых этапах или в нестандартных ситуациях.Что...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-2b5b493be11b20",
-      "title": "WebGL / Three.js разработчик (GLSL-шейдеры: толстое стекло + спиральный поток)",
-      "url": "https://freelancehunt.com/project/webgl-three-js-razrabotchik-glsl-sheyderyi-tolstoe/1666962.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T14:40:50+00:00",
-      "summary": "Описание задачи:Нужно сделать интерактивную 3D-сцену премиального уровня для сайта коллекционного стола в форме водоворота (монолитный оптический акрил).Что есть на старте:Наш 3D-дизайнер готовит оптимизированную статичную модель (.glb),разделенную на 3 части:статичная верхняя столешница,динамическая...",
       "budget": 0,
       "beginnerFriendly": false
     },
