@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:19:20.651691+00:00",
+  "updatedAt": "2026-11-29T17:04:18.151559+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -75,16 +75,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-11-28T10:06:30+00:00",
       "summary": "Разработка универсального товарного сайта для тестирования и продажи товаров Описание задания Необходимо разработать универсальный сайт для продажи и тестирования различных товаров с помощью рекламы в Google Ads, Facebook, Instagram и TikTok. На данном этапе мы не привязаны к конкретной товарной нише,...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ee16e0acf641e9",
-      "title": "Бот карманный вариант",
-      "url": "https://freelancehunt.com/project/bot-pocket-option/1667030.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T22:33:06+00:00",
-      "summary": "Проект: Телеграм-бот для торговых сигналов OTC Pocket Option Платформа: Телеграм Брокер: Pocket Option Язык: Английский (с возможностью добавления русского) 1. Обзор проекта Я ищу опытного разработчика для создания телеграм-бота, который анализирует валютные пары OTC Pocket Option и генерирует...",
       "budget": 0,
       "beginnerFriendly": false
     }
