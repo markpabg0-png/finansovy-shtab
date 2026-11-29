@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:04:18.151559+00:00",
+  "updatedAt": "2026-11-29T21:04:05.005450+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,26 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-673c8c081f1f8b",
+      "title": "PHP-разработчик (October CMS / Laravel) для технического обновления и ребрендинга сайта",
+      "url": "https://freelancehunt.com/project/php-rozrobnik-october-cms-laravel-dlya/1667222.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T19:33:26+00:00",
+      "summary": "Необходимо провести технический ребрендинг сайта: заменить все видимые пользователю упоминания старого бренда (латиницей и кириллицей) в шаблонах, переводах, метатегах и микроразметке без изменения технических путей темы и плагинов. Также необходимо выполнить безопасную массовую замену в базе данных...",
+      "budget": 0,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-5dffc0598dd18b",
+      "title": "Сайт: https://www.soddavid.com/ Тематика проекта — персональные духовные послания и интерпретации на",
+      "url": "https://freelancehunt.com/project/sayt-https-www-soddavid-com-tematika-proekta-personalnyie/1667213.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T18:04:38+00:00",
+      "summary": "Планируем запуск русскоязычной версии действующего израильского интернет-проекта. Сайт: https://www.soddavid.com/ Тематика проекта — персональные духовные послания и интерпретации на основе Псалмов царя Давида. Необходимые работы: Технический аудит существующего сайта. Анализ возможности создания русскоязычной...",
+      "budget": 0,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-bb2b328596228c",
       "title": "LMS платформа для нішевого навчання",
