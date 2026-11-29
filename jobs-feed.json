@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:06:15.536664+00:00",
+  "updatedAt": "2026-11-29T13:19:20.651691+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,46 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-bb2b328596228c",
+      "title": "LMS платформа для нішевого навчання",
+      "url": "https://freelancehunt.com/project/lms-platforma-dlya-nishevogo-navchannya/1667184.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T12:20:26+00:00",
+      "summary": "Необходимо разработать современную адаптивную образовательную веб-платформу, которая будет сочетать корпоративный сайт академии и полноценную LMS-систему для онлайн-обучения специалистов горно-металлургической отрасли. Платформа должна включать профессиональный индивидуальный дизайн, каталог учебных...",
+      "budget": 0,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-c6c8fb9293f6c1",
+      "title": "Данные с Гугл Аналитикса - 20000UAH",
+      "url": "https://freelancehunt.com/project/dannyie-gugl-analitiksa/1667183.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T12:08:42+00:00",
+      "summary": "Куплю данные с Гугл Аналитикса о посещениях сайта. Для обучения скрипта мне нужны данные о реальных визитах на сайты. Подойдут сайты любой тематики, региона. Интересны сайты с небольшой посещаемостью, примерно 10-50-100 визитов в сутки, за последний месяц. Нужно только домен и данные по кол-ву визитов...",
+      "budget": 20000,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-784e709321cba5",
+      "title": "Ищу специалиста для долгосрочного сотрудничества - 700UAH",
+      "url": "https://freelancehunt.com/project/ischu-spetsialista-dlya-dolgosrochnogo-sotrudnichestva/1667176.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T10:12:41+00:00",
+      "summary": "Сначала нужно сделать небольшой сайт на немецком языке на WordPress: услуги, фото работ, контакты и форма заявки. Подойдёт готовый шаблон. Нужно перенести домен с Wix и запустить сайт до 7 января 2027 года. Домен и хостинг оформляем на меня. После запуска нужно регулярно обслуживать сайт, обновлять...",
+      "budget": 700,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-a5858365dbc6e5",
+      "title": "Программист для быстрых тестов лендингов",
+      "url": "https://freelancehunt.com/project/programmist-dlya-byistryih-testov-lendingov/1667173.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-29T09:22:26+00:00",
+      "summary": "Нужны одностраничные сайты, для теста . Шаблоны наши, на нашем домине и хостинге. Просто менять товар , креативы и текст. Один сайт у нас на один товар, второй тоже одностраничный но на несколько товаров. Главное простота и скорость . Так же подлкючать их телеграм боту и срм . Креативы , шаблоны, тексты...",
+      "budget": 0,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-5448a1f7cb3457",
       "title": "Создание статьи о компании FILIKO в Википедии",
@@ -47,16 +87,6 @@
       "summary": "Проект: Телеграм-бот для торговых сигналов OTC Pocket Option Платформа: Телеграм Брокер: Pocket Option Язык: Английский (с возможностью добавления русского) 1. Обзор проекта Я ищу опытного разработчика для создания телеграм-бота, который анализирует валютные пары OTC Pocket Option и генерирует...",
       "budget": 0,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-37409327119ad1",
-      "title": "Создание сайта",
-      "url": "https://freelancehunt.com/project/stvorennya-saytu/1667011.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-27T18:13:08+00:00",
-      "summary": "Интернет-магазин саженцев Prime Garden. Платформа WordPress + WooCommerce. Многостраничный сайт. Фильтры, категории, поиск, корзина, оформление заказа. Интеграция Новой почты и платежных систем. Адаптация под мобильные устройства. SEO-оптимизация и подготовка к Google Ads. Возможность самостоятельно...",
-      "budget": 0,
-      "beginnerFriendly": true
     }
   ]
 }
