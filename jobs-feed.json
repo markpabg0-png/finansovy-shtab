@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:04:05.005450+00:00",
+  "updatedAt": "2026-11-30T01:40:26.958797+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,16 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-400532ae36d45f",
+      "title": "Верстка и натяжка сайта на Wordpress",
+      "url": "https://freelancehunt.com/project/verstka-natyazhka-sayta-na-wordpress/1615826.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-30T00:34:00+00:00",
+      "summary": "Верстка и натяжка сайта на WordPress. Нужен разработчик для верстки и натяжки сайта по готовому дизайну из Figma. Сайт многостраничный, двухъязычный (RU/EN), с адаптацией под все устройства. Без конструкторов (Elementor, WPBakery и т.п.) чистая или кастомная тема. Контент должен редактироваться через...",
+      "budget": 0,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-673c8c081f1f8b",
       "title": "PHP-разработчик (October CMS / Laravel) для технического обновления и ребрендинга сайта",
@@ -86,16 +96,6 @@
       "publishedAt": "2026-11-28T21:15:56+00:00",
       "summary": "Здравствуйте! Нужен специалист, который «под ключ» заменит фон на фотографиях автозапчастей с помощью нейросети и вернет готовый архив с фото и обновленный Excel-файл для импорта на сайт (платформа Хорошоп).Исходные данные: Объем: 6 119 фотографий (для 2 633 товарных позиций). Есть таблица Excel, где...",
       "budget": 4000,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8c52bb2476e07a",
-      "title": "Создать универсальный сайт для товаров",
-      "url": "https://freelancehunt.com/project/stvoriti-universalniy-sayt-dlya-tovariki/1667060.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-28T10:06:30+00:00",
-      "summary": "Разработка универсального товарного сайта для тестирования и продажи товаров Описание задания Необходимо разработать универсальный сайт для продажи и тестирования различных товаров с помощью рекламы в Google Ads, Facebook, Instagram и TikTok. На данном этапе мы не привязаны к конкретной товарной нише,...",
-      "budget": 0,
       "beginnerFriendly": false
     }
   ]
