@@ -1,11 +1,41 @@
 {
-  "updatedAt": "2026-11-30T13:40:12.973698+00:00",
+  "updatedAt": "2026-11-30T17:20:06.003286+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-1147eee4d02ca2",
+      "title": "Таргетолог для интернет-магазина икры - 15000UAH",
+      "url": "https://freelancehunt.com/project/targetolog-dlya-internet-magazina-ikryi/1667388.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-30T16:51:22+00:00",
+      "summary": "Таргетолог для интернет-магазина икры (Facebook/Instagram) Ищу таргетолога для запуска и дальнейшего масштабирования имитированной икры. ГЭО – Украина. Продажа через свой интернет-магазин. Основные задачи: • анализ конкурентов и целевой аудитории. • Запуск и тестирование рекламных кампаний в Facebook...",
+      "budget": 15000,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-1075eb3ca064b5",
+      "title": "Нужен специалист по Joomla для обновления сайта и PHP - 5000UAH",
+      "url": "https://freelancehunt.com/project/potriben-spetsialist-joomla-dlya-onovlennya/1667356.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-30T15:09:21+00:00",
+      "summary": "Ищу опытного веб-разработчика, который специализируется на CMS Joomla и имеет практический опыт миграции устаревших сайтов на современные версии PHP и Joomla. Текущее состояние сайта: * CMS: Joomla 3.10.12. * PHP: 5.6.40. * Хостинг: Mirohost. * Сайт работает, но использует устаревшее программное обеспечение...",
+      "budget": 5000,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a434b19731bfef",
+      "title": "Пайпспарк - 5000UAH",
+      "url": "https://freelancehunt.com/project/pipespark/1667355.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-11-30T15:01:01+00:00",
+      "summary": "Нужен лендинг для лидген-агентства. Продаем услуги по B2B-аутричу для сервисных компаний. На странице должны быть наши услуги и возможность записаться на звонок с нами.",
+      "budget": 5000,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-c92f917aed69ba",
       "title": "Написать 2 текста для блога сайта - 3060UAH",
@@ -107,36 +137,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-bb2b328596228c",
-      "title": "LMS платформа для нішевого навчання",
-      "url": "https://freelancehunt.com/project/lms-platforma-dlya-nishevogo-navchannya/1667184.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-29T12:20:26+00:00",
-      "summary": "Необходимо разработать современную адаптивную образовательную веб-платформу, которая будет сочетать корпоративный сайт академии и полноценную LMS-систему для онлайн-обучения специалистов горно-металлургической отрасли. Платформа должна включать профессиональный индивидуальный дизайн, каталог учебных...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-784e709321cba5",
-      "title": "Ищу специалиста для долгосрочного сотрудничества",
-      "url": "https://freelancehunt.com/project/ischu-spetsialista-dlya-dolgosrochnogo-sotrudnichestva/1667176.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-29T10:12:41+00:00",
-      "summary": "Сначала нужно сделать небольшой сайт на немецком языке на WordPress: услуги, фото работ, контакты и форма заявки. Подойдёт готовый шаблон. Нужно перенести домен с Wix и запустить сайт до 7 января 2027 года. Домен и хостинг оформляем на меня. После запуска нужно регулярно обслуживать сайт, обновлять...",
-      "budget": 0,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-a5858365dbc6e5",
-      "title": "Программист для быстрых тестов лендингов",
-      "url": "https://freelancehunt.com/project/programmist-dlya-byistryih-testov-lendingov/1667173.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-29T09:22:26+00:00",
-      "summary": "Нужны одностраничные сайты, для теста . Шаблоны наши, на нашем домине и хостинге. Просто менять товар , креативы и текст. Один сайт у нас на один товар, второй тоже одностраничный но на несколько товаров. Главное простота и скорость . Так же подлкючать их телеграм боту и срм . Креативы , шаблоны, тексты...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-b28a6c8daace0b",
       "title": "① Доработка ПО: смена условия начисления бонуса (просмотр → клик) (Бюджет: 10 000 ₽)",
       "url": "https://www.fl.ru/projects/5530897/-dorabotka-po-smena-usloviya-nachisleniya-bonusa-prosmotr--klik.html",
@@ -144,26 +144,6 @@
       "publishedAt": "2026-11-29T07:00:39+00:00",
       "summary": "Здравствуйте! Ищу разработчика для доработки собственного программного обеспечения. О ПРОЕКТЕ Есть готовое приложение [укажите платформу: Windows / Android / веб-приложение /...",
       "budget": 10000,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-5448a1f7cb3457",
-      "title": "Создание статьи о компании FILIKO в Википедии",
-      "url": "https://freelancehunt.com/project/stvorennya-statti-pro-kompaniyu-filiko/1667148.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-28T22:08:30+00:00",
-      "summary": "Ищу специалиста с опытом создания и редактирования статей в украинской Википедии. Компания FILIKO — производство и аренда фотобудок, интерактивных фото- и видеоаттракционов для мероприятий. Сайт: https://filiko.com.ua Необходимо: • Провести аудит энциклопедической значимости компании. • Проанализировать...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ed7c7d035c1892",
-      "title": "Обработка 6 119 фото автозапчастей через ИИ (замена фона) + готовый Excel-прайс для Хорошоп «под клю - 4000UAH",
-      "url": "https://freelancehunt.com/project/obrabotka-119-foto-avtozapchastey-cherez/1667144.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-28T21:15:56+00:00",
-      "summary": "Здравствуйте! Нужен специалист, который «под ключ» заменит фон на фотографиях автозапчастей с помощью нейросети и вернет готовый архив с фото и обновленный Excel-файл для импорта на сайт (платформа Хорошоп).Исходные данные: Объем: 6 119 фотографий (для 2 633 товарных позиций). Есть таблица Excel, где...",
-      "budget": 4000,
       "beginnerFriendly": false
     },
     {
@@ -273,16 +253,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-20T06:10:37+00:00",
       "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
-      "budget": 0,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-dc0c5cc297561f",
-      "title": "Логист-Бот WBLogistics",
-      "url": "https://www.fl.ru/projects/5529812/logist-bot-wblogistics.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-19T07:52:00+00:00",
-      "summary": "Ознакомится можно в прикрепленном файле",
       "budget": 0,
       "beginnerFriendly": false
     }
