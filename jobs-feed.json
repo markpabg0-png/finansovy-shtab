@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:11:06.125052+00:00",
+  "updatedAt": "2026-12-01T06:36:00.639376+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,17 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-34796f7d753bc1",
+      "title": "Три простых одностраничных сайта-визитки на три разные тематики",
+      "url": "https://freelancehunt.com/project/tri-prosti-odnostorinkovi-sayti-vizitki-na-tri/1667453.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T04:39:16+00:00",
+      "summary": "Добрый день! Мне нужно создать три простые одностраничные сайты-визитки на три разные тематики. Основные требования: Три языка: английский, немецкий и французский. Фотографии и описание услуг, без видео. Кнопка связи через WhatsApp и ссылки на социальные сети. Адаптация под мобильные телефоны. Возможность...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-20bd26bbcc99ed",
       "title": "Перенос сайта (Django + React, видеомодуль) на новый VPS + подбор тарифа",
@@ -73,17 +84,6 @@
       "budget": 5000,
       "currency": "UAH",
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-c92f917aed69ba",
-      "title": "Написать 2 текста для блога сайта - 3060UAH",
-      "url": "https://freelancehunt.com/project/napisati-teksti-dlya-blogu-sayta/1667313.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T12:08:45+00:00",
-      "summary": "Необходимо написать три текста по ТЗ: https://docs.google.com/spreadsheets/d/1oGX-tviLL15o3Jel38mTemgAfGg_gyhF0i72JlzhaNo/edit?gid=392061833#gid=392061833",
-      "budget": 3060,
-      "currency": "UAH",
-      "beginnerFriendly": false
     }
   ]
 }
