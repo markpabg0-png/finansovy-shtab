@@ -1,0 +1,85 @@
+:root {
+  color-scheme: dark;
+  --bg: #18191c;
+  --surface: #242529;
+  --line: #414247;
+  --ink: #faf9f7;
+  --muted: #b6b5b8;
+  --red: #c91d3b;
+  --active: #ff5269;
+  --measure: 42rem;
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+* {box-sizing:border-box}
+body {margin:0;min-height:100vh;min-height:100dvh;padding-bottom:calc(94px + env(safe-area-inset-bottom))}
+.hidden,[hidden] {display:none!important}
+#icon-set {position:absolute;width:0;height:0;overflow:hidden}
+.icon {width:24px;height:24px;display:inline-block;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.app-header {position:relative;display:grid;place-items:center;min-height:53px;padding:12px 54px;background:#151619;border-bottom:1px solid #222327}
+.app-header h1 {margin:0;font-size:19px;font-weight:650;letter-spacing:-.4px}
+.app-header button {position:absolute;right:max(15px,calc((100vw - var(--measure)) / 2));border-radius:50%;width:32px;height:32px;min-height:0;padding:0;display:grid;place-items:center}
+.app-header .icon {width:18px;height:18px}
+body > section {max-width:var(--measure);margin:auto;padding:21px 16px 8px}
+h2,h3,p {margin-top:0}
+h2,section>h3 {font-size:clamp(28px,6.8vw,36px);line-height:1.12;letter-spacing:-1.1px;margin:3px 0 17px}
+h3 {font-size:21px;line-height:1.2;letter-spacing:-.55px;margin-bottom:12px}
+button,input,select,textarea {font:inherit;color:inherit}
+button {border:1px solid #494a50;background:#303135;font-weight:600;min-height:44px;padding:9px 14px;border-radius:12px;cursor:pointer}
+button:active {filter:brightness(.88)}
+button:disabled {opacity:.5;cursor:default}
+:focus-visible {outline:2px solid #ff8193;outline-offset:3px}
+input,select,textarea {width:100%;min-width:0;background:#191a1d;border:1px solid var(--line);border-radius:10px;padding:12px;margin:6px 0 13px;font-size:16px}
+textarea {resize:vertical;line-height:1.55}
+label,.muted,.item small,.feed-meta {color:var(--muted)}
+label {font-size:.89rem}
+a {color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
+.balance-card,.section,.debt-chart,.debt-progress-card {background:var(--surface);border:1px solid #303136;border-radius:16px;padding:16px;margin:0 0 12px}
+.balance-card {padding:20px 19px 0;background:linear-gradient(115deg,#27282c,#222327);margin-bottom:16px}
+.balance-label {color:#c6c5c6;font-size:1rem}
+#cashBalance {display:block;font-variant-numeric:tabular-nums;font-size:clamp(36px,10.2vw,55px);font-weight:730;line-height:1.14;letter-spacing:-1.6px;margin:7px 0 18px;overflow-wrap:anywhere}
+.next-payment {width:100%;display:flex;align-items:center;text-align:left;gap:9px;padding:15px 0;border:0;border-top:1px solid #505156;background:transparent;border-radius:0;font-weight:500;min-height:63px;font-size:.94rem}
+.next-payment .icon {width:22px;height:22px}
+.next-value {margin-left:auto;text-align:right;font-size:.98rem}
+.next-value small {display:block;color:var(--muted);font-weight:400;font-size:.79rem}
+.actions {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
+.actions button {font-size:clamp(17px,4.7vw,22px);min-height:54px;border-color:#c8c8cb;background:transparent}
+.actions button:first-child,#p2pCommit {background:var(--red);border-color:var(--red);color:white}
+.activity {background:var(--surface);border-radius:14px;overflow:hidden}
+.empty {color:var(--muted);padding:17px 16px;margin:0}
+.activity details {margin:0 14px;border-bottom:1px solid var(--line)}
+.activity details:last-child {border:0}
+.activity summary {display:flex;align-items:center;gap:12px;min-height:59px;cursor:pointer;padding:9px 0;list-style:none}
+.activity summary::-webkit-details-marker {display:none}
+.activity summary .icon {width:21px;height:21px}
+.entry-name {flex:1;min-width:0;overflow-wrap:anywhere}
+.entry-sum {flex:none;font-size:.97rem;font-weight:650;font-variant-numeric:tabular-nums}
+.entry-detail {padding:0 0 13px 32px}
+.bottom-tabs {position:fixed;z-index:5;bottom:0;left:0;right:0;display:flex;justify-content:center;align-items:stretch;background:#1e1f22;border-top:1px solid #38393d;padding-bottom:env(safe-area-inset-bottom)}
+.bottom-tabs button {display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;background:none;border:0;border-radius:0;color:#d0cfd1;flex:0 1 calc(var(--measure) / 4);min-width:0;min-height:66px;padding:7px 1px 5px;font-weight:500;font-size:.73rem}
+.bottom-tabs [aria-current=page] {color:var(--active)}
+.bottom-tabs .icon {width:25px;height:25px}
+.small-actions,.tool-links {display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+.small-actions button,.tool-links button {font-size:.85rem}
+.tool-links {margin:0 0 16px}
+.item,.feed-job {padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.item:last-child,.feed-job:last-child {border:0}
+.total,.p2p-result {font-weight:700;font-size:1.8rem;letter-spacing:-.7px;margin:6px 0;overflow-wrap:anywhere}
+.feed-meta,.debt-chart-note {font-size:.83rem;margin:5px 0}
+.plan-head,.debt-chart-head,.debt-bar-label,.debt-progress-top,.debt-progress-figures {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.debt-progress-figures span {display:flex;flex-direction:column}
+.debt-track,.debt-progress-track {height:8px;background:var(--line);border-radius:12px;overflow:hidden;margin:9px 0 14px}
+.debt-fill,.debt-progress-fill {height:100%;background:var(--active)}
+.plan-late,.danger {border-color:#9c4a59}
+.plan-late .plan-head span,.danger {color:#ffb1bd}
+.plan-done {opacity:.72}
+.p2p-grid {display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.p2p-step {display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+#p2pCommit {width:100%}
+#p2pStatus:empty {display:none}
+#p2pStatus {margin:10px 0 0}
+#more dl {display:grid;grid-template-columns:1fr auto;gap:6px 10px}
+#more dd {margin:0;text-align:right}
+@media(min-width:650px){body>section{padding:30px 25px 12px}.balance-card{padding:25px 25px 0}.actions button{min-height:58px}}

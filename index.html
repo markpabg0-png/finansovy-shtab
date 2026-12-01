@@ -3,178 +3,19 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Финансовый штаб</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
-body{font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:-.15px}
-h1,h3,.total,.stat b,button{font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-h1{font-weight:800;letter-spacing:-.7px}
-h3{font-weight:750;letter-spacing:-.4px}
-.total{font-weight:800;letter-spacing:-1.2px}
-button{font-weight:700;letter-spacing:-.2px}
-input,select{font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-
-*{box-sizing:border-box}
-body{margin:0;background:#101827;color:#f4f6fb;font-family:Arial,sans-serif;padding:20px}
-header{display:flex;justify-content:space-between;align-items:center}
-h1{font-size:24px}
-.card{background:#203b61;padding:22px;border-radius:18px;margin:18px 0}
-.card small,.muted{color:#b9c9df}
-.total{font-size:32px;font-weight:bold;margin:12px 0}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{background:#1b293d;padding:16px;border-radius:14px}
-.stat small{color:#aab9cc}
-.stat b{display:block;font-size:19px;margin-top:8px}
-nav{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0}
-nav button{flex:1 1 28%;padding:11px 4px;font-size:12px;min-width:0}
-button{border:0;border-radius:11px;background:#31547e;color:white;padding:13px;font-weight:bold}
-input,select{width:100%;padding:13px;border:1px solid #40516a;border-radius:10px;background:#172438;color:white;margin:7px 0 13px;font-size:16px}
-.section{background:#1b293d;border-radius:14px;padding:15px;margin:10px 0}
-.hidden{display:none}
-.item{padding:13px 0;border-bottom:1px solid #34445b}
-.item:last-child{border:0}
-.actions{display:flex;gap:8px}
-.actions button{flex:1}
-.small-actions{display:flex;gap:7px;margin-top:9px}
-.small-actions button{flex:1;padding:9px;font-size:12px}
-button.danger{background:#713d4a}
-label{font-size:13px;color:#bdc9d9}
-
-/* NEON CYBER THEME */
-:root{color-scheme:dark;--bg:#080b16;--panel:#11182b;--panel2:#151f38;--line:#293858;--cyan:#35e7ff;--violet:#a66bff;--pink:#ff4fd8;--muted:#98a8c8}
-body{background:radial-gradient(ellipse at 15% 0%,#19204b 0%,transparent 42%),radial-gradient(ellipse at 95% 22%,#25123e 0%,transparent 36%),#080b16;color:#f4f6ff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:18px;max-width:760px;margin:0 auto}
-header{padding:8px 2px 18px;border-bottom:1px solid #26314e}
-h1{font-size:22px;letter-spacing:.3px;margin:8px 0}
-header b{color:var(--cyan);font-size:25px;text-shadow:0 0 16px #35e7ff88}
-h3{font-size:19px;letter-spacing:.2px;margin:22px 2px 13px}
-.card{position:relative;overflow:hidden;background:linear-gradient(135deg,#172344,#241641 75%,#142b45);border:1px solid #5862a5;border-radius:22px;padding:23px;margin:20px 0;box-shadow:0 12px 35px #0008,inset 0 1px #ffffff12}
-.card:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #35e7ff55;border-radius:50%;right:-65px;top:-70px;box-shadow:0 0 0 18px #35e7ff0b,0 0 0 38px #a66bff0a}
-.card small,.muted{color:#aebcda}
-.total{font-size:clamp(27px,7vw,36px);font-weight:800;letter-spacing:-.8px;margin:13px 0;color:#fff;text-shadow:0 0 18px #a66bff66}
-.stats{gap:11px}
-.stat,.section{background:linear-gradient(145deg,#151f36,#101729);border:1px solid #293858;border-radius:17px;box-shadow:0 7px 20px #0004}
-.stat{padding:16px;min-width:0}
-.stat small{color:#aab9d7;font-size:12px}
-.stat b{font-size:clamp(16px,4vw,20px);color:var(--cyan);overflow-wrap:anywhere}
-nav{gap:8px;margin:20px 0}
-button{background:linear-gradient(120deg,#5544a8,#286b9b);border:1px solid #7182d4;color:#fff;border-radius:12px;padding:13px 14px;font-weight:700;box-shadow:0 4px 14px #17113e88;transition:filter .15s,transform .15s}
-button:active{transform:scale(.98);filter:brightness(1.2)}
-nav button{background:#141d33;border:1px solid #34466d;color:#c9d6f2;min-height:42px}
-nav button:focus,nav button:hover{background:linear-gradient(110deg,#563c99,#155d77);border-color:var(--cyan);color:white}
-input,select{background:#0c1324;border:1px solid #354667;color:#f4f6ff;border-radius:12px;padding:14px;font-size:16px;outline:none}
-input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #35e7ff1c}
-label{color:#b9c8e6;font-weight:600}
-.section{padding:16px;margin:11px 0}
-.actions{gap:10px}
-.actions button:first-child{background:linear-gradient(120deg,#087f91,#1d9d9a);border-color:#44e6dc}
-.actions button:nth-child(2){background:linear-gradient(120deg,#8b347d,#bd456b);border-color:#f17bc4}
-.small-actions button{padding:10px;font-size:12px}
-button.danger{background:linear-gradient(120deg,#71334f,#a33d59);border-color:#bd6687}
-.item{border-bottom:1px solid #293858;line-height:1.55}
-.item small{color:#91a2c5}
-.hidden{display:none}
-@media(max-width:420px){body{padding:13px}.card{padding:19px}.stat{padding:13px}nav button{flex:1 1 29%;font-size:12px}.actions button{padding:12px 8px}}
-
-
-/* DEBT BREAKDOWN BARS */
-.debt-chart{background:linear-gradient(145deg,#151f36,#101729);border:1px solid #3b4b75;border-radius:17px;padding:17px;margin:12px 0 16px;box-shadow:0 8px 24px #0005}
-.debt-chart-head,.debt-bar-label{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.debt-chart-head b{font-size:16px;color:#f4f6ff}
-.debt-chart-head span,.debt-bar-label span{color:var(--cyan);font-weight:700;font-size:13px;text-align:right}
-.debt-chart-note{font-size:12px;margin:5px 0 17px}
-.debt-bar-row{margin:13px 0}
-.debt-bar-label b{font-size:13px;min-width:0;overflow-wrap:anywhere}
-.debt-track{height:9px;background:#27334f;border-radius:20px;overflow:hidden;margin-top:8px}
-.debt-fill{height:100%;min-width:3px;border-radius:20px;background:linear-gradient(90deg,#35e7ff,#a66bff);box-shadow:0 0 12px #35e7ff66}
-
-
-/* DEBT REPAYMENT PROGRESS */
-.debt-progress-card{background:linear-gradient(140deg,#172d46,#21183e);border:1px solid #4d65a0;border-radius:18px;padding:17px;margin:12px 0 16px;box-shadow:0 8px 24px #0005}
-.debt-progress-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.debt-progress-top b{font-size:16px}
-.debt-progress-top strong{font-size:28px;color:var(--cyan);text-shadow:0 0 14px #35e7ff66}
-.debt-progress-track{height:13px;background:#293653;border-radius:20px;overflow:hidden;margin:15px 0}
-.debt-progress-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#35e7ff,#a66bff,#ff4fd8);box-shadow:0 0 15px #35e7ff77;transition:width .3s ease}
-.debt-progress-figures{display:flex;justify-content:space-between;gap:12px}
-.debt-progress-figures span{display:flex;flex-direction:column;gap:4px}
-.debt-progress-figures span:last-child{text-align:right}
-.debt-progress-figures small{font-size:11px;color:#aebcda}
-.debt-progress-figures b{font-size:14px;color:#f4f6ff}
-
-/* PAYMENT SCHEDULE */
-.plan-card{border-color:#34466d}
-.plan-head{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.plan-head span{font-size:12px;font-weight:700;color:var(--cyan)}
-.plan-card .total{font-size:25px;margin:9px 0}
-.plan-late{border-color:#a94d69}
-.plan-late .plan-head span{color:#ff86aa}
-.plan-done{opacity:.72}
-.plan-done .plan-head span{color:#72e6b1}
-.section a{overflow-wrap:anywhere}
-#work .item{padding:14px 0}
-#work .small-actions{flex-wrap:wrap}
-#work .small-actions button{flex:1 1 42%}
-#jobsFeedList .feed-job{padding:13px 0;border-bottom:1px solid #293858}
-#jobsFeedList .feed-job:last-child{border:0}
-#proposalText{margin-top:7px;line-height:1.55}#proposalText:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px #35e7ff1c}
-.feed-meta{font-size:12px;color:#9fb0d0;margin:6px 0}
-.feed-job a{color:#35e7ff}
-/* KEEP ALL SIX NAV TABS VISIBLE */
-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
-nav button{width:100%;min-width:0;white-space:normal;}
-
-body:has(#more:not(.hidden)){background:#17181b}
-body:has(#more:not(.hidden)) > :is(.card,.stats){display:none}
-body:has(#more:not(.hidden)) nav button{background:#242529;color:#eee;border-color:#424348}
-body:has(#more:not(.hidden)) nav button:last-child{border-color:#f05c6d}
-body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
-#more .p2p-step{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
-#more .p2p-step button{background:#323337;border-color:#525358;box-shadow:none;padding:8px 12px;min-height:40px}
-#more {color:#f6f5f5}
-#more .section{background:#202125;border-color:#39393e;box-shadow:none}
-#more .p2p-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
-#more label,#more .muted{color:#c3c0c3}
-#more input,#more select{background:#141517;color:#fff;border-color:#45454a}
-#more input:focus,#more select:focus{border-color:#f05c6d;box-shadow:none}
-#more .p2p-result{font-size:clamp(28px,6vw,40px);font-weight:750;margin:4px 0 12px;font-variant-numeric:tabular-nums}
-#more dt,#more dd{margin:0;padding:5px 0}
-#more dl{display:grid;grid-template-columns:1fr auto;gap:0 8px}
-#more dd{text-align:right;font-weight:650}
-#p2pCommit{background:#c91d3b;border-color:#d83750;width:100%;box-shadow:none}
-#p2pCommit:disabled{opacity:.5}
-#more .item{border-color:#414147}
-</style>
+<link rel="stylesheet" href="./interface.css?v=graphite-red-1">
+<meta name="theme-color" content="#18191c">
 </head>
 <body>
-<header><h1>Мой финансовый штаб</h1><b>₽</b></header>
-
-<div class="card">
-<small>ОСТАТОК ДОЛГА</small>
-<div class="total" id="total">1 500 000 ₽</div>
-<small>Твой путь к финансовой свободе</small>
-</div>
-
-<div class="stats">
-<div class="stat"><small>Доход сегодня</small><b id="today">0 ₽</b></div>
-<div class="stat"><small>Баланс по записям</small><b id="cashBalance">0 ₽</b></div>
-</div>
-
-<nav>
-<button onclick="show('home')">Главная</button>
-<button onclick="show('debts')">Долги</button>
-<button onclick="show('income')">Доходы</button>
-<button onclick="show('expenses')">Расходы</button>
-<button onclick="show('schedule')">Платежи</button>
-<button onclick="show('food')">Перекус</button>
-<button onclick="show('work')">Моя работа</button>
-<button onclick="showProposal()">✍️ Отклики</button>
-<button onclick="show('more')">Ещё</button>
-</nav>
+<svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
+<header class="app-header"><h1>Финансовый штаб</h1><button id="closeApp" type="button" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></header>
+<nav class="bottom-tabs" aria-label="Разделы"><button data-page="home" onclick="show('home')" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Главная</span></button><button data-page="schedule" onclick="show('schedule')" ><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>Платежи</span></button><button data-page="work" onclick="show('work')" ><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span>Работа</span></button><button data-page="more" onclick="show('more')" ><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg><span>Ещё</span></button></nav>
 
 <section id="more" class="hidden">
-<h3>P2P-калькулятор · RUB / USDT</h3>
+<h2>Ещё</h2><div class="tool-links"><button onclick="show('food')">Перекус</button></div><h3>P2P-калькулятор · RUB / USDT</h3>
 <form id="p2pForm" class="section">
 <label for="p2pCapital">Сумма покупки, ₽</label>
 <input id="p2pCapital" type="number" step="0.01" min="0.01" inputmode="decimal" placeholder="10 000" required>
@@ -213,20 +54,18 @@ body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
 </div>
 </section>
 <section id="home">
-<h3>Быстрые действия</h3>
-<div class="actions">
-<button onclick="show('income')">＋ Доход</button>
-<button onclick="show('expenses')">− Расход</button>
+<h2>Главная</h2>
+<div class="balance-card">
+<div class="balance-label">Баланс по записям</div>
+<strong id="cashBalance">0 ₽</strong>
+<button class="next-payment" onclick="show('schedule')"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Ближайший платёж</span><span class="next-value"><b id="nextAmount"></b><small id="nextDate">Запланировать</small></span></button>
 </div>
-<div class="section"><button onclick="show('expenses')" style="width:100%">Открыть учёт расходов</button></div>
-<div class="section">
-<b>Последние операции</b>
-<div id="recent" class="muted">Пока записей нет</div>
-</div>
+<div class="actions"><button onclick="show('income')">+ Доход</button><button onclick="show('expenses')">− Расход</button></div>
+<h3>Последние операции</h3><div class="activity" id="recent"></div>
 </section>
 
 <section id="debts" class="hidden">
-<h3>Мои кредиторы</h3>
+<h3>Мои кредиторы</h3><div class="section"><span class="muted">Остаток долга</span><div class="total" id="total"></div></div>
 <div class="section">
 <label>Имя или псевдоним</label>
 <input id="person" placeholder="Например, Кредитор 1">
@@ -238,7 +77,7 @@ body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
 </section>
 
 <section id="income" class="hidden">
-<h3>Доходы и выплаты</h3>
+<h3>Доходы и выплаты</h3><div class="section"><span class="muted">Доход сегодня</span><div class="total" id="today"></div></div>
 <div class="section">
 <label>Сумма, ₽</label>
 <input id="incomeAmount" type="number" placeholder="3000">
@@ -273,7 +112,7 @@ body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
 </section>
 
 <section id="schedule" class="hidden">
-<h3>Календарь платежей</h3>
+<h3>Платежи</h3><div class="tool-links"><button onclick="show('debts')">Мои кредиторы</button><button onclick="show('income')">Записать выплату</button></div>
 <div class="section">
 <label>Кому платёж</label><select id="planCreditor"></select>
 <label>Сумма, ₽</label><input id="planAmount" type="number" min="0.01" step="0.01" placeholder="5000">
@@ -298,7 +137,7 @@ body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
 </section>
 
 <section id="work" class="hidden">
-<h3>Моя работа · заказы и практика</h3>
+<h3>Работа</h3><div class="tool-links"><button onclick="showProposal()">Подготовить отклик</button></div>
 <div class="section">
 <b>Задание на сегодня</b>
 <div id="dailyTask" style="margin:10px 0;line-height:1.6"></div>
@@ -336,7 +175,7 @@ body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
 <select id="proposalTone"><option value="short">Коротко и по делу</option><option value="friendly">Дружелюбно</option><option value="detailed">Подробно</option></select>
 <button onclick="generateProposal()" style="width:100%">✍️ Составить отклик</button>
 <label>Текст отклика — можно отредактировать</label>
-<textarea id="proposalText" rows="9" style="width:100%;padding:13px;border:1px solid #354667;border-radius:12px;background:#0c1324;color:#f4f6ff;font:inherit;resize:vertical" placeholder="Здесь появится черновик отклика…"></textarea>
+<textarea id="proposalText" rows="9"  placeholder="Здесь появится черновик отклика…"></textarea>
 <div class="small-actions"><button onclick="copyProposal()">Скопировать текст</button><button onclick="document.getElementById('proposalText').value=''">Очистить</button></div>
 <p class="muted">Совет: не отправляй одинаковый текст всем. Добавь одну конкретную деталь из задания и приложи портфолио, если оно подходит.</p>
 </div>
@@ -370,7 +209,15 @@ data.entries.forEach(e=>{if(!e.id)e.id=makeId();});
 function money(n){return Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:2})+' ₽';}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));render();}
-function show(id){document.querySelectorAll('body > section').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+function show(id){
+ document.querySelectorAll('body > section').forEach(section=>section.classList.toggle('hidden',section.id!==id));
+ const parent={debts:'schedule',income:'home',expenses:'home',replyExpense:'work',food:'more'};
+ document.querySelectorAll('.bottom-tabs button').forEach(button=>{
+  if(button.dataset.page===(parent[id]||id))button.setAttribute('aria-current','page');
+  else button.removeAttribute('aria-current');
+ });
+ window.scrollTo(0,0);
+}
 function openReplyExpense(){
  const params=new URLSearchParams(location.search);
  const id=params.get('replyJob')||'';
@@ -613,7 +460,7 @@ function render(){
  const earned=(data.workPayments||[]).reduce((sum,p)=>sum+(Number(p.amount)||0),0);
  const earnedEl=document.getElementById('workEarned');if(earnedEl)earnedEl.textContent=money(earned);
  const jobList=document.getElementById('jobList');
- if(jobList)jobList.innerHTML=(data.jobs||[]).map(j=>'<div class="item"><b>'+esc(j.title)+'</b><br><span class="muted">'+(j.budget?money(j.budget):'Бюджет не указан')+' · '+esc(j.status)+'</span>'+(j.url?'<br><a href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer" style="color:#35e7ff">Открыть объявление ↗</a>':'')+(j.note?'<br><small>'+esc(j.note)+'</small>':'')+'<div class="small-actions"><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Откликнулся\')">Откликнулся</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'В работе\')">В работе</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Завершён\')">Завершён</button><button class="danger" onclick="deleteJob(\''+esc(j.id)+'\')">Удалить</button></div></div>').join('')||'<span class="muted">Сохраняй сюда подходящие заказы из вечерней подборки.</span>';
+ if(jobList)jobList.innerHTML=(data.jobs||[]).map(j=>'<div class="item"><b>'+esc(j.title)+'</b><br><span class="muted">'+(j.budget?money(j.budget):'Бюджет не указан')+' · '+esc(j.status)+'</span>'+(j.url?'<br><a href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer" >Открыть объявление ↗</a>':'')+(j.note?'<br><small>'+esc(j.note)+'</small>':'')+'<div class="small-actions"><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Откликнулся\')">Откликнулся</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'В работе\')">В работе</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Завершён\')">Завершён</button><button class="danger" onclick="deleteJob(\''+esc(j.id)+'\')">Удалить</button></div></div>').join('')||'<span class="muted">Сохраняй сюда подходящие заказы из вечерней подборки.</span>';
 
  const proposalSelect=document.getElementById('proposalJobSelect');
  if(proposalSelect){
@@ -623,7 +470,7 @@ function render(){
   else if(data.jobs.some(j=>j.id===previous))proposalSelect.value=previous;
  }
  const debt=data.debts.reduce((s,d)=>s+(Number(d.amount)||0),0);
- document.getElementById('total').textContent=money(data.debts.length?debt:1500000);
+ document.getElementById('total').textContent=money(debt);
  const totalIncome=data.entries.filter(e=>e.type==='income').reduce((s,e)=>s+Number(e.amount||0),0);
  const totalExpenses=data.entries.filter(e=>e.type==='expense').reduce((s,e)=>s+Number(e.amount||0),0);
  const totalPayments=data.entries.filter(e=>e.type==='payment').reduce((s,e)=>s+Number(e.amount||0),0);
@@ -649,6 +496,11 @@ function render(){
  else if(data.debts.some(d=>d.id===oldPlanSel&&Number(d.amount)>0))planSel.value=oldPlanSel;
  const todayPlan=new Date().toISOString().slice(0,10);
  const plans=[...data.plans].sort((a,b)=>(a.done?1:0)-(b.done?1:0)||String(a.date).localeCompare(String(b.date)));
+ const next=plans.find(plan=>!plan.done);
+ document.getElementById('nextAmount').textContent=next?money(next.amount):'';
+ const nextDate=next?new Date(next.date+'T12:00:00'):null;
+ document.getElementById('nextDate').textContent=nextDate && Number.isFinite(nextDate.getTime())
+  ?nextDate.toLocaleDateString('ru-RU',{day:'numeric',month:'long'}):'Запланировать';
  document.getElementById('planList').innerHTML=plans.map(p=>{
   const status=p.done?'Оплачено':p.date<todayPlan?'Просрочен':p.date===todayPlan?'Сегодня':'Предстоит';
   const cls=p.done?'plan-done':p.date<todayPlan?'plan-late':'';
@@ -656,20 +508,42 @@ function render(){
  }).join('')||'<div class="section muted">Пока платежей нет. Добавь первый план выше.</div>';
  renderP2P();
  const recent=data.entries.slice(-8).reverse();
- document.getElementById('recent').innerHTML=recent.map(e=>{
-  if(e.type==='p2p')return '<div class="item">P2P · '+signedRub(e.amount)+'<br><small>'+esc(e.date)+'</small></div>';
-  const label=e.type==='income'?'Доход':e.type==='expense'?'Расход · '+esc(e.category||'Другое'):e.type==='payment'?'Выплата':e.type==='aunt'?'Перевод':'Операция';
-  const note=e.type==='aunt' && e.note==='Перевод тёте'?'':e.note;
-  const who=e.type==='payment'&&e.creditorName?' · '+esc(e.creditorName):'';
-  return '<div class="item">'+label+who+' · '+money(e.amount)+'<br><small>'+esc(e.date||'')+(note?' · '+esc(note):'')+'</small><div class="small-actions"><button onclick="editEntry(\''+esc(e.id)+'\')">Изменить</button><button class="danger" onclick="deleteEntry(\''+esc(e.id)+'\')">Удалить</button></div></div>';
- }).join('')||'Пока записей нет';
+ document.getElementById('recent').innerHTML=recent.map(entryRow).join('') || '<p class="empty">Пока нет операций. Добавь первый доход или расход.</p>';
+}
+function entryRow(e){
+ const labels={income:'Доход',expense:'Расход',payment:'Выплата',aunt:'Перевод',p2p:'P2P'};
+ const icons={income:'income',expense:'expense',payment:'card',aunt:'transfer',p2p:'transfer'};
+ const icon=e.category==='Отклики'?'reply':(icons[e.type]||'card');
+ const amount=['expense','payment','aunt'].includes(e.type)?-Number(e.amount):Number(e.amount);
+ const note=e.type==='aunt' && e.note==='Перевод тёте'?'':e.note;
+ const title=note || e.category || labels[e.type] || 'Операция';
+ const meta=[labels[e.type],e.creditorName,e.date].filter(Boolean).map(esc).join(' · ');
+ const controls=e.type==='p2p'?'': '<div class="small-actions"><button data-entry-action="edit">Изменить</button><button class="danger" data-entry-action="delete">Удалить</button></div>';
+ return '<details data-id="'+esc(e.id)+'"><summary><svg class="icon" aria-hidden="true"><use href="#i-'+icon+'"/></svg><span class="entry-name">'+esc(title)+'</span><span class="entry-sum">'+(amount<0?'−':amount>0?'+':'')+money(Math.abs(amount))+'</span></summary><div class="entry-detail"><small class="muted">'+meta+'</small>'+controls+'</div></details>';
+
 }
 localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+document.getElementById('recent').addEventListener('click',event=>{
+ const button=event.target.closest('button[data-entry-action]');
+ if(!button)return;
+ const id=button.closest('details').dataset.id;
+ if(button.dataset.entryAction==='edit')editEntry(id);else deleteEntry(id);
+});
 initP2P();
 render();
 openReplyExpense();
 loadJobsFeed();
-if(window.Telegram?.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();}
+const tg=window.Telegram?.WebApp;
+if(tg){
+ tg.ready();
+ tg.expand();
+ if(tg.platform && tg.platform!=='unknown'){
+  const closeButton=document.getElementById('closeApp');
+  closeButton.hidden=false;
+  closeButton.onclick=()=>tg.close();
+  if(tg.isVersionAtLeast?.('6.9')){tg.setHeaderColor('#151619');tg.setBackgroundColor('#18191c');}
+ }
+}
 </script>
 </body>
 </html>
