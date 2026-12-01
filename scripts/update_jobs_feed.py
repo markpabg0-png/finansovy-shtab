@@ -44,6 +44,7 @@ def fetch(source, url):
             "title": title[:220], "url": link, "source": source,
             "publishedAt": pub, "summary": desc[:420],
             "budget": budget,
+            "currency": ("UAH" if budget_match.group(2).lower() in {"грн", "uah"} else "RUB") if budget_match else None,
             "beginnerFriendly": bool(BEGINNER.search(haystack))
         })
     return rows

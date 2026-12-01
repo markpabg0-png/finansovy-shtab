@@ -124,6 +124,27 @@ button.danger{background:linear-gradient(120deg,#71334f,#a33d59);border-color:#b
 /* KEEP ALL SIX NAV TABS VISIBLE */
 nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
 nav button{width:100%;min-width:0;white-space:normal;}
+
+body:has(#more:not(.hidden)){background:#17181b}
+body:has(#more:not(.hidden)) > :is(.card,.stats){display:none}
+body:has(#more:not(.hidden)) nav button{background:#242529;color:#eee;border-color:#424348}
+body:has(#more:not(.hidden)) nav button:last-child{border-color:#f05c6d}
+body:has(#more:not(.hidden)) header b{color:#f05c6d;text-shadow:none}
+#more .p2p-step{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+#more .p2p-step button{background:#323337;border-color:#525358;box-shadow:none;padding:8px 12px;min-height:40px}
+#more {color:#f6f5f5}
+#more .section{background:#202125;border-color:#39393e;box-shadow:none}
+#more .p2p-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+#more label,#more .muted{color:#c3c0c3}
+#more input,#more select{background:#141517;color:#fff;border-color:#45454a}
+#more input:focus,#more select:focus{border-color:#f05c6d;box-shadow:none}
+#more .p2p-result{font-size:clamp(28px,6vw,40px);font-weight:750;margin:4px 0 12px;font-variant-numeric:tabular-nums}
+#more dt,#more dd{margin:0;padding:5px 0}
+#more dl{display:grid;grid-template-columns:1fr auto;gap:0 8px}
+#more dd{text-align:right;font-weight:650}
+#p2pCommit{background:#c91d3b;border-color:#d83750;width:100%;box-shadow:none}
+#p2pCommit:disabled{opacity:.5}
+#more .item{border-color:#414147}
 </style>
 </head>
 <body>
@@ -137,7 +158,6 @@ nav button{width:100%;min-width:0;white-space:normal;}
 
 <div class="stats">
 <div class="stat"><small>Доход сегодня</small><b id="today">0 ₽</b></div>
-<div class="stat"><small>У тёти</small><b id="aunt">0 ₽</b></div>
 <div class="stat"><small>Баланс по записям</small><b id="cashBalance">0 ₽</b></div>
 </div>
 
@@ -146,13 +166,52 @@ nav button{width:100%;min-width:0;white-space:normal;}
 <button onclick="show('debts')">Долги</button>
 <button onclick="show('income')">Доходы</button>
 <button onclick="show('expenses')">Расходы</button>
-<button onclick="show('savings')">Накопления</button>
 <button onclick="show('schedule')">Платежи</button>
 <button onclick="show('food')">Перекус</button>
 <button onclick="show('work')">Моя работа</button>
 <button onclick="showProposal()">✍️ Отклики</button>
+<button onclick="show('more')">Ещё</button>
 </nav>
 
+<section id="more" class="hidden">
+<h3>P2P-калькулятор · RUB / USDT</h3>
+<form id="p2pForm" class="section">
+<label for="p2pCapital">Сумма покупки, ₽</label>
+<input id="p2pCapital" type="number" step="0.01" min="0.01" inputmode="decimal" placeholder="10 000" required>
+<div class="p2p-grid">
+<label>Курс покупки, ₽<input id="p2pBuy" type="number" step="any" min="0" inputmode="decimal" placeholder="100" required></label>
+<label>Курс продажи, ₽<input id="p2pSell" type="number" step="any" min="0" inputmode="decimal" placeholder="103" required></label>
+<label>Комиссия<input id="p2pFee" type="number" step="any" min="0" inputmode="decimal" value="0" required></label>
+<label>Валюта комиссии<select id="p2pCurrency"><option value="RUB">₽</option><option>USDT</option></select></label>
+</div>
+<div class="p2p-step"><span>Курс продажи</span>
+<button type="button" data-sell-step="-0.1" aria-label="Уменьшить курс продажи на 10 копеек">−0,10 ₽</button>
+<button type="button" data-sell-step="0.1" aria-label="Увеличить курс продажи на 10 копеек">+0,10 ₽</button></div>
+<label id="p2pLinkField" class="hidden">Комиссия уже в расходах?
+<select id="p2pLink"></select></label>
+<div class="muted">Чистая прибыль</div>
+<div class="p2p-result" id="p2pNet" aria-live="polite">—</div>
+<dl><dt>Куплено USDT</dt><dd id="p2pQty">—</dd>
+<dt>До комиссии</dt><dd id="p2pGross">—</dd>
+<dt>Доходность на сумму покупки</dt><dd id="p2pRoi">—</dd>
+<dt>Курс для выхода в ноль</dt><dd id="p2pBreak">—</dd></dl>
+<button id="p2pCommit" disabled>Сделка завершена · сохранить</button>
+<p id="p2pStatus" class="muted" role="status"></p>
+</form>
+<div class="section">
+<label for="p2pMonth">История сделок за месяц</label>
+<input type="month" id="p2pMonth">
+<b id="p2pSummary"></b><div id="p2pHistory"></div>
+</div>
+</section>
+<section id="replyExpense" class="hidden">
+<h3>Расход на отклик</h3>
+<div class="section">
+<b id="replyJobTitle"></b>
+<p id="replyFeeStatus" role="status"></p>
+<button id="recordReplyFee" type="button">Записать расход 80 ₽</button>
+</div>
+</section>
 <section id="home">
 <h3>Быстрые действия</h3>
 <div class="actions">
@@ -238,17 +297,6 @@ nav button{width:100%;min-width:0;white-space:normal;}
 <div class="section"><b>Идеи для недорогого перекуса</b><div class="muted">Можно выбрать что-то похожее в Ростикс или «Вкусно — и точка».</div></div>
 </section>
 
-<section id="savings" class="hidden">
-<h3>Деньги у тёти</h3>
-<div class="section">
-<p>Фактически переданные деньги: <b id="auntBig">0 ₽</b></p>
-<label>Сумма нового перевода, ₽</label>
-<input id="auntAmount" type="number" placeholder="2000">
-<button onclick="addAunt()">Записать перевод</button>
-</div>
-</section>
-
- 
 <section id="work" class="hidden">
 <h3>Моя работа · заказы и практика</h3>
 <div class="section">
@@ -303,6 +351,7 @@ nav button{width:100%;min-width:0;white-space:normal;}
 </div>
 </section>
 
+<script src="./p2p.js"></script>
 <script>
 const STORAGE_KEY='financeData';
 let data;
@@ -322,6 +371,44 @@ function money(n){return Number(n||0).toLocaleString('ru-RU',{maximumFractionDig
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));render();}
 function show(id){document.querySelectorAll('body > section').forEach(x=>x.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+function openReplyExpense(){
+ const params=new URLSearchParams(location.search);
+ const id=params.get('replyJob')||'';
+ if(!/^[a-z0-9.-]{1,100}$/i.test(id))return;
+ const title=(params.get('title')||id).slice(0,180);
+ const button=document.getElementById('recordReplyFee');
+ const status=document.getElementById('replyFeeStatus');
+ document.getElementById('replyJobTitle').textContent=title;
+ function recorded(){return data.entries.some(entry=>entry.type==='expense' && entry.replyJobId===id);}
+ function update(){
+  button.disabled=recorded();
+  status.textContent=button.disabled?'Расход на этот отклик уже записан.':'Добавить в расходы стоимость отклика на этот заказ?';
+ }
+ function record(){
+  const latest=localStorage.getItem(STORAGE_KEY);
+  if(latest)data=JSON.parse(latest);
+  if(!recorded()){
+   data.entries.push({id:makeId(),type:'expense',category:'Отклики',amount:80,note:title,
+    replyJobId:id,date:new Date().toLocaleDateString('sv-SE')});
+   const job=data.jobs.find(item=>item.sourceId===id);
+   if(job && job.status==='Новый')job.status='Откликнулся';
+   save();
+  }
+  update();
+ }
+ button.onclick=async()=>{
+  button.disabled=true;
+  try{
+   if(navigator.locks)await navigator.locks.request('financeData-reply-fee',record);
+   else record();
+  }catch{
+   status.textContent='Не удалось сохранить расход на устройстве. Попробуй ещё раз.';
+   button.disabled=false;
+  }
+ };
+ update();
+ show('replyExpense');
+}
 function showProposal(){show("work");document.getElementById("proposalSection").scrollIntoView({behavior:"smooth",block:"start"});}
 function editDebt(id){
  const d=data.debts.find(x=>x.id===id);if(!d)return;
@@ -350,7 +437,7 @@ function editEntry(id){
   creditor.amount=Math.round((creditor.amount-delta)*100)/100;
  }
  if(e.type==='aunt'){
-  if(Number(data.aunt)+delta<0)return alert('Нельзя уменьшить перевод больше, чем сейчас числится у тёти.');
+  if(Number(data.aunt)+delta<0)return alert('Нельзя уменьшить перевод больше, чем учтено в прежних переводах.');
   data.aunt=Math.round((Number(data.aunt)+delta)*100)/100;
  }
  e.amount=Math.round(amount*100)/100;
@@ -521,13 +608,6 @@ function pickFood(){
  const choice=options[Math.floor(Math.random()*options.length)];
  out.innerHTML='<b>'+esc(choice.name)+'</b><br><span class="muted">'+esc(choice.place)+'</span><div class="total">'+money(choice.price)+'</div><span class="muted">Оставишь в бюджете примерно '+money(budget-choice.price)+'.</span>';
 }
-function addAunt(){
- const amount=Number(document.getElementById('auntAmount').value);
- if(!Number.isFinite(amount)||amount<=0)return alert('Введи положительную сумму');
- data.aunt=Number(data.aunt)+amount;
- data.entries.push({id:makeId(),type:'aunt',amount,note:'Перевод тёте',date:new Date().toISOString().slice(0,10)});
- document.getElementById('auntAmount').value='';save();
-}
 function render(){
  const daily=document.getElementById('dailyTask');if(daily)daily.textContent=getDailyTask();
  const earned=(data.workPayments||[]).reduce((sum,p)=>sum+(Number(p.amount)||0),0);
@@ -544,12 +624,10 @@ function render(){
  }
  const debt=data.debts.reduce((s,d)=>s+(Number(d.amount)||0),0);
  document.getElementById('total').textContent=money(data.debts.length?debt:1500000);
- document.getElementById('aunt').textContent=money(data.aunt);
- document.getElementById('auntBig').textContent=money(data.aunt);
  const totalIncome=data.entries.filter(e=>e.type==='income').reduce((s,e)=>s+Number(e.amount||0),0);
  const totalExpenses=data.entries.filter(e=>e.type==='expense').reduce((s,e)=>s+Number(e.amount||0),0);
  const totalPayments=data.entries.filter(e=>e.type==='payment').reduce((s,e)=>s+Number(e.amount||0),0);
- const cashBalance=totalIncome-totalExpenses-totalPayments-Number(data.aunt||0);
+ const cashBalance=totalIncome-totalExpenses-totalPayments-Number(data.aunt||0)+p2pBalance(data.entries);
  document.getElementById('cashBalance').textContent=money(cashBalance);
  document.getElementById('expensesTotal').textContent=money(totalExpenses);
  const today=new Date().toISOString().slice(0,10);
@@ -576,15 +654,20 @@ function render(){
   const cls=p.done?'plan-done':p.date<todayPlan?'plan-late':'';
   return '<div class="section plan-card '+cls+'"><div class="plan-head"><b>'+esc(p.creditorName||'Кредитор')+'</b><span>'+status+'</span></div><div class="total">'+money(p.amount)+'</div><div class="muted">Дата: '+esc(p.date)+(p.note?' · '+esc(p.note):'')+'</div>'+(p.done?'<div class="muted">Оплачено: '+esc(p.paidDate||'')+'</div>':'<div class="small-actions"><button onclick="completePlan(\''+esc(p.id)+'\')">Отметить оплаченным</button><button class="danger" onclick="deletePlan(\''+esc(p.id)+'\')">Удалить</button></div>')+'</div>';
  }).join('')||'<div class="section muted">Пока платежей нет. Добавь первый план выше.</div>';
+ renderP2P();
  const recent=data.entries.slice(-8).reverse();
  document.getElementById('recent').innerHTML=recent.map(e=>{
-  const label=e.type==='income'?'Доход':e.type==='expense'?'Расход · '+esc(e.category||'Другое'):e.type==='payment'?'Выплата':e.type==='aunt'?'Перевод тёте':'Операция';
+  if(e.type==='p2p')return '<div class="item">P2P · '+signedRub(e.amount)+'<br><small>'+esc(e.date)+'</small></div>';
+  const label=e.type==='income'?'Доход':e.type==='expense'?'Расход · '+esc(e.category||'Другое'):e.type==='payment'?'Выплата':e.type==='aunt'?'Перевод':'Операция';
+  const note=e.type==='aunt' && e.note==='Перевод тёте'?'':e.note;
   const who=e.type==='payment'&&e.creditorName?' · '+esc(e.creditorName):'';
-  return '<div class="item">'+label+who+' · '+money(e.amount)+'<br><small>'+esc(e.date||'')+(e.note?' · '+esc(e.note):'')+'</small><div class="small-actions"><button onclick="editEntry(\''+esc(e.id)+'\')">Изменить</button><button class="danger" onclick="deleteEntry(\''+esc(e.id)+'\')">Удалить</button></div></div>';
+  return '<div class="item">'+label+who+' · '+money(e.amount)+'<br><small>'+esc(e.date||'')+(note?' · '+esc(note):'')+'</small><div class="small-actions"><button onclick="editEntry(\''+esc(e.id)+'\')">Изменить</button><button class="danger" onclick="deleteEntry(\''+esc(e.id)+'\')">Удалить</button></div></div>';
  }).join('')||'Пока записей нет';
 }
 localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+initP2P();
 render();
+openReplyExpense();
 loadJobsFeed();
 if(window.Telegram?.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();}
 </script>
