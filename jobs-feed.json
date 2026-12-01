@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:50:51.857218+00:00",
+  "updatedAt": "2026-12-01T14:24:36.548018+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,50 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-b0e93a0666fe2f",
+      "title": "Fitcers.com.ua",
+      "url": "https://freelancehunt.com/project/fitcers-com-ua/1667536.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T13:35:56+00:00",
+      "summary": "https://fitcers.pl/ выход на украинский рынок https://fitcers.com.ua/ Требования и ожидания: - Кастомный код WordPress - Обновление/конфликты плагинов - Решение проблем в течение 24 часов - Логика плагина, возможность предлагать собственные решения - ЗНАНИЕ АНГЛИЙСКОГО ЯЗЫКА - Портфолио (без генераторов...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-72fe100dc92138",
+      "title": "Бот Viber/Telegram/WhatsApp + Kommo: заказы, исполнители, сплит-оплата - 50000UAH",
+      "url": "https://freelancehunt.com/project/bot-viber-telegram-whatsapp-kommo-zakazyi-ispolniteli/1667532.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T13:25:43+00:00",
+      "summary": "Сервис ухода за могилами по всей Украине. Заказы приходят от клиентов (сами или через менеджера), выполняют местные исполнители (ФОП). Много клиентов — за рубежом. Нужен бот + формы: приём заказов, автоматическая раздача исполнителям, фотоотчёты, уведомления клиентам, оплата, учёт денег, партнёры. CRM...",
+      "budget": 50000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f47356716c6c26",
+      "title": "Сделать копию моего сайта - WordPress",
+      "url": "https://freelancehunt.com/project/sdelat-kopiyu-moego-sayta-wordpress/1667515.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T12:10:45+00:00",
+      "summary": "Добрый день! Необходимо сделать копию сайта (https://prugivedutallinn.ee/) - заменить услугу по вывозу мусора на услугу демонтежных работ через WordPress, заменить текст (пришлю), цвета и тд, чтобы гуугл идентифицировал как новый сайт по сео. Реализовать можно например через all in one wp migration...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-4bfe50b8f54f37",
+      "title": "Ищу дизайнера для разработки концепции внешнего вида и интерфейса веб-приложения. - 5999UAH",
+      "url": "https://freelancehunt.com/project/shukayu-dizaynera-dlya-rozrobki-kontseptsiyi-viglyadu/1667509.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T11:35:13+00:00",
+      "summary": "Ищу дизайнера для разработки концепции внешнего вида и интерфейса веб-приложения для изучения немецкого языка. Приложение уже работает — ознакомиться можно по ссылке fithoer.deО продукте Это тренажер для подготовки к экзамену Deutsch-Test (государственный немецкий экзамен для иммигрантов) и упражнений...",
+      "budget": 5999,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-3d2802980f2a74",
       "title": "Телеграм бот",
@@ -128,50 +172,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-20bd26bbcc99ed",
-      "title": "Перенос сайта (Django + React, видеомодуль) на новый VPS + подбор тарифа",
-      "url": "https://freelancehunt.com/project/perenos-sayta-django-react-videomodul/1667406.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T18:31:04+00:00",
-      "summary": "Нужно перенести образовательную платформу для репетиторов и учениковAcademyс текущего VPS (UkrLine) на новый надёжный VPS (рассматриваю Hetzner или DigitalOcean - подскажите оптимальный тариф под проект). Что есть на сайте: Backend: Python / Django, Frontend: React, веб-сервер Nginx, SSL. Личные кабинеты,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b3dab3a749dc7e",
-      "title": "Разработка веб-приложения",
-      "url": "https://freelancehunt.com/project/razrabotka-veb-prilozheniya/1667405.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T18:29:38+00:00",
-      "summary": "ТЕХНИЧЕСКОЕ ЗАДАНИЕ Разработка веб-приложения «Крути та вигравай» 1. Формат проекта Разработать самостоятельное адаптивное веб-приложение, размещённое на собственном сервере и домене. Приложение должно открываться по обычной HTTPS-ссылке из: Instagram Direct; Instagram Stories; Instagram Bio; Telegram; любых...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1407b1028068f2",
-      "title": "Reels-мейкер / Контент-креатор для Instagram",
-      "url": "https://freelancehunt.com/project/reels-meyker-kontent-kreator-dlya-instagram/1667401.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T18:00:03+00:00",
-      "summary": "Создание Reels для Instagram-аккаунта графического дизайнера Ищу специалиста для разработки и создания серии Reels для Instagram-аккаунта, посвящённого графическому дизайну. Тематика контента: Дизайн упаковки и этикеток. Разработка фирменного стиля и брендинг. Дизайн сайтов в Figma. Демонстрация...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1147eee4d02ca2",
-      "title": "Таргетолог для интернет-магазина икры - 15000UAH",
-      "url": "https://freelancehunt.com/project/targetolog-dlya-internet-magazina-ikryi/1667388.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T16:51:22+00:00",
-      "summary": "Таргетолог для интернет-магазина икры (Facebook/Instagram) Ищу таргетолога для запуска и дальнейшего масштабирования имитированной икры. ГЭО – Украина. Продажа через свой интернет-магазин. Основные задачи: • анализ конкурентов и целевой аудитории. • Запуск и тестирование рекламных кампаний в Facebook...",
-      "budget": 15000,
-      "currency": "UAH",
-      "beginnerFriendly": false
     }
   ]
 }
