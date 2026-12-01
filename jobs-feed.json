@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:11:39.579792+00:00",
+  "updatedAt": "2026-12-01T02:11:06.125052+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -82,28 +82,6 @@
       "publishedAt": "2026-11-30T12:08:45+00:00",
       "summary": "Необходимо написать три текста по ТЗ: https://docs.google.com/spreadsheets/d/1oGX-tviLL15o3Jel38mTemgAfGg_gyhF0i72JlzhaNo/edit?gid=392061833#gid=392061833",
       "budget": 3060,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3132e852cd2aed",
-      "title": "Ссылки с Википедии(Wikipedia). Текст: RU/UA",
-      "url": "https://freelancehunt.com/project/ssyilki-vikipedii-wikipedia-tekst-ru-ua/1667308.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T11:29:50+00:00",
-      "summary": "SEO специалист, регулярно нужны ссылки с википедии. Вот первый сайт для работы - monobankcasinos.com.ua. Требования: анкор любой, страница любая, язык ру укр, анкор приличный адекватный желательное фразой предложением из текстассылаться можно на любую страницу нашего сайтаглавное чтобы ссылка вела напрямую...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8c784d9cee0ea6",
-      "title": "Сделать анализ сайта, выяснить причину спада - 1500UAH",
-      "url": "https://freelancehunt.com/project/zrobiti-analiz-saytu-z-yasuvati-prichinu-spadu/1667290.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T09:46:10+00:00",
-      "summary": "Сайт о медицине (консультации онлайн, платформа, которая соединяет врачей и пациентов) Почему-то упал органический трафик (есть несколько причин, о которых мы думаем), возможно, Google нас душит Нужно разобраться, почему именно и как это исправить",
-      "budget": 1500,
       "currency": "UAH",
       "beginnerFriendly": false
     }
