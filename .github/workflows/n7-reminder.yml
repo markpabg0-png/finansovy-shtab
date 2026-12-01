@@ -1,0 +1,48 @@
+name: n7 daily Telegram reminder
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '5 17 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: n7-daily-reminder
+  cancel-in-progress: false
+jobs:
+  reminder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Send personal daily reminder
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          token = os.environ.get("BOT_TOKEN", "")
+          chat = os.environ.get("CHAT_ID", "")
+          if not token or not chat:
+              print("Telegram secrets are not configured; no message sent.")
+              raise SystemExit(0)
+          if not chat.isdigit():
+              print("Expected a personal Telegram chat ID; no message sent.")
+              raise SystemExit(1)
+          payload = {
+              "chat_id": chat,
+              "text": "n7 • Итоги дня\nОткрой личный штаб, отметь выполненное и составь план на завтра.",
+              "reply_markup": {"inline_keyboard": [[{"text": "Открыть n7", "url": "https://t.me/dolgin7bot"}]]}
+          }
+          req = urllib.request.Request("https://api.telegram.org/bot" + token + "/sendMessage",
+              data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+              headers={"Content-Type": "application/json"}, method="POST")
+          try:
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  if not json.load(res).get("ok"):
+                      raise RuntimeError("Telegram did not confirm")
+          except Exception:
+              print("Telegram send failed; verify token and chat ID privately.")
+              raise SystemExit(1)
+          print("Telegram confirmed message.")
+          PY
