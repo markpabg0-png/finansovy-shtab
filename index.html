@@ -8,11 +8,40 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="./interface.css?v=graphite-red-1">
 <meta name="theme-color" content="#18191c">
+<style id="mass70-style">
+.bottom-tabs button{flex-basis:calc(var(--measure) / 5)}
+#fitness .fit-hero{background:linear-gradient(145deg,#39232a,#242529 75%);border-color:#65333e}
+#fitness .fit-kicker{color:var(--active);font-size:.77rem;letter-spacing:2px;font-weight:800}
+#fitness .fit-title{font-size:clamp(34px,10vw,50px);font-weight:800;letter-spacing:-2px;margin:5px 0}
+#fitness .fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#fitness .fit-metric{background:#1b1c20;border:1px solid #37383d;border-radius:12px;padding:12px;min-width:0}
+#fitness .fit-metric strong{display:block;font-size:1.55rem;font-variant-numeric:tabular-nums}
+#fitness .fit-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:16px 0}
+#fitness .fit-tabs button{font-size:.76rem;padding:8px 3px}
+#fitness button[aria-pressed=true],#fitness .fit-primary{background:var(--red);border-color:var(--red);color:white}
+#fitness .fit-progress{height:9px;background:var(--line);border-radius:8px;overflow:hidden;margin:12px 0}
+#fitness .fit-progress i{height:100%;display:block;background:var(--active);transition:width .2s}
+#fitness .fit-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#fitness .fit-exercise{padding:12px 0;border-bottom:1px solid var(--line)}
+#fitness .fit-exercise:last-child{border:0}
+#fitness .fit-inputs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#fitness input[type=checkbox]{width:22px;height:22px;accent-color:var(--red);margin:0;flex:none}
+#fitness input[type=number]{margin:4px 0 0;padding:9px}
+#fitness .fit-food{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start}
+#fitness .fit-emoji{font-size:30px;background:#353036;border-radius:12px;display:grid;place-items:center;min-height:52px}
+#fitness .fit-food p{margin:5px 0 10px;font-size:.92rem}
+#fitness .fit-food label{display:flex;align-items:center;gap:10px;cursor:pointer}
+#fitness .fit-food h3{margin:3px 0;font-size:1.1rem}
+#fitness .fit-chart{width:100%;height:auto;display:block;margin:10px 0}
+#fitness .fit-note{font-size:.84rem;color:var(--muted)}
+#fitness .fit-history{max-height:280px;overflow:auto}
+#fitness .fit-history button{min-height:36px;font-size:.78rem}
+</style>
 </head>
 <body>
 <svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
 <header class="app-header"><h1>Финансовый штаб</h1><button id="closeApp" type="button" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></header>
-<nav class="bottom-tabs" aria-label="Разделы"><button data-page="home" onclick="show('home')" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Главная</span></button><button data-page="schedule" onclick="show('schedule')" ><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>Платежи</span></button><button data-page="work" onclick="show('work')" ><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span>Работа</span></button><button data-page="more" onclick="show('more')" ><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg><span>Ещё</span></button></nav>
+<nav class="bottom-tabs" aria-label="Разделы"><button data-page="home" onclick="show('home')" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Главная</span></button><button data-page="schedule" onclick="show('schedule')" ><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>Платежи</span></button><button data-page="work" onclick="show('work')" ><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span>Работа</span></button><button data-page="fitness" onclick="show('fitness')" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg><span>Спорт</span></button><button data-page="more" onclick="show('more')" ><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg><span>Ещё</span></button></nav>
 
 <section id="more" class="hidden">
 <h2>Ещё</h2><div class="tool-links"><button onclick="show('food')">Перекус</button></div><h3>P2P-калькулятор · RUB / USDT</h3>
@@ -123,6 +152,18 @@
 </div><div id="planList"></div>
 </section>
 
+<section id="fitness" class="hidden">
+<div class="section fit-hero"><div class="fit-kicker">FITNESS / 12 НЕДЕЛЬ</div><div class="fit-title">MASS 70</div><p class="muted">Силовые · питание · восстановление</p>
+<div class="fit-grid"><div class="fit-metric"><small class="muted">Текущий вес</small><strong id="fitCurrent">60 кг</strong></div><div class="fit-metric"><small class="muted">Цель</small><strong>70 кг</strong></div></div>
+<div class="fit-progress" role="progressbar" aria-label="Прогресс набора массы" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="fitMassProgress"><i></i></div><div class="fit-row"><small id="fitGain">Набрано 0 кг</small><small id="fitRemain">Осталось 10 кг</small></div></div>
+<div class="fit-tabs" aria-label="Фитнес"><button type="button" data-fit-tab="workout" aria-pressed="true">Тренировки</button><button type="button" data-fit-tab="food" aria-pressed="false">Питание</button><button type="button" data-fit-tab="weight" aria-pressed="false">Вес</button><button type="button" data-fit-tab="creatine" aria-pressed="false">Креатин</button></div>
+<div class="section"><label for="fitDate">День дневника</label><input id="fitDate" type="date" style="margin-bottom:0"><p class="fit-note" id="fitStatus" role="status" style="margin:8px 0 0">Записи сохраняются на этом устройстве.</p></div>
+<div data-fit-panel="workout"><div class="section"><h3>Силовые тренировки</h3><p class="muted">Первые 2 недели — A и B с интервалом от 48 часов. C добавляй только при хорошем восстановлении.</p><div class="fit-grid" style="grid-template-columns:repeat(3,1fr)"><button data-fit-plan="A" aria-pressed="true">A</button><button data-fit-plan="B" aria-pressed="false">B</button><button data-fit-plan="C" aria-pressed="false">C</button></div><div class="fit-progress" id="fitWorkoutProgress"><i></i></div><p class="muted" id="fitWorkoutCount"></p><div id="fitExercises"></div></div><div class="section"><h3>Прогрессия</h3><p>1–2 недели: 2 подхода, техника. 3–4: до 3 подходов при хорошем восстановлении. 5–12: постепенно увеличивай вес, когда все повторения выполняются с запасом 2–3.</p><p class="fit-note">Разминка 5–10 минут, отдых 2–3 минуты, тренировка 40–60 минут. Жим штанги — со страховкой. Веса пробные; при боли остановись.</p><p class="fit-note">Молотки: 10 кг × 10 → 11 → 12 повторений, затем минимальный доступный шаг веса.</p></div></div>
+<div data-fit-panel="food" hidden><div class="section"><h3>Дневной рацион</h3><div class="total" id="fitCalories"></div><div class="fit-progress" id="fitFoodProgress"><i></i></div><div class="fit-row"><label for="fitTarget">Цель, ккал/сутки</label><input id="fitTarget" type="number" min="1500" max="6000" step="50" style="width:105px"></div><p class="fit-note">Старт: около 3100 ккал, белок около 120 г. Если средний вес не растёт 2 недели, прибавь 150–250 ккал. Калорийность порций приблизительная.</p></div><div id="fitMeals"></div><div class="section"><h3>🥤 Домашний гейнер</h3><p>Молоко 300 мл, овсянка 80 г, арахисовая паста 40 г, банан, мёд 15 г. Смешай в блендере.</p><label class="fit-row"><span>Дополнительно ≈ 400 ккал (½ порции)</span><input type="checkbox" id="fitShake"></label><p class="fit-note">Крупы и макароны указаны в сухом виде. Мясо — готовое. Не добавляй коктейль автоматически, ориентируйся на вес и аппетит.</p></div></div>
+<div data-fit-panel="weight" hidden><div class="section"><h3>Дневник веса</h3><form id="fitWeightForm"><label for="fitWeight">Вес утром, кг</label><input id="fitWeight" type="number" min="30" max="250" step="0.1" inputmode="decimal" required><button class="fit-primary" style="width:100%;margin-top:10px">Сохранить вес</button></form><p class="fit-note" style="margin:10px 0 0">Взвешивайся в одинаковых условиях. Целевой темп 0,25–0,5 кг в неделю; 10 кг обычно требуют нескольких месяцев.</p></div><div class="section"><h3>Динамика</h3><div id="fitChart"></div><div class="fit-row"><span class="muted">Среднее за последние 7 дней</span><b id="fitAverage">—</b></div><div id="fitWeightHistory" class="fit-history"></div></div></div>
+<div data-fit-panel="creatine" hidden><div class="section"><div class="fit-kicker">ДОБАВКИ</div><h3 style="margin-top:8px">Креатин моногидрат</h3><div class="fit-title">3 г / день</div><p>Каждый день, включая отдых. Время приёма не принципиально. Фаза загрузки не нужна.</p><label class="fit-row"><b>Сегодня принял 3 г</b><input type="checkbox" id="fitCreatine"></label><div class="fit-progress" id="fitCreatineProgress"><i></i></div><p id="fitCreatineCount" class="muted"></p><p>300 г хватит примерно на 100 дней при ежедневной дозе 3 г.</p><p class="fit-note">Необязательная добавка. При заболеваниях почек сначала проконсультируйся с врачом. Прибавка воды в мышцах не равна приросту мышечной ткани.</p></div><div class="section"><h3>Восстановление</h3><p>Спи 8–9 часов, регулярно пей воду, учитывай физическую работу. При низкой массе тела желательно пройти медицинский осмотр.</p></div></div>
+<p class="fit-note">Ориентировочная программа, не медицинское назначение. Хранение только в браузере / Telegram WebApp, без синхронизации Garmin или облака.</p>
+</section>
 <section id="food" class="hidden">
 <h3>Что поесть до бюджета?</h3>
 <div class="section">
@@ -544,6 +585,55 @@ if(tg){
   if(tg.isVersionAtLeast?.('6.9')){tg.setHeaderColor('#151619');tg.setBackgroundColor('#18191c');}
  }
 }
+</script>
+<script>
+(function fitnessApp(){
+ const root=document.getElementById('fitness');if(!root)return;
+ const $=id=>document.getElementById(id);
+ const key='mass70.v1';
+ const plans={
+ A:[['Жим штанги лёжа','2 × 10','20'],['Тяга верхнего блока','2 × 12','20–25'],['Жим ногами','2 × 10','минимальный'],['Молотки','3 × 10','10'],['Разведение гантелей','2 × 12','3–4']],
+ B:[['Жим гантелей лёжа','2 × 10','6–8'],['Горизонтальная тяга','2 × 12','20–25'],['Приседания с гантелью','2 × 10','8–10'],['Жим гантелей сидя','2 × 10','5–6'],['Разгибание рук на блоке','2 × 12','10']],
+ C:[['Жим штанги лёжа','2 × 10','20'],['Подтягивания в гравитроне','2 × 8–10','по технике'],['Сгибание ног','2 × 12','минимальный'],['Ягодичный мост','2 × 12','без веса'],['Подъём на носки','2 × 15','минимальный']]};
+ const meals=[
+ ['🥣','Завтрак','Овсянка 90 г, молоко 250 мл, 2 яйца, банан',710],
+ ['🥪','Перекус на работе','Хлеб 90 г, сыр 30 г, орехи 15 г',420],
+ ['🍱','Обед','Рис 120 г, куриное филе 100 г, овощи 150 г, масло 10 г',720],
+ ['🍌','Второй перекус','Питьевой йогурт 250 мл, банан, орехи 15 г',350],
+ ['🍝','Ужин','Макароны 110 г, говядина 100 г, овощи 100 г, масло 5 г',660],
+ ['🥛','Перед сном','Творог 5% 100 г, кефир 250 мл',250]];
+ let state={days:{},weights:{},target:3100};
+ try{const x=JSON.parse(localStorage.getItem(key)||'null');if(x&&typeof x==='object'){state.days=x.days&&typeof x.days==='object'?x.days:{};state.weights=x.weights&&typeof x.weights==='object'?x.weights:{};state.target=Number(x.target)>=1500&&Number(x.target)<=6000?Number(x.target):3100;}}catch(e){}
+ function dateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
+ let selected=dateKey(),plan='A';
+ const day=()=>state.days[selected]||(state.days[selected]={meals:{},workouts:{},creatine:false,shake:false});
+ function workout(){const d=day();d.workouts=d.workouts||{};return d.workouts[plan]||(d.workouts[plan]={});}
+ function save(){try{localStorage.setItem(key,JSON.stringify(state));$('fitStatus').textContent='Сохранено на этом устройстве.';}catch(e){$('fitStatus').textContent='Не удалось сохранить: хранилище недоступно.';}}
+ function bar(id,value){const e=$(id);const pct=Math.max(0,Math.min(100,value));e.firstElementChild.style.width=pct+'%';if(e.hasAttribute('aria-valuenow'))e.setAttribute('aria-valuenow',String(Math.round(pct)));}
+ function fmt(n){return Number(n.toFixed(1)).toLocaleString('ru-RU');}
+ function weights(){return Object.entries(state.weights).filter(([d,v])=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(v)&&v>=30&&v<=250).sort((a,b)=>a[0].localeCompare(b[0]));}
+ function renderWeight(){const w=weights(),current=w.length?w[w.length-1][1]:60;$('fitCurrent').textContent=fmt(current)+' кг';$('fitGain').textContent='Изменение: '+(current>=60?'+':'')+fmt(current-60)+' кг';$('fitRemain').textContent='Осталось '+fmt(Math.max(0,70-current))+' кг';bar('fitMassProgress',(current-60)*10);
+ const now=new Date(),start=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),recent=w.filter(([d])=>d>=dateKey(start)&&d<=dateKey(now));$('fitAverage').textContent=recent.length?fmt(recent.reduce((a,x)=>a+x[1],0)/recent.length)+' кг':'—';
+ const chart=$('fitChart');if(!w.length){chart.textContent='Пока нет записей. Введи первое измерение.';}else{const pts=w.slice(-30),lo=Math.min(60,...pts.map(x=>x[1]))-1,hi=Math.max(70,...pts.map(x=>x[1]))+1;const coords=pts.map((x,i)=>[20+i*280/Math.max(1,pts.length-1),125-(x[1]-lo)*105/(hi-lo)]);chart.innerHTML='<svg class="fit-chart" viewBox="0 0 320 145" role="img" aria-label="График веса"><path d="M20 20V125H300" stroke="#52535a" fill="none"/><line x1="20" x2="300" y1="'+(125-(70-lo)*105/(hi-lo))+'" y2="'+(125-(70-lo)*105/(hi-lo))+'" stroke="#777" stroke-dasharray="4 4"/><polyline points="'+coords.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="#ff5269" stroke-width="3"/>'+coords.map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3" fill="#ff5269"/>').join('')+'<text x="20" y="140" fill="#b6b5b8" font-size="10">'+pts[0][0]+'</text><text x="300" y="140" text-anchor="end" fill="#b6b5b8" font-size="10">'+pts[pts.length-1][0]+'</text></svg>';}
+ const history=$('fitWeightHistory');history.replaceChildren();w.slice().reverse().forEach(([d,v])=>{const row=document.createElement('div');row.className='item fit-row';const label=document.createElement('span');label.textContent=d+' · '+fmt(v)+' кг';const btn=document.createElement('button');btn.type='button';btn.className='danger';btn.textContent='Удалить';btn.onclick=()=>{if(confirm('Удалить измерение за '+d+'?')){delete state.weights[d];save();renderWeight();$('fitWeight').value=state.weights[selected]??'';}};row.append(label,btn);history.append(row);});}
+ function workoutStats(){const w=workout();const count=plans[plan].filter((_,i)=>w[i]?.done).length;$('fitWorkoutCount').textContent=count+' из '+plans[plan].length+' выполнено';bar('fitWorkoutProgress',count/plans[plan].length*100);}
+ function renderWorkout(){const w=workout();root.querySelectorAll('[data-fit-plan]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.fitPlan===plan)));const list=$('fitExercises');list.innerHTML=plans[plan].map((x,i)=>'<div class="fit-exercise"><label class="fit-row"><span><b>'+x[0]+'</b><br><small>'+x[1]+' · ориентир '+x[2]+' кг</small></span><input type="checkbox" data-ex="'+i+'" data-field="done" aria-label="Выполнено: '+x[0]+'"></label><div class="fit-inputs"><label>Вес, кг<input type="number" min="0" max="500" step="0.5" inputmode="decimal" data-ex="'+i+'" data-field="kg"></label><label>Повторения в подходе<input type="number" min="1" max="100" step="1" data-ex="'+i+'" data-field="reps"></label></div></div>').join('');
+ list.querySelectorAll('[data-ex]').forEach(input=>{const rec=w[input.dataset.ex]||{};const field=input.dataset.field;if(field==='done')input.checked=!!rec.done;else input.value=rec[field]??'';});workoutStats();}
+ function foodStats(){const d=day(),cal=meals.reduce((sum,m,i)=>sum+(d.meals?.[i]?m[3]:0),0)+(d.shake?400:0);$('fitCalories').textContent=cal+' / '+state.target+' ккал';bar('fitFoodProgress',cal/state.target*100);}
+ function renderFood(){const d=day();$('fitTarget').value=state.target;$('fitMeals').innerHTML=meals.map((m,i)=>'<div class="section fit-food"><div class="fit-emoji" aria-hidden="true">'+m[0]+'</div><div><h3>'+m[1]+'</h3><b>'+m[3]+' ккал</b><p>'+m[2]+'</p><label><input type="checkbox" data-meal="'+i+'"> Съел</label></div></div>').join('');$('fitMeals').querySelectorAll('[data-meal]').forEach(e=>e.checked=!!d.meals?.[e.dataset.meal]);$('fitShake').checked=!!d.shake;foodStats();}
+ function renderCreatine(){ $('fitCreatine').checked=!!day().creatine;let count=0;const anchor=new Date(selected+'T12:00:00');for(let i=0;i<7;i++){const d=new Date(anchor);d.setDate(d.getDate()-i);if(state.days[dateKey(d)]?.creatine)count++;}$('fitCreatineCount').textContent=count+' из 7 дней до выбранной даты';bar('fitCreatineProgress',count/7*100);}
+ function renderDay(){renderWorkout();renderFood();renderCreatine();renderWeight();$('fitWeight').value=state.weights[selected]??'';}
+ $('fitDate').value=selected;$('fitDate').max=dateKey();$('fitDate').onchange=e=>{if(e.target.value&&e.target.value<=dateKey()){selected=e.target.value;renderDay();}};
+ root.querySelectorAll('[data-fit-tab]').forEach(b=>b.onclick=()=>{root.querySelectorAll('[data-fit-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelectorAll('[data-fit-panel]').forEach(x=>x.hidden=x.dataset.fitPanel!==b.dataset.fitTab);});
+ root.querySelectorAll('[data-fit-plan]').forEach(b=>b.onclick=()=>{plan=b.dataset.fitPlan;renderWorkout();});
+ $('fitExercises').addEventListener('change',e=>{const t=e.target;if(!t.matches('[data-ex]'))return;const w=workout(),rec=w[t.dataset.ex]||(w[t.dataset.ex]={});const f=t.dataset.field;if(f==='done')rec.done=t.checked;else if(t.value==='')delete rec[f];else if(t.checkValidity())rec[f]=Number(t.value);else return;save();workoutStats();});
+ $('fitMeals').addEventListener('change',e=>{const t=e.target;if(!t.matches('[data-meal]'))return;const d=day();d.meals=d.meals||{};d.meals[t.dataset.meal]=t.checked;save();foodStats();});
+ $('fitTarget').onchange=e=>{const n=Number(e.target.value);if(Number.isFinite(n)&&n>=1500&&n<=6000){state.target=n;save();foodStats();}else e.target.value=state.target;};
+ $('fitShake').onchange=e=>{day().shake=e.target.checked;save();foodStats();};
+ $('fitCreatine').onchange=e=>{day().creatine=e.target.checked;save();renderCreatine();};
+ $('fitWeightForm').onsubmit=e=>{e.preventDefault();const n=Number($('fitWeight').value);if(Number.isFinite(n)&&n>=30&&n<=250){state.weights[selected]=n;save();renderWeight();}};
+ renderDay();
+})();
 </script>
 </body>
 </html>
