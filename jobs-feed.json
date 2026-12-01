@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:36:00.639376+00:00",
+  "updatedAt": "2026-12-01T10:50:51.857218+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -9,15 +9,125 @@
   ],
   "jobs": [
     {
-      "id": "freelancehunt-34796f7d753bc1",
-      "title": "Три простых одностраничных сайта-визитки на три разные тематики",
-      "url": "https://freelancehunt.com/project/tri-prosti-odnostorinkovi-sayti-vizitki-na-tri/1667453.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-3d2802980f2a74",
+      "title": "Телеграм бот",
+      "url": "https://freelancehunt.com/project/telegram-bot/1667497.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T04:39:16+00:00",
-      "summary": "Добрый день! Мне нужно создать три простые одностраничные сайты-визитки на три разные тематики. Основные требования: Три языка: английский, немецкий и французский. Фотографии и описание услуг, без видео. Кнопка связи через WhatsApp и ссылки на социальные сети. Адаптация под мобильные телефоны. Возможность...",
+      "publishedAt": "2026-12-01T10:49:14+00:00",
+      "summary": "Нужен человек, который сможет построить систему обучения через Telegram. Если бот нужен для твоих курсов по колористике, я бы рассматривала такие возможности: Регистрация учеников на обучение. Оплата курса и автоматическое открытие доступа. Выдача уроков в видео и PDF. Тесты после каждого модуля. Проверка...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-b4d2720fbdd29f",
+      "title": "Нужны форумные крауд-ссылки для 3 проектов (разные языки)",
+      "url": "https://freelancehunt.com/project/potribni-forumni-kraud-posilannya-dlya-proektiv/1667495.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T10:44:08+00:00",
+      "summary": "Добрый день, коллеги!Ищем исполнителей для размещения форумных крауд-ссылок для нескольких проектов на разных языках.Проект 1: веб-агентство полного цикла Язык: английский. Гео: Великобритания, США, Канада. Темы должны быть проиндексированными и не заспамленными.Проект 2: онлайн-платформа, бизнес-каталог...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-0a1b8f7445a81e",
+      "title": "Обновление и безопасность WordPress – Elementor Pro, Crocoblock, PHP",
+      "url": "https://freelancehunt.com/project/aktualizacja-zabezpieczenie-wordpress-elementor/1667494.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T10:35:10+00:00",
+      "summary": "Закажу комплексное техническое упорядочение существующего корпоративного сайта www.netnawigator.pl. Сайт работает, не требует изменения внешнего вида или перестройки. Выявленные проблемы: Устаревшая версия PHP 7.4. 21 плагин и тема, требующие обновления. Устаревший Elementor и Elementor Pro. Многочисленные...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-4bd6e5bffbc03e",
+      "title": "Ищу специалиста по крауд-маркетингу — рынок США",
+      "url": "https://freelancehunt.com/project/shukayu-spetsialista-kraud-marketingu-rinok/1667493.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T10:32:02+00:00",
+      "summary": "Проект: сайт по продаже дверей во Флориде, США. Задача: размещение качественных крауд-ссылок на страницы категорий для улучшения ссылочного профиля и SEO-продвижения сайта.1. Требования к площадкам География: США, приоритет — Флорида, Майами. Язык: английский. Тематика: двери, строительство, ремонт,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-42112cc32b4ddd",
+      "title": "Добавить страницу с галереей на сайт WP",
+      "url": "https://freelancehunt.com/project/dodati-storinku-galereeyu-na-sayt/1667490.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T10:28:22+00:00",
+      "summary": "Необходимо добавить страницу с галереей на сайт WP. Это будет 300+ фото, которые пользователи смогут скачать. По 1 шт, не все сразу. Для сетки нужны миниатюры (50-100 КБ), для просмотра в lightbox версия 1600 px (300-500 КБ), а 2 МБ-файл отдается только при нажатии «Скачать». Также настройка lazy...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f082dc90a1fa9a",
+      "title": "Перенос сайта стоматологии с Joomla 3 на WordPress (Kadence/GeneratePress) «под ключ» с редиректами",
+      "url": "https://freelancehunt.com/project/perenos-sayta-stomatologii-joomla/1667484.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:56:33+00:00",
+      "summary": "Описание задачи: Нужно перенести действующий сайт сети стоматологических кабинетов (Харьков, 4 локации) со старой Joomla 3 (https://gemchug.org.ua) на современный, быстрый WordPress «под ключ» с сохранением позиций в Google. Контента немного (около 30–40 страниц и статей), поэтому нужен чистый ручной...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-fd96669a51d30c",
+      "title": "Настроить таргетированную рекламу в Instagram (Meta Ads) на Алматы для каталога массажа и SPA",
+      "url": "https://freelancehunt.com/project/nastroit-targetirovannuyu-reklamu-instagram-meta/1667483.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:49:48+00:00",
+      "summary": "Что нужно сделать: Настроить и запустить рекламную кампанию в Meta Ads (Instagram) на город Алматы для сайта pro-body.kz — каталога салонов и мастеров массажа и SPA. Цель — переходы на сайт и обращения к мастерам (событие пикселя WhatsApp_Catalog — клик по WhatsApp в каталоге). На сайте стоит Google...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-5282bf054589bf",
+      "title": "Рассылка сообщений по базе пользователей (20% от сделки) - 1000UAH",
+      "url": "https://freelancehunt.com/project/rozsilka-povidomlen-po-bazi-koristuvachiv-20/1667477.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:27:53+00:00",
+      "summary": "Нужен специалист по рассылкам сообщений пользователям (мессенджеры / соцсети) для привлечения клиентов в нашу IT-команду. Направления нашей команды: • разработка сайтов (лендинги, интернет-магазины, корпоративные сайты, вебсервисы); • создание мобильных и веб-приложений; • кодинг, написание скриптов,...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f0d4c11e1d7282",
+      "title": "Рассылка сообщений по базе пользователей (20% от сделки) - 1000UAH",
+      "url": "https://freelancehunt.com/project/rozsilka-povidomlen-po-bazi-koristuvachiv-20/1667478.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:27:53+00:00",
+      "summary": "Нужен специалист по рассылкам сообщений пользователям (мессенджеры / соцсети) для привлечения клиентов в нашу IT-команду. Направления нашей команды: • разработка сайтов (лендинги, интернет-магазины, корпоративные сайты, вебсервисы); • создание мобильных и веб-приложений; • кодинг, написание скриптов,...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-79a72659817184",
+      "title": "Менеджер сайта / Вебмастер",
+      "url": "https://freelancehunt.com/project/website-manager-webmaster/1667465.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T08:15:01+00:00",
+      "summary": "Техническая поддержка сайта, наполнение, структура, работоспособность форм и интеграций, непосредственно программирование и разработка функционала сайта. Ищем специалиста для долгосрочного сотрудничества, сопровождения действующего и разработки нового сайта. Своевременная честная оплата.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-9ab3d3df0e7dad",
+      "title": "UX/UI-дизайнера для разработки дизайна мебельного интернет-магазина",
+      "url": "https://freelancehunt.com/project/ux-ui-dizaynera-dlya-razrabotki-dizayna-mebelnogo-internet-magazina/1667462.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T08:05:38+00:00",
+      "summary": "Ищу опытного дизайнера для разработки дизайна интернет-магазина мебели. Магазин сейчас разрабатывается на WordPress + WooCommerce с использованием Elementor. Есть представления о структуре сайта, некоторые решения и изображения. Но хочу привлечь профессионального дизайнера, который сможет оценить идеи,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-20bd26bbcc99ed",
@@ -62,28 +172,6 @@
       "budget": 15000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1075eb3ca064b5",
-      "title": "Нужен специалист по Joomla для обновления сайта и PHP - 5000UAH",
-      "url": "https://freelancehunt.com/project/potriben-spetsialist-joomla-dlya-onovlennya/1667356.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T15:09:21+00:00",
-      "summary": "Ищу опытного веб-разработчика, который специализируется на CMS Joomla и имеет практический опыт миграции устаревших сайтов на современные версии PHP и Joomla. Текущее состояние сайта: * CMS: Joomla 3.10.12. * PHP: 5.6.40. * Хостинг: Mirohost. * Сайт работает, но использует устаревшее программное обеспечение...",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a434b19731bfef",
-      "title": "Пайпспарк - 5000UAH",
-      "url": "https://freelancehunt.com/project/pipespark/1667355.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-11-30T15:01:01+00:00",
-      "summary": "Нужен лендинг для лидген-агентства. Продаем услуги по B2B-аутричу для сервисных компаний. На странице должны быть наши услуги и возможность записаться на звонок с нами.",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     }
   ]
 }
