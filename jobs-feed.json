@@ -1,11 +1,22 @@
 {
-  "updatedAt": "2026-12-01T18:14:06.494392+00:00",
+  "updatedAt": "2026-12-01T22:08:02.107557+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-50e3f5775850c5",
+      "title": "Наполнение сайта и ведение соц.сетей по услугам ландшафтного дизайна - 27000UAH",
+      "url": "https://freelancehunt.com/project/napovnennya-saytu-ta-vedennya-sots-merezh/1667600.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T18:27:52+00:00",
+      "summary": "Мы студия ландшафтного дизайна, работаем на рынке уже более 10 лет Есть намерение развить сайт и привлечь специалистов к рекламе в соц.сетях",
+      "budget": 27000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-ea459aef4c28dc",
       "title": "Создание простого Landing Page на WordPress",
@@ -365,17 +376,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-21T06:05:56+00:00",
       "summary": "Нужно создать сайт / смм панель. Работа как через апи, так и ручные заказы. Минимализм в дизайне. Структура главная страница с формой регистрации / форма входа, страница...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-218d60836599f8",
-      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
-      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-20T06:10:37+00:00",
-      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
