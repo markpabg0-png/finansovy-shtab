@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Финансовый штаб</title>
+<title>n7</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="./interface.css?v=graphite-red-1">
 <meta name="theme-color" content="#18191c">
@@ -181,10 +181,42 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 #fitness .shop-photo:focus-visible{outline-offset:2px}
 #fitness .shop-row[hidden]{display:none!important}
 </style>
+<style id="n7-dashboard-v1">
+.n7-brand{font-weight:900;font-size:26px;letter-spacing:-2px;font-style:italic;line-height:1}.n7-brand em{color:var(--active);font-style:inherit}
+.n7-kicker{font-size:.72rem;letter-spacing:1.6px;font-weight:800;color:var(--active)}
+.n7-hero{background:linear-gradient(145deg,#32232a,#242529 68%);border-color:#54343e}
+.n7-title{font-size:clamp(28px,8vw,42px);letter-spacing:-1.6px;font-weight:800;line-height:1.12;margin:6px 0}
+.n7-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.n7-grid>*{min-width:0}
+.n7-metric{display:block;text-align:left;background:#1b1c20;border:1px solid #3c3d42;border-radius:12px;padding:12px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.n7-metric small{display:block;color:var(--muted);font-size:.76rem;line-height:1.3}
+.n7-metric strong{display:block;font-size:clamp(18px,5.5vw,25px);line-height:1.2;margin:5px 0 0;font-variant-numeric:tabular-nums}
+.n7-track{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin:12px 0 7px}
+.n7-track i{height:100%;display:block;background:var(--active);width:0}
+.n7-faith{border-color:#66563c;background:linear-gradient(140deg,#332d23,#242529 80%)}
+.n7-faith .n7-kicker,.n7-gold{color:#dec18b}.n7-faith .n7-track i{background:#dec18b}
+.n7-line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.n7-line>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.n7-check{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);cursor:pointer}
+.n7-check:last-child{border:0}.n7-check span{flex:1;min-width:0}
+.n7-check input[type=checkbox],#n7PrayerRows input[type=checkbox]{display:block;width:22px;min-width:22px;max-width:22px;height:22px;padding:0;margin:0;accent-color:var(--red);flex:0 0 22px}
+.n7-faith input[type=checkbox],#prayer input[type=checkbox]{accent-color:#dec18b}
+.n7-note{font-size:.8rem;color:var(--muted);line-height:1.5;margin:8px 0}
+.n7-full{width:100%;margin-top:8px}
+.n7-primary{background:var(--red);border-color:var(--red);color:white}
+.n7-prayer-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,112px) 25px;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.n7-prayer-row:last-child{border:0}.n7-prayer-row>*{min-width:0}
+#n7PrayerRows input[type=time]{width:100%;max-width:100%;min-width:0;padding:7px;margin:0;min-height:44px;font-size:16px}
+.n7-prayer-row small{display:block;font-size:.73rem;color:var(--muted)}
+.n7-shift-row{padding:10px 0;border-bottom:1px solid var(--line)}.n7-shift-row:last-child{border:0}
+.n7-shift-row button{font-size:.8rem;min-height:40px}
+.n7-compact{font-size:.85rem;padding:9px 5px}
+@media(max-width:350px){.n7-grid{gap:6px}.n7-metric{padding:9px}.n7-prayer-row{grid-template-columns:minmax(0,1fr) minmax(0,92px) 23px;gap:5px}}
+</style>
 </head>
 <body>
 <svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
-<header class="app-header"><h1>Финансовый штаб</h1><button id="closeApp" type="button" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></header>
+<header class="app-header"><h1 class="n7-brand" aria-label="n7">n<em>7</em></h1><button id="closeApp" type="button" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></header>
 <nav class="bottom-tabs" aria-label="Разделы"><button data-page="home" onclick="show('home')" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Главная</span></button><button data-page="schedule" onclick="show('schedule')" ><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>Платежи</span></button><button data-page="work" onclick="show('work')" ><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span>Работа</span></button><button data-page="fitness" onclick="show('fitness')" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg><span>Спорт</span></button><button data-page="more" onclick="show('more')" ><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg><span>Ещё</span></button></nav>
 
 <section id="more" class="hidden">
@@ -227,7 +259,12 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 </div>
 </section>
 <section id="home">
-<h2>Главная</h2>
+<div class="section n7-hero"><div class="n7-line"><div><div class="n7-kicker">n7 / ЛИЧНЫЙ ШТАБ</div><div class="n7-title">Мой день</div></div><small class="muted" id="n7Date"></small></div><p class="muted" style="margin:0">Вера · дисциплина · развитие</p></div>
+<div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-line" style="margin-top:8px"><h3 style="margin:0">Намаз</h3><b class="n7-gold" id="n7HomePrayerCount">0 / 5</b></div><div class="n7-track"><i id="n7HomePrayerBar"></i></div><p id="n7HomeNext" class="muted" style="margin:5px 0 0">Настрой расписание молитв</p><button class="n7-full" type="button" onclick="show('prayer')">Открыть намаз</button></div>
+<div class="section"><div class="n7-kicker">n7 WORK</div><div class="n7-line"><h3 style="margin:8px 0">Рабочая цель</h3><button type="button" class="n7-compact" onclick="show('work');document.getElementById('n7Shift').scrollIntoView({block:'start'})">Записать смену</button></div><div class="n7-grid"><div class="n7-metric"><small>Начислено сегодня</small><strong id="n7TodayEarned">0 ₽</strong></div><div class="n7-metric"><small>Выполнено</small><strong id="n7TodayMeters">0 м</strong></div></div><div class="n7-track"><i id="n7WorkBar"></i></div><small class="muted" id="n7WorkGoal"></small></div>
+<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=food]').click()"><small>n7 MASS · Питание</small><strong id="n7Food">0 ккал</strong><small id="n7FoodGoal">Цель 3100 ккал</small></button><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=weight]').click()"><small>n7 MASS · Вес</small><strong id="n7Weight">—</strong><small>Дневник веса</small></button><button type="button" class="n7-metric" onclick="show('income')"><small>Получено сегодня</small><strong id="n7CashIn">0 ₽</strong></button><button type="button" class="n7-metric" onclick="show('expenses')"><small>Расходы сегодня</small><strong id="n7CashOut">0 ₽</strong></button></div>
+<div class="section"><h3>Задачи дня</h3><div id="n7Tasks"></div><small class="muted" id="n7TaskCount"></small></div>
+<div class="section"><h3>Итоги дня</h3><div id="n7Report"></div><button type="button" class="n7-full" id="n7CopyReport">Скопировать отчёт</button><p class="n7-note" id="n7ReportStatus" role="status">Отчёт формируется из локальных записей; в Telegram автоматически не отправляется.</p></div>
 <div class="balance-card">
 <div class="balance-label">Баланс по записям</div>
 <strong id="cashBalance">0 ₽</strong>
@@ -237,6 +274,10 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 <button type="button" class="section life-home" onclick="show('fitness');document.querySelector('[data-fit-tab=today]').click()"><span><b>⚡ MASS 70 — мой день</b><small>Питание, тренировки, покупки и акции</small></span>›</button><h3>Последние операции</h3><div class="activity" id="recent"></div>
 </section>
 
+<section id="prayer" class="hidden"><div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-title" lang="ar">بِسْمِ اللَّهِ</div><h3>Намаз</h3><p class="muted" id="n7PrayerNext">Выбери расписание</p><div class="n7-track"><i id="n7PrayerBar"></i></div><p id="n7PrayerCount" class="n7-gold">0 из 5</p><label for="n7PrayerDate">День</label><input id="n7PrayerDate" type="date"><div id="n7PrayerRows"></div><p class="n7-note">Время и отметки сохраняются отдельно для каждого дня. Поля времени можно исправлять вручную.</p></div>
+<div class="section"><h3>Расписание</h3><form id="n7PrayerSettings"><label>Город<input id="n7City" placeholder="Например, Saint Petersburg" maxlength="80" required></label><label>Страна<input id="n7Country" placeholder="Например, Russia" maxlength="80" required></label><label>Часовой пояс<input id="n7Zone" placeholder="Europe/Moscow" maxlength="80" required></label><label>Метод расчёта<select id="n7Method"><option value="3">Всемирная исламская лига</option><option value="14">ДУМ РФ (метод AlAdhan)</option><option value="13">Diyanet</option><option value="1">Карачи</option><option value="2">ISNA</option></select></label><label>Время Асра<select id="n7School"><option value="0">Стандартное</option><option value="1">Ханафитское</option></select></label><button type="submit" class="n7-full n7-primary">Загрузить расписание на выбранный день</button></form><p id="n7PrayerStatus" class="n7-note" role="status">При нажатии город, страна и параметры расчёта отправляются в AlAdhan. Точный адрес и отметки намаза не передаются.</p><p class="n7-note">Расчётное расписание может отличаться от времени местной мечети, особенно в высоких широтах. Сверяй его и исправляй вручную. <a href="https://aladhan.com/prayer-times-api" target="_blank" rel="noopener noreferrer">Источник расчёта</a>.</p></div>
+<div class="section"><h3>Личный календарь</h3><div id="n7PrayerHistory"></div><p class="n7-note">Приватный дневник без рейтингов и штрафов. Отметки хранятся на устройстве. Уведомления при закрытом мини-аппе пока не подключены.</p></div>
+</section>
 <section id="debts" class="hidden">
 <h3>Мои кредиторы</h3><div class="section"><span class="muted">Остаток долга</span><div class="total" id="total"></div></div>
 <div class="section">
@@ -336,6 +377,7 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 </section>
 
 <section id="work" class="hidden">
+<div id="n7Shift" class="section"><div class="n7-kicker">n7 WORK / СДЕЛЬНАЯ РАБОТА</div><h3 style="margin-top:8px">Калькулятор смены</h3><form id="n7ShiftForm"><label>Дата<input type="date" id="n7ShiftDate" required></label><div class="n7-grid"><label>Метры<input type="number" id="n7Meters" min="0.01" max="100000" step="0.01" inputmode="decimal" required></label><label>Ставка, ₽/м<input type="number" id="n7Rate" min="0.01" max="100000" step="0.01" value="100" inputmode="decimal" required></label><label>Часов<input type="number" id="n7Hours" min="0.1" max="24" step="0.1" inputmode="decimal" required></label><label>Цель, ₽/день<input type="number" id="n7Goal" min="1" max="1000000" step="1" value="5000" inputmode="numeric" required></label></div><div class="n7-grid"><div class="n7-metric"><small>Начислено</small><strong id="n7ShiftTotal">—</strong></div><div class="n7-metric"><small>За час</small><strong id="n7Hourly">—</strong></div></div><button class="n7-full n7-primary" type="submit">Сохранить смену</button></form><p class="n7-note" id="n7ShiftStatus" role="status">Начисление не равно полученным деньгам. Запись в доходы — отдельно, когда заплатят.</p><h3 style="margin-top:18px">История смен</h3><div id="n7ShiftHistory"></div></div>
 <h3>Работа</h3><div class="tool-links"><button onclick="showProposal()">Подготовить отклик</button></div>
 <div class="section">
 <b>Задание на сегодня</b>
@@ -410,7 +452,7 @@ function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));render();}
 function show(id){
  document.querySelectorAll('body > section').forEach(section=>section.classList.toggle('hidden',section.id!==id));
- const parent={debts:'schedule',income:'home',expenses:'home',replyExpense:'work',food:'more'};
+ const parent={debts:'schedule',income:'home',expenses:'home',replyExpense:'work',food:'more',prayer:'home'};
  document.querySelectorAll('.bottom-tabs button').forEach(button=>{
   if(button.dataset.page===(parent[id]||id))button.setAttribute('aria-current','page');
   else button.removeAttribute('aria-current');
@@ -908,6 +950,61 @@ if(tg){
  root.addEventListener('click',async e=>{const go=e.target.closest('[data-life-go]');if(go){const b=root.querySelector('[data-fit-tab="'+go.dataset.lifeGo+'"]');if(b){b.click();window.scrollTo(0,0);}return;}if(e.target.closest('[data-fit-tab]')){renderToday();return;}const copy=e.target.closest('[data-life-code]');if(copy){try{await navigator.clipboard.writeText(copy.dataset.lifeCode);copy.textContent='Скопировано';}catch(err){copy.textContent=copy.dataset.lifeCode+' — скопируй вручную';}}});
  root.addEventListener('change',e=>{const t=e.target;if(t.matches('[data-life-task]')){const log=state.days[date()]||(state.days[date()]={});log[t.dataset.lifeTask]=t.checked;save();renderToday();}else if(t.matches('#fitDate,#fitCreatine,#fitShake,[data-meal]'))renderToday();});
  renderToday();loadDeals();calc();
+})();
+</script>
+<script>
+(function n7Dashboard(){
+ const $=id=>document.getElementById(id);
+ if(!$('n7ShiftForm')||!$('n7PrayerRows'))return;
+ const key='n7.dashboard.v1';
+ const read=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{};}catch(e){return {};}};
+ const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
+ const old=read(key);
+ const state={days:obj(old.days),prayers:obj(old.prayers),shifts:Array.isArray(old.shifts)?old.shifts:[],settings:{city:'',country:'',zone:Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC',method:'3',school:'0',...obj(old.settings)},goal:Number(old.goal)>0?Number(old.goal):5000,rate:Number(old.rate)>0?Number(old.rate):100};
+ const names=[['Fajr','Фаджр','Утренний'],['Dhuhr','Зухр','Полуденный'],['Asr','Аср','Предвечерний'],['Maghrib','Магриб','Вечерний'],['Isha','Иша','Ночной']];
+ const tasks=[['plan','Составить план на день'],['work','Выполнить план по работе'],['food','Позаботиться о питании'],['finance','Записать доходы и расходы'],['rest','Выделить время на восстановление']];
+ const fmt=n=>Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:2});
+ const rub=n=>fmt(n)+' ₽';
+ const validDate=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d);
+ const validTime=t=>typeof t==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+ function clock(zone){let f;try{f=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});}catch(e){f=new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});}const p=Object.fromEntries(f.formatToParts(new Date()).map(x=>[x.type,x.value]));return {date:p.year+'-'+p.month+'-'+p.day,minute:Number(p.hour)*60+Number(p.minute)};}
+ const today=()=>clock().date;
+ const prayerToday=()=>clock(state.settings.zone).date;
+ const prayerDay=d=>state.prayers[d]||(state.prayers[d]={times:{},done:{}});
+ function persist(status){try{localStorage.setItem(key,JSON.stringify(state));return true;}catch(e){if(status)$(status).textContent='Ошибка сохранения: хранилище недоступно.';return false;}}
+ const percentage=(n,d)=>Math.min(100,Math.max(0,d>0?n/d*100:0));
+ const bar=(id,n)=>$(id).style.width=n+'%';
+ function nextPrayer(){const c=clock(state.settings.zone),p=state.prayers[c.date];for(const [k,n] of names){const t=p?.times?.[k];if(!validTime(t))continue;const [h,m]=t.split(':').map(Number),delta=h*60+m-c.minute;if(delta>=0)return 'Следующий: '+n+' · '+t+' · '+Math.floor(delta/60)+' ч '+delta%60+' мин';}
+ return names.some(([k])=>validTime(p?.times?.[k]))?'Сегодня расчётные времена закончились. Загрузи расписание на завтра.':'Настрой расписание на сегодня';}
+ const doneCount=d=>names.filter(([k])=>state.prayers[d]?.done?.[k]).length;
+ function metrics(){
+ const d=today(),p=prayerToday(),fit=read('mass70.v1'),day=fit.days?.[d]||{},cals=[710,420,720,350,660,250].reduce((a,c,i)=>a+(day.meals?.[i]?c:0),0)+(day.shake?400:0);
+ const w=Object.entries(obj(fit.weights)).filter(([d,v])=>validDate(d)&&typeof v==='number'&&Number.isFinite(v)).sort((a,b)=>a[0].localeCompare(b[0]));
+ const entries=Array.isArray(data.entries)?data.entries:[],cashIn=entries.filter(e=>e.date===d&&e.type==='income').reduce((a,e)=>a+(Number(e.amount)||0),0),cashOut=entries.filter(e=>e.date===d&&['expense','payment','aunt'].includes(e.type)).reduce((a,e)=>a+(Number(e.amount)||0),0);
+ const shifts=state.shifts.filter(x=>x.date===d),earned=shifts.reduce((a,x)=>a+Number(x.meters)*Number(x.rate),0),meters=shifts.reduce((a,x)=>a+Number(x.meters),0);
+ return {d,p,cals,target:Number(fit.target)||3100,weight:w.length?w[w.length-1][1]:null,cashIn,cashOut,earned,meters,prayers:doneCount(p),creatine:!!day.creatine};
+ }
+ function renderHome(){const m=metrics();$('n7Date').textContent=m.d.split('-').reverse().join('.');$('n7HomePrayerCount').textContent=m.prayers+' / 5';bar('n7HomePrayerBar',m.prayers*20);$('n7HomeNext').textContent=nextPrayer();$('n7TodayEarned').textContent=rub(m.earned);$('n7TodayMeters').textContent=fmt(m.meters)+' м';bar('n7WorkBar',percentage(m.earned,state.goal));$('n7WorkGoal').textContent=rub(m.earned)+' из '+rub(state.goal)+' · начисления, не баланс';$('n7Food').textContent=fmt(m.cals)+' ккал';$('n7FoodGoal').textContent='Цель '+fmt(m.target)+' ккал';$('n7Weight').textContent=m.weight===null?'Нет замера':fmt(m.weight)+' кг';$('n7CashIn').textContent=rub(m.cashIn);$('n7CashOut').textContent=rub(m.cashOut);
+ const log=obj(state.days[m.d]);$('n7Tasks').replaceChildren();tasks.forEach(([k,n])=>{const l=document.createElement('label');l.className='n7-check';const c=document.createElement('input');c.type='checkbox';c.checked=!!log[k];c.onchange=()=>{state.days[m.d]=obj(state.days[m.d]);state.days[m.d][k]=c.checked;persist('n7ReportStatus');renderHome();};const t=document.createElement('span');t.textContent=n;l.append(c,t);$('n7Tasks').append(l);});$('n7TaskCount').textContent=tasks.filter(([k])=>log[k]).length+' / '+tasks.length+' задач';
+ $('n7Report').replaceChildren();report(m).forEach(([a,b])=>{const row=document.createElement('div');row.className='n7-line item';const t=document.createElement('small');t.className='muted';t.textContent=a;const v=document.createElement('b');v.textContent=b;row.append(t,v);$('n7Report').append(row);});}
+ function report(m){return [['Намаз',m.prayers+' / 5'],['Начислено за смены',rub(m.earned)],['Получено по записям',rub(m.cashIn)],['Расходы и выплаты',rub(m.cashOut)],['Денежный итог',rub(m.cashIn-m.cashOut)],['Объём работ',fmt(m.meters)+' м'],['Питание',fmt(m.cals)+' / '+fmt(m.target)+' ккал'],['Креатин',m.creatine?'Отмечен':'Нет отметки']];}
+ $('n7CopyReport').onclick=async()=>{const m=metrics(),str='n7 — '+m.d+'\n'+report(m).map(x=>x.join(': ')).join('\n');try{await navigator.clipboard.writeText(str);$('n7ReportStatus').textContent='Отчёт скопирован.';}catch(e){$('n7ReportStatus').textContent='Не удалось скопировать. Отчёт можно сохранить скриншотом.';}};
+ $('n7PrayerDate').value=prayerToday();['City','Country','Zone','Method','School'].forEach(k=>$('n7'+k).value=state.settings[k.toLowerCase()]);
+ function renderPrayer(){const d=$('n7PrayerDate').value||prayerToday(),p=prayerDay(d);p.times=obj(p.times);p.done=obj(p.done);const root=$('n7PrayerRows');root.replaceChildren();names.forEach(([k,n,desc])=>{const row=document.createElement('div');row.className='n7-prayer-row';const label=document.createElement('label');label.htmlFor='n7time'+k;label.textContent=n;const small=document.createElement('small');small.textContent=desc;label.append(small);const t=document.createElement('input');t.type='time';t.id='n7time'+k;t.value=validTime(p.times[k])?p.times[k]:'';t.setAttribute('aria-label','Время '+n);t.onchange=()=>{p.times[k]=t.value;p.source='Ручная корректировка';persist('n7PrayerStatus');updatePrayerCounts();};const c=document.createElement('input');c.type='checkbox';c.checked=!!p.done[k];c.setAttribute('aria-label','Отметить '+n);c.onchange=()=>{p.done[k]=c.checked;persist('n7PrayerStatus');updatePrayerCounts();};row.append(label,t,c);root.append(row);});updatePrayerCounts();}
+ function updatePrayerCounts(){const d=$('n7PrayerDate').value||prayerToday(),p=state.prayers[d];const count=doneCount(d);$('n7PrayerCount').textContent=count+' из 5'+(p?.source?' · '+p.source:'');bar('n7PrayerBar',count*20);$('n7PrayerNext').textContent=d===prayerToday()?nextPrayer():'Расписание на '+d;const root=$('n7PrayerHistory');root.replaceChildren();Object.keys(state.prayers).filter(d=>validDate(d)&&names.some(([k])=>state.prayers[d]?.done?.[k])).sort().reverse().slice(0,30).forEach(d=>{const row=document.createElement('div');row.className='n7-line item';const a=document.createElement('span');a.textContent=d;const b=document.createElement('b');b.textContent=doneCount(d)+' / 5';row.append(a,b);root.append(row);});if(!root.children.length)root.textContent='Пока нет отметок.';renderHome();}
+ $('n7PrayerDate').onchange=renderPrayer;
+ $('n7PrayerSettings').onsubmit=async e=>{e.preventDefault();const d=$('n7PrayerDate').value,st={city:$('n7City').value.trim(),country:$('n7Country').value.trim(),zone:$('n7Zone').value.trim(),method:$('n7Method').value,school:$('n7School').value};if(!validDate(d)||!st.city||!st.country)return;try{new Intl.DateTimeFormat('en',{timeZone:st.zone});}catch(e){$('n7PrayerStatus').textContent='Проверь часовой пояс, например Europe/Moscow.';return;}if(!confirm('Загрузить расчётные времена на '+d+'? Время этого дня будет заменено; отметки сохранятся.'))return;state.settings=st;persist('n7PrayerStatus');const btn=e.target.querySelector('button');btn.disabled=true;$('n7PrayerStatus').textContent='Загрузка расписания…';try{const q=new URLSearchParams({city:st.city,country:st.country,method:st.method,school:st.school,timezonestring:st.zone,latitudeAdjustmentMethod:'1'});const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);let response;try{response=await fetch('https://api.aladhan.com/v1/timingsByCity/'+d.split('-').reverse().join('-')+'?'+q,{signal:controller.signal});}finally{clearTimeout(timeout);}if(!response.ok)throw Error('http');const json=await response.json();const timings=json?.data?.timings;if(Number(json.code)!==200||!timings)throw Error('data');const times={};for(const [k] of names){const t=String(timings[k]||'').slice(0,5);if(!validTime(t))throw Error('time');times[k]=t;}const p=prayerDay(d);p.times=times;p.source='AlAdhan, расчётное время';if(persist('n7PrayerStatus'))$('n7PrayerStatus').textContent='Расписание загружено. Сверь время с местной мечетью.';renderPrayer();}catch(e){$('n7PrayerStatus').textContent='Не удалось загрузить. Введи время вручную или повтори запрос.';}finally{btn.disabled=false;}};
+ $('n7ShiftDate').value=today();$('n7ShiftDate').max=today();$('n7Rate').value=state.rate;$('n7Goal').value=state.goal;
+ function calc(){const m=Number($('n7Meters').value),r=Number($('n7Rate').value),h=Number($('n7Hours').value),total=m*r;$('n7ShiftTotal').textContent=m>0&&r>0?rub(total):'—';$('n7Hourly').textContent=h>0&&total>0?rub(total/h):'—';}
+ ['n7Meters','n7Rate','n7Hours'].forEach(id=>$(id).oninput=calc);
+ $('n7Goal').onchange=e=>{const n=Number(e.target.value);if(e.target.checkValidity()&&n>0){state.goal=n;persist('n7ShiftStatus');renderHome();}else e.target.value=state.goal;};
+ $('n7ShiftForm').onsubmit=e=>{e.preventDefault();if(!e.target.checkValidity())return;const date=$('n7ShiftDate').value,meters=Number($('n7Meters').value),rate=Number($('n7Rate').value),hours=Number($('n7Hours').value),goal=Number($('n7Goal').value);if(!validDate(date)||date>today()||![meters,rate,hours,goal].every(n=>Number.isFinite(n)&&n>0)||hours>24)return;state.shifts.push({id:makeId(),date,meters,rate,hours});state.rate=rate;state.goal=goal;if(persist('n7ShiftStatus'))$('n7ShiftStatus').textContent='Смена сохранена. Начислено '+rub(meters*rate)+'.';$('n7Meters').value='';$('n7Hours').value='';calc();renderShifts();renderHome();};
+ function renderShifts(){const root=$('n7ShiftHistory');root.replaceChildren();state.shifts.slice().sort((a,b)=>b.date.localeCompare(a.date)).forEach(x=>{const row=document.createElement('div');row.className='n7-shift-row';const a=document.createElement('div');a.className='n7-line';const title=document.createElement('b');title.textContent=x.date+' · '+fmt(x.meters)+' м';const val=document.createElement('b');val.textContent=rub(x.meters*x.rate);a.append(title,val);const desc=document.createElement('p');desc.className='n7-note';desc.textContent=fmt(x.hours)+' ч · '+rub(x.rate)+'/м · '+rub(x.meters*x.rate/x.hours)+'/ч';const actions=document.createElement('div');actions.className='small-actions';const pay=document.createElement('button');pay.type='button';const has=data.entries.some(e=>e.n7ShiftId===x.id);pay.textContent=has?'Оплата учтена':'Получил оплату';pay.disabled=has;pay.onclick=()=>{if(data.entries.some(e=>e.n7ShiftId===x.id))return;const amount=Math.round(x.meters*x.rate*100)/100;if(!confirm('Записать полученную сегодня оплату '+rub(amount)+' в доходы? Если уже записывал её вручную, не добавляй повторно.'))return;data.entries.push({id:makeId(),type:'income',amount,date:today(),note:'Оплата сдельной смены '+x.date,n7ShiftId:x.id});save();renderShifts();renderHome();};const del=document.createElement('button');del.type='button';del.className='danger';del.textContent='Удалить смену';del.onclick=()=>{if(!confirm('Удалить смену? Связанные финансовые операции не удаляются.'))return;state.shifts=state.shifts.filter(y=>y.id!==x.id);persist('n7ShiftStatus');renderShifts();renderHome();};actions.append(pay,del);row.append(a,desc,actions);root.append(row);});if(!root.children.length)root.textContent='Пока смен нет.';}
+ // Refresh read-only dashboard after navigation or another section saves its data.
+ const originalShow=show;window.show=function(id){originalShow(id);if(id==='home')renderHome();if(id==='work')renderShifts();if(id==='prayer')renderPrayer();};
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){renderHome();updatePrayerCounts();}});
+ setInterval(()=>{if(!document.hidden){$('n7HomeNext').textContent=nextPrayer();if($('n7PrayerDate').value===prayerToday())$('n7PrayerNext').textContent=nextPrayer();}},30000);
+ renderPrayer();renderShifts();calc();renderHome();
 })();
 </script>
 </body>
