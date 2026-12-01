@@ -37,6 +37,68 @@
 #fitness .fit-history{max-height:280px;overflow:auto}
 #fitness .fit-history button{min-height:36px;font-size:.78rem}
 </style>
+<style id="responsive-layout-v2">
+/* Intrinsic sizing: keep text and native iOS inputs inside their cards. */
+html{width:100%;min-width:0}
+body{width:100%;min-width:0;padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}
+body > section{width:100%;min-width:0;max-width:var(--measure)}
+.section,.balance-card,.debt-chart,.debt-progress-card,.activity,form,details,summary{min-width:0;max-width:100%}
+h1,h2,h3,p,label,button,small,b,strong,span,dt,dd,summary,.muted,.item,.feed-job{overflow-wrap:anywhere;word-break:normal}
+button{min-width:0;max-width:100%;white-space:normal;line-height:1.3}
+input,select,textarea{display:block;width:100%;min-width:0;max-width:100%;font-size:16px}
+input[type=date],input[type=month]{display:block;min-width:0;max-width:100%;width:100%;-webkit-appearance:none;appearance:none;text-align:left;min-height:46px}
+input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-and-time-value{text-align:left;min-width:0}
+.actions,.p2p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.actions>* ,.p2p-grid>*{min-width:0}
+.next-payment{display:grid;grid-template-columns:22px minmax(0,1fr) minmax(0,1fr);align-items:center}
+.next-value{min-width:0;max-width:100%;margin-left:0;overflow-wrap:anywhere}
+.activity summary{display:grid;grid-template-columns:21px minmax(0,1fr) minmax(0,42%);gap:10px}
+.entry-name,.entry-sum{min-width:0;overflow-wrap:anywhere}
+.entry-sum{text-align:right}
+.plan-head,.debt-chart-head,.debt-bar-label,.debt-progress-top,.debt-progress-figures{flex-wrap:wrap;gap:6px 12px}
+.plan-head>*,.debt-chart-head>*,.debt-bar-label>*,.debt-progress-top>*,.debt-progress-figures>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.debt-progress-figures>span{flex:1 1 105px}
+#more dl{grid-template-columns:minmax(0,1fr) minmax(0,45%)}
+#more dt,#more dd{min-width:0;overflow-wrap:anywhere}
+.bottom-tabs{width:100%;padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.bottom-tabs button{flex:1 1 0;max-width:calc(var(--measure) / 5);min-width:0;padding:7px 2px 6px;font-size:clamp(10px,2.9vw,12px);line-height:1.15}
+.bottom-tabs button span{width:100%;text-align:center;white-space:normal;overflow-wrap:normal}
+#fitness .fit-tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#fitness .fit-tabs button{font-size:clamp(11px,3vw,13px);padding:9px 3px;min-width:0}
+#fitness .fit-grid,#fitness .fit-inputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+#fitness .fit-grid>*,#fitness .fit-inputs>*,#fitness .fit-food>*,#fitness .fit-row>*{min-width:0}
+#fitness .fit-food{grid-template-columns:52px minmax(0,1fr)}
+#fitness .fit-metric strong{font-size:clamp(20px,6vw,25px)}
+#fitness .fit-row{gap:8px;align-items:center}
+#fitness .fit-row>span,#fitness .fit-row>label,#fitness .fit-row>b{flex:1 1 auto}
+#fitness .fit-row>input[type=checkbox],#fitness .fit-food input[type=checkbox]{display:inline-block;width:22px;min-width:22px;max-width:22px;height:22px;flex:0 0 22px;padding:0}
+#fitness .fit-row>input[type=number]{flex:0 1 105px;min-width:70px;max-width:45%}
+#fitness .fit-history button{flex:0 0 auto;max-width:45%}
+#fitness .fit-title{line-height:1.1;overflow-wrap:anywhere}
+#fitness .fit-progress{min-width:0;max-width:100%}
+@media(max-width:390px){
+ body > section{padding-left:12px;padding-right:12px}
+ .section,.debt-chart,.debt-progress-card{padding:13px}
+ .balance-card{padding:16px 13px 0}
+ .activity details{margin:0 10px}
+ .actions{gap:8px}
+ .actions button{font-size:17px}
+ #fitness .fit-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #fitness .fit-tabs button{font-size:13px;padding:10px 6px}
+ #fitness .fit-food{grid-template-columns:44px minmax(0,1fr);gap:10px}
+ #fitness .fit-emoji{min-height:44px;font-size:25px}
+ #fitness .fit-metric{padding:10px}
+ #fitness .fit-inputs{gap:7px}
+}
+@media(max-width:320px){
+ body > section{padding-left:10px;padding-right:10px}
+ .section,.debt-chart,.debt-progress-card{padding:11px}
+ .p2p-grid{grid-template-columns:minmax(0,1fr)}
+ #fitness .fit-food{grid-template-columns:36px minmax(0,1fr);gap:8px}
+ #fitness .fit-emoji{min-height:36px;font-size:21px}
+ .bottom-tabs .icon{width:22px;height:22px}
+}
+</style>
 </head>
 <body>
 <svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
@@ -158,7 +220,7 @@
 <div class="fit-progress" role="progressbar" aria-label="Прогресс набора массы" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="fitMassProgress"><i></i></div><div class="fit-row"><small id="fitGain">Набрано 0 кг</small><small id="fitRemain">Осталось 10 кг</small></div></div>
 <div class="fit-tabs" aria-label="Фитнес"><button type="button" data-fit-tab="workout" aria-pressed="true">Тренировки</button><button type="button" data-fit-tab="food" aria-pressed="false">Питание</button><button type="button" data-fit-tab="weight" aria-pressed="false">Вес</button><button type="button" data-fit-tab="creatine" aria-pressed="false">Креатин</button></div>
 <div class="section"><label for="fitDate">День дневника</label><input id="fitDate" type="date" style="margin-bottom:0"><p class="fit-note" id="fitStatus" role="status" style="margin:8px 0 0">Записи сохраняются на этом устройстве.</p></div>
-<div data-fit-panel="workout"><div class="section"><h3>Силовые тренировки</h3><p class="muted">Первые 2 недели — A и B с интервалом от 48 часов. C добавляй только при хорошем восстановлении.</p><div class="fit-grid" style="grid-template-columns:repeat(3,1fr)"><button data-fit-plan="A" aria-pressed="true">A</button><button data-fit-plan="B" aria-pressed="false">B</button><button data-fit-plan="C" aria-pressed="false">C</button></div><div class="fit-progress" id="fitWorkoutProgress"><i></i></div><p class="muted" id="fitWorkoutCount"></p><div id="fitExercises"></div></div><div class="section"><h3>Прогрессия</h3><p>1–2 недели: 2 подхода, техника. 3–4: до 3 подходов при хорошем восстановлении. 5–12: постепенно увеличивай вес, когда все повторения выполняются с запасом 2–3.</p><p class="fit-note">Разминка 5–10 минут, отдых 2–3 минуты, тренировка 40–60 минут. Жим штанги — со страховкой. Веса пробные; при боли остановись.</p><p class="fit-note">Молотки: 10 кг × 10 → 11 → 12 повторений, затем минимальный доступный шаг веса.</p></div></div>
+<div data-fit-panel="workout"><div class="section"><h3>Силовые тренировки</h3><p class="muted">Первые 2 недели — A и B с интервалом от 48 часов. C добавляй только при хорошем восстановлении.</p><div class="fit-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))"><button data-fit-plan="A" aria-pressed="true">A</button><button data-fit-plan="B" aria-pressed="false">B</button><button data-fit-plan="C" aria-pressed="false">C</button></div><div class="fit-progress" id="fitWorkoutProgress"><i></i></div><p class="muted" id="fitWorkoutCount"></p><div id="fitExercises"></div></div><div class="section"><h3>Прогрессия</h3><p>1–2 недели: 2 подхода, техника. 3–4: до 3 подходов при хорошем восстановлении. 5–12: постепенно увеличивай вес, когда все повторения выполняются с запасом 2–3.</p><p class="fit-note">Разминка 5–10 минут, отдых 2–3 минуты, тренировка 40–60 минут. Жим штанги — со страховкой. Веса пробные; при боли остановись.</p><p class="fit-note">Молотки: 10 кг × 10 → 11 → 12 повторений, затем минимальный доступный шаг веса.</p></div></div>
 <div data-fit-panel="food" hidden><div class="section"><h3>Дневной рацион</h3><div class="total" id="fitCalories"></div><div class="fit-progress" id="fitFoodProgress"><i></i></div><div class="fit-row"><label for="fitTarget">Цель, ккал/сутки</label><input id="fitTarget" type="number" min="1500" max="6000" step="50" style="width:105px"></div><p class="fit-note">Старт: около 3100 ккал, белок около 120 г. Если средний вес не растёт 2 недели, прибавь 150–250 ккал. Калорийность порций приблизительная.</p></div><div id="fitMeals"></div><div class="section"><h3>🥤 Домашний гейнер</h3><p>Молоко 300 мл, овсянка 80 г, арахисовая паста 40 г, банан, мёд 15 г. Смешай в блендере.</p><label class="fit-row"><span>Дополнительно ≈ 400 ккал (½ порции)</span><input type="checkbox" id="fitShake"></label><p class="fit-note">Крупы и макароны указаны в сухом виде. Мясо — готовое. Не добавляй коктейль автоматически, ориентируйся на вес и аппетит.</p></div></div>
 <div data-fit-panel="weight" hidden><div class="section"><h3>Дневник веса</h3><form id="fitWeightForm"><label for="fitWeight">Вес утром, кг</label><input id="fitWeight" type="number" min="30" max="250" step="0.1" inputmode="decimal" required><button class="fit-primary" style="width:100%;margin-top:10px">Сохранить вес</button></form><p class="fit-note" style="margin:10px 0 0">Взвешивайся в одинаковых условиях. Целевой темп 0,25–0,5 кг в неделю; 10 кг обычно требуют нескольких месяцев.</p></div><div class="section"><h3>Динамика</h3><div id="fitChart"></div><div class="fit-row"><span class="muted">Среднее за последние 7 дней</span><b id="fitAverage">—</b></div><div id="fitWeightHistory" class="fit-history"></div></div></div>
 <div data-fit-panel="creatine" hidden><div class="section"><div class="fit-kicker">ДОБАВКИ</div><h3 style="margin-top:8px">Креатин моногидрат</h3><div class="fit-title">3 г / день</div><p>Каждый день, включая отдых. Время приёма не принципиально. Фаза загрузки не нужна.</p><label class="fit-row"><b>Сегодня принял 3 г</b><input type="checkbox" id="fitCreatine"></label><div class="fit-progress" id="fitCreatineProgress"><i></i></div><p id="fitCreatineCount" class="muted"></p><p>300 г хватит примерно на 100 дней при ежедневной дозе 3 г.</p><p class="fit-note">Необязательная добавка. При заболеваниях почек сначала проконсультируйся с врачом. Прибавка воды в мышцах не равна приросту мышечной ткани.</p></div><div class="section"><h3>Восстановление</h3><p>Спи 8–9 часов, регулярно пей воду, учитывай физическую работу. При низкой массе тела желательно пройти медицинский осмотр.</p></div></div>
