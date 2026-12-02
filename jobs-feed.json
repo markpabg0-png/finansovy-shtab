@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:22:36.502017+00:00",
+  "updatedAt": "2026-12-02T10:46:47.047548+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -9,12 +9,12 @@
   ],
   "jobs": [
     {
-      "id": "freelancehunt-f53d7b5c46b8e0",
-      "title": "Копирайтер для нашей безопасной платформы стекинга - 3300USD",
-      "url": "https://freelancehunt.com/project/content-writer-for-our-secure-staking/1667650.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-ee591c8d3b0eb7",
+      "title": "Сайт для продажи батончиков на конструкторе",
+      "url": "https://freelancehunt.com/project/sayt-dlya-prodazhu-batonchikyiv-na-konstruktori/1667673.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T05:46:39+00:00",
-      "summary": "Необходимо создать профессиональный, увлекательный и информативный контент для веб-сайта, блога и социальных медиа Stakflow. Стиль написания должен быть ясным, естественным и увлекательным, отражающим идентичность бренда Stakflow как безопасной, надежной и высокопроизводительной инфраструктуры и платформы...",
+      "publishedAt": "2026-12-02T09:18:26+00:00",
+      "summary": "Нужен сайт для стартапа по продаже батончиков. Может быть на конструкторе, интересует интеграция с НП, платежной системой и складом фулфилмента. Также необходимо будет повесить пиксель и аналитику. Подробности в личные сообщения",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -158,6 +158,39 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-01T10:32:02+00:00",
       "summary": "Проект: сайт по продаже дверей во Флориде, США. Задача: размещение качественных крауд-ссылок на страницы категорий для улучшения ссылочного профиля и SEO-продвижения сайта.1. Требования к площадкам География: США, приоритет — Флорида, Майами. Язык: английский. Тематика: двери, строительство, ремонт,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-42112cc32b4ddd",
+      "title": "Добавить страницу с галереей на сайт WP",
+      "url": "https://freelancehunt.com/project/dodati-storinku-galereeyu-na-sayt/1667490.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T10:28:22+00:00",
+      "summary": "Необходимо добавить страницу с галереей на сайт WP. Это будет 300+ фото, которые пользователи смогут скачать. По 1 шт, не все сразу. Для сетки нужны миниатюры (50-100 КБ), для просмотра в lightbox версия 1600 px (300-500 КБ), а 2 МБ-файл отдается только при нажатии «Скачать». Также настройка lazy...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f082dc90a1fa9a",
+      "title": "Перенос сайта стоматологии с Joomla 3 на WordPress (Kadence/GeneratePress) «под ключ» с редиректами",
+      "url": "https://freelancehunt.com/project/perenos-sayta-stomatologii-joomla/1667484.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:56:33+00:00",
+      "summary": "Описание задачи: Нужно перенести действующий сайт сети стоматологических кабинетов (Харьков, 4 локации) со старой Joomla 3 (https://gemchug.org.ua) на современный, быстрый WordPress «под ключ» с сохранением позиций в Google. Контента немного (около 30–40 страниц и статей), поэтому нужен чистый ручной...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-fd96669a51d30c",
+      "title": "Настроить таргетированную рекламу в Instagram (Meta Ads) на Алматы для каталога массажа и SPA",
+      "url": "https://freelancehunt.com/project/nastroit-targetirovannuyu-reklamu-instagram-meta/1667483.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-01T09:49:48+00:00",
+      "summary": "Что нужно сделать: Настроить и запустить рекламную кампанию в Meta Ads (Instagram) на город Алматы для сайта pro-body.kz — каталога салонов и мастеров массажа и SPA. Цель — переходы на сайт и обращения к мастерам (событие пикселя WhatsApp_Catalog — клик по WhatsApp в каталоге). На сайте стоит Google...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
