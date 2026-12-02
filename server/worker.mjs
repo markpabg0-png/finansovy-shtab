@@ -37,11 +37,32 @@ async function requestJSON(url,options){
     return await res.json();
   }finally{clearTimeout(timer);}
 }
+const provider=env=>env.AI_PROVIDER||"cloudflare";
+const defaultModel="@cf/google/gemma-4-26b-a4b-it";
+const defaultSpeech="@cf/openai/whisper-large-v3-turbo";
+function ready(env,speech=false){
+ if(provider(env)==="cloudflare")return typeof env.AI?.run==="function";
+ if(speech)return provider(env)==="openai"&&!!env.AI_API_KEY&&!!env.AI_TRANSCRIBE_MODEL;
+ return ["openai","gemini"].includes(provider(env))&&!!env.AI_API_KEY&&!!env.AI_MODEL;
+}
+function failure(e){
+ const msg=String(e?.message||"");
+ if(/3036|429|quota|free allocation|rate.limit/i.test(msg))return {error:"Дневной лимит ИИ или частота запросов исчерпаны. Используй локальные команды или повтори позже.",status:429};
+ return {error:"ИИ недоступен. Проверь настройки и лимиты сервера.",status:502};
+}
 async function ask(env,message){
+  if(provider(env)==="cloudflare"){
+    if(!ready(env))throw Error("Missing Workers AI binding");
+    const result=await env.AI.run(env.AI_MODEL||defaultModel,{messages:[{role:"system",content:sys},{role:"user",content:message}],max_tokens:700,temperature:0.35,stream:false});
+    const answer=result?.response??result?.choices?.[0]?.message?.content;
+    if(typeof answer!=="string"||!answer.trim())throw Error("No text returned");
+    return answer.slice(0,10000);
+  }
+
   if(!env.AI_API_KEY||!env.AI_MODEL)throw Error("AI is not configured");
   const model=env.AI_MODEL;
   if(!/^[A-Za-z0-9._:-]{1,120}$/.test(model))throw Error("Invalid model configuration");
-  if((env.AI_PROVIDER||"openai")==="openai"){
+  if(provider(env)==="openai"){
     const j=await requestJSON("https://api.openai.com/v1/responses",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+env.AI_API_KEY},body:JSON.stringify({model,instructions:sys,input:message,max_output_tokens:700,store:false})});
     const result=(j.output||[]).flatMap(x=>x.type==="message"?(x.content||[]):[]).filter(x=>x.type==="output_text").map(x=>x.text).join("\n");
     if(!result)throw Error("No text returned");return result;
@@ -52,7 +73,7 @@ async function ask(env,message){
   }
   throw Error("Unknown AI provider");
 }
-export {authenticate,hmac,hex};
+export {authenticate,hmac,hex,ask,ready};
 export default {async fetch(req,env){
   const origin=env.N7_ORIGIN||ORIGIN_DEFAULT, supplied=req.headers.get("Origin");
   const headers={"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","Vary":"Origin"};
@@ -65,8 +86,8 @@ export default {async fetch(req,env){
   if(req.method!=="POST")return json({error:"Method not allowed"},405);
   if(!env.TELEGRAM_BOT_TOKEN||!env.N7_OWNER_ID)return json({error:"Сервер не настроен"},503);
   if(path==="/transcribe"){
-    if(!env.AI_API_KEY||!env.AI_TRANSCRIBE_MODEL||(env.AI_PROVIDER||"openai")!=="openai")return json({error:"Настрой OpenAI и AI_TRANSCRIBE_MODEL"},503);
-    if(!/^[A-Za-z0-9._:-]{1,120}$/.test(env.AI_TRANSCRIBE_MODEL))return json({error:"Модель распознавания не настроена"},503);
+    if(!ready(env,true))return json({error:"Настрой Workers AI binding или OpenAI transcription"},503);
+    if(provider(env)==="openai"&&!/^[A-Za-z0-9._:-]{1,120}$/.test(env.AI_TRANSCRIBE_MODEL))return json({error:"Модель распознавания не настроена"},503);
     const max=3*1024*1024+32768;
     if(Number(req.headers.get("Content-Length")||0)>max)return json({error:"Аудио слишком большое"},413);
     let form;try{
@@ -81,11 +102,18 @@ export default {async fetch(req,env){
     if(!rate(id,path))return json({error:"Лимит запросов"},429);
     if(env.N7_RATE_LIMITER){const r=await env.N7_RATE_LIMITER.limit({key:id+":"+path});if(!r.success)return json({error:"Лимит запросов"},429);}
     try{
+      if(provider(env)==="cloudflare"){
+        const bytes=new Uint8Array(await audio.arrayBuffer());let binary="";
+        for(let i=0;i<bytes.length;i+=8192)binary+=String.fromCharCode(...bytes.subarray(i,i+8192));
+        const result=await env.AI.run(env.AI_TRANSCRIBE_MODEL||defaultSpeech,{audio:btoa(binary),task:"transcribe",language:"ru",vad_filter:true});
+        if(typeof result?.text!=="string")throw Error("No transcript");
+        return json({text:result.text.slice(0,2000)});
+      }
       const upload=new FormData();upload.append("file",audio,"voice."+ext);upload.append("model",env.AI_TRANSCRIBE_MODEL);upload.append("language","ru");
       const j=await requestJSON("https://api.openai.com/v1/audio/transcriptions",{method:"POST",headers:{"Authorization":"Bearer "+env.AI_API_KEY},body:upload});
       if(typeof j.text!=="string")throw Error("No transcript");
       return json({text:j.text.slice(0,2000)});
-    }catch{return json({error:"Распознавание недоступно. Проверь модель и ключ на сервере."},502);}
+    }catch(e){const f=failure(e);return json({error:f.error},f.status);}
   }
   let body;try{const raw=await req.text();if(raw.length>22000)return json({error:"Запрос слишком длинный"},413);body=JSON.parse(raw);}catch{return json({error:"Неверный запрос"},400);}
   let id;try{id=await authenticate(body?.initData,env);}catch{return json({error:"Ошибка авторизации"},401);}
@@ -95,9 +123,9 @@ export default {async fetch(req,env){
   // Optional Cloudflare rate-limiter binding; in-memory limit alone is best-effort.
   if(env.N7_RATE_LIMITER){const r=await env.N7_RATE_LIMITER.limit({key:id+":"+path});if(!r.success)return json({error:"Лимит запросов"},429);}
   try{
-    if(path==="/ai"){if(!env.AI_API_KEY||!env.AI_MODEL)return json({error:"Настрой AI_API_KEY и AI_MODEL на сервере"},503);return json({answer:await ask(env,body.message.trim())});}
+    if(path==="/ai"){if(!ready(env))return json({error:"Подключи Workers AI binding либо настрой выбранного провайдера"},503);return json({answer:await ask(env,body.message.trim())});}
     // No arbitrary recipient or free-form messages: this endpoint only sends a test to the verified owner.
     const j=await requestJSON("https://api.telegram.org/bot"+env.TELEGRAM_BOT_TOKEN+"/sendMessage",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:id,text:"n7 — тест уведомлений"})});
     if(!j.ok)throw Error("Telegram rejected message");return json({ok:true});
-  }catch{return json({error:"Сервис не ответил. Проверь серверные настройки."},502);}
+  }catch(e){const f=failure(e);return json({error:f.error},f.status);}
 }};
