@@ -26,7 +26,7 @@ async function authenticate(raw,env,now=Math.floor(Date.now()/1000)){
   return String(user.id);
 }
 function rate(id,path){
-  const window=path==="/ai"?60000:300000, max=path==="/ai"?5:1, k=id+path, now=Date.now();
+  const window=path==="/notify"?300000:60000, max=path==="/notify"?1:path==="/transcribe"?3:5, k=id+path, now=Date.now();
   let r=limits.get(k);if(!r||now-r.t>=window)r={t:now,n:0};
   if(r.n>=max)return false;r.n++;limits.set(k,r);return true;
 }
@@ -60,10 +60,33 @@ export default {async fetch(req,env){
   const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers});
   if(supplied!==origin)return json({error:"Недопустимый источник"},403);
   const path=new URL(req.url).pathname;
-  if(!["/ai","/notify"].includes(path))return json({error:"Not found"},404);
+  if(!["/ai","/notify","/transcribe"].includes(path))return json({error:"Not found"},404);
   if(req.method==="OPTIONS")return new Response(null,{status:204,headers});
   if(req.method!=="POST")return json({error:"Method not allowed"},405);
   if(!env.TELEGRAM_BOT_TOKEN||!env.N7_OWNER_ID)return json({error:"Сервер не настроен"},503);
+  if(path==="/transcribe"){
+    if(!env.AI_API_KEY||!env.AI_TRANSCRIBE_MODEL||(env.AI_PROVIDER||"openai")!=="openai")return json({error:"Настрой OpenAI и AI_TRANSCRIBE_MODEL"},503);
+    if(!/^[A-Za-z0-9._:-]{1,120}$/.test(env.AI_TRANSCRIBE_MODEL))return json({error:"Модель распознавания не настроена"},503);
+    const max=3*1024*1024+32768;
+    if(Number(req.headers.get("Content-Length")||0)>max)return json({error:"Аудио слишком большое"},413);
+    let form;try{
+      const reader=req.body.getReader(), chunks=[];let total=0;
+      while(true){const {done,value}=await reader.read();if(done)break;total+=value.byteLength;if(total>max){await reader.cancel();return json({error:"Аудио слишком большое"},413);}chunks.push(value);}
+      form=await new Response(new Blob(chunks),{headers:{"Content-Type":req.headers.get("Content-Type")||""}}).formData();
+    }catch{return json({error:"Неверный формат аудио"},400);}
+    let id;try{id=await authenticate(form.get("initData"),env);}catch{return json({error:"Ошибка авторизации"},401);}
+    if(!id)return json({error:"Открой Mini App заново в Telegram"},401);
+    const audio=form.get("audio"), types={"audio/mp4":"m4a","audio/webm":"webm","audio/ogg":"ogg","audio/wav":"wav"},ext=audio instanceof Blob?types[audio.type.split(";")[0]]:null;
+    if(!ext||!audio.size||audio.size>3*1024*1024)return json({error:"Неподдерживаемое аудио"},400);
+    if(!rate(id,path))return json({error:"Лимит запросов"},429);
+    if(env.N7_RATE_LIMITER){const r=await env.N7_RATE_LIMITER.limit({key:id+":"+path});if(!r.success)return json({error:"Лимит запросов"},429);}
+    try{
+      const upload=new FormData();upload.append("file",audio,"voice."+ext);upload.append("model",env.AI_TRANSCRIBE_MODEL);upload.append("language","ru");
+      const j=await requestJSON("https://api.openai.com/v1/audio/transcriptions",{method:"POST",headers:{"Authorization":"Bearer "+env.AI_API_KEY},body:upload});
+      if(typeof j.text!=="string")throw Error("No transcript");
+      return json({text:j.text.slice(0,2000)});
+    }catch{return json({error:"Распознавание недоступно. Проверь модель и ключ на сервере."},502);}
+  }
   let body;try{const raw=await req.text();if(raw.length>22000)return json({error:"Запрос слишком длинный"},413);body=JSON.parse(raw);}catch{return json({error:"Неверный запрос"},400);}
   let id;try{id=await authenticate(body?.initData,env);}catch{return json({error:"Ошибка авторизации"},401);}
   if(!id)return json({error:"Открой Mini App заново в Telegram"},401);
