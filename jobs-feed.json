@@ -1,11 +1,66 @@
 {
-  "updatedAt": "2026-12-02T18:08:03.599766+00:00",
+  "updatedAt": "2026-12-02T22:10:57.121164+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-79e49eee95a8be",
+      "title": "Разработка логотипа - 6000UAH",
+      "url": "https://freelancehunt.com/project/rozrobka-logotipu/1667836.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T21:38:42+00:00",
+      "summary": "Современная платформа объявлений нового поколения, ориентированная на европейский рынок с дальнейшим международным масштабированием. Разрабатываем собственную веб-платформу и мобильное приложение. Что необходимо разработать: Уникальный логотип и фирменный графический знак. Иконку мобильного приложения...",
+      "budget": 6000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-df47a11e846468",
+      "title": "Нужен рилс мейкер - 700UAH",
+      "url": "https://freelancehunt.com/project/nuzhen-rils-meyker/1667820.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T20:45:53+00:00",
+      "summary": "Создание рилс для инстаграм-аккаунта графического и веб-дизайнера. Что нужно: - Создать современные и динамичные видеоролики на основе моих готовых работ. - Анимировать мокапы упаковки, дизайн-макеты и страницы сайтов. - Подбирать музыку, переходы, эффекты. - Добавлять короткие тексты. Важно: Современный,...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f918e990772e2c",
+      "title": "Партнер по привлечению клиентов — дистанционное сотрудничество",
+      "url": "https://freelancehunt.com/project/partner-iz-zaluchennya-klientiv-distantsiyna/1667810.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T19:54:33+00:00",
+      "summary": "Ищем партнеров для продвижения сервиса создания интернет-магазинов. Что нужно делать? Рекомендуйте сервис людям, которым нужен собственный интернет-магазин. Можно с помощью TikTok, Instagram и других соцсетей. За каждого клиента, который оформит и оплатит заказ по вашей ссылке, вы получите от 259,80...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a42c0cd5e6fc6b",
+      "title": "Автоматическая категоризация товаров с помощью AI (OpenCart)",
+      "url": "https://freelancehunt.com/project/avtomatichna-kategorizatsiya-tovariv-za-dopomogoyu/1667798.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T18:59:43+00:00",
+      "summary": "У нас есть интернет-магазин товаров для дома на OpenCart. В настоящее время необходимо распределить около 5000 товаров по уже существующим категориям и подкатегориям сайта. Хотим автоматизировать этот процесс с помощью AI, чтобы не распределять товары вручную. Необходимо разработать решение, которое...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-26fb64fa0603ab",
+      "title": "Поправить дизайн слайда - 700UAH",
+      "url": "https://freelancehunt.com/project/popraviti-dizayn-slaydu/1667791.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T18:15:06+00:00",
+      "summary": "После того, как человек мне на сайте \"лечил\" сайт, потому что сломали и изменили некоторые дизайнерские моменты, у меня слетел весь дизайн на главной странице, цвета, рамки и т.д. Сейчас этот человек не отвечает, поэтому нужно сделать эти правки. Цену ставлю минимальную, потому что не знаю, сколько это...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-0f61e93c29199b",
       "title": "Добавить товары на РОЗЕТКА поэтапно можно, качественно",
@@ -29,34 +84,12 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-63dedc9891f534",
-      "title": "Рилсы/TikTok и посты для Threads для Telegram-сервиса ЛовиТалон",
-      "url": "https://freelancehunt.com/project/reels-tiktok-posti-dlya-threads-dlya/1667769.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T16:12:26+00:00",
-      "summary": "ЛовиТалон — Telegram-бот, который помогает украинцам записаться в сервисный центр МВД на практический экзамен по вождению: следит за свободными талонами и сразу сообщает, как только появляется место. Наша аудитория — люди, которые готовятся к экзамену или уже не могут найти свободную запись. Необходимо...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-1b465edd367ce9",
       "title": "Веб-дизайнеры и разработчики на подряд: сайты, интернет-магазины, брендинг",
       "url": "https://freelancehunt.com/project/veb-dizayneri-ta-rozrobniki-na-pidryad-sayti/1667748.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-02T14:24:26+00:00",
       "summary": "Брендинговое агентство WOMAN BRAND LAB ищет веб-дизайнеров, веб-разработчиков и графических дизайнеров для сотрудничества на подрядной основе. Заказов становится больше, поэтому формируем команду проверенных исполнителей, с которыми будем работать на постоянной основе, проект за проектом.Что нужно делать...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ebdb9e2c8c43e5",
-      "title": "Интернет-магазин на платформе Shoptet.cz «под ключ»",
-      "url": "https://freelancehunt.com/project/internet-magazin-na-platformi-shoptet-cz-pid-klyuch/1667743.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T14:03:54+00:00",
-      "summary": "Ищу опытного специалиста / команду для разработки интернет-магазина на платформе Shoptet.cz «под ключ» с полной интеграцией Base.com. Проект: - Название бренда: azczoutlet - Рынок: Чехия (Shoptet.cz) - Товарная база / склад: Base.com (каталог, остатки, цены, атрибуты). Основные задачи: 1. Полная...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -80,72 +113,6 @@
       "publishedAt": "2026-12-01T18:27:52+00:00",
       "summary": "Мы студия ландшафтного дизайна, работаем на рынке уже более 10 лет Есть намерение развить сайт и привлечь специалистов к рекламе в соц.сетях",
       "budget": 27000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ea459aef4c28dc",
-      "title": "Создание простого Landing Page на WordPress",
-      "url": "https://freelancehunt.com/project/stvorennya-prostogo-landing-page-na-wordpress/1667598.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T18:00:04+00:00",
-      "summary": "Необходимо создать одностраничный сайт для туристического проекта. Основные требования: WordPress, готовая тема или создание с помощью AI. Современный дизайн в туристической тематике. Адаптация под мобильные устройства. Вся работа выполняется непосредственно на моем хостинге. Сайт сразу создается...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-007a0f371f8716",
-      "title": "Натянуть шаблон вордпрес - 25EUR",
-      "url": "https://freelancehunt.com/project/natyagnuti-shablon-vordpres/1667596.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T17:45:19+00:00",
-      "summary": "Нужно сделать субдомен и на нем разместить сайт на шаблоне WordPress В проекте присутствует дизайнер, визуал сделан, на Miro выгружен Шаблон куплен, 200 товаров в CVS с артикулами Функционал оплаты через Stripe Два задания: первое — это все сделать, второе — перенести и протестировать Напишите,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-4aaf1e6d70d88a",
-      "title": "Доставка суши",
-      "url": "https://freelancehunt.com/project/sushi-delivery/1667580.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T16:02:35+00:00",
-      "summary": "Ищу веб-разработчика для создания нового сайта доставки суши Ищу профессионального веб-разработчика или веб-дизайнера из Украины для создания полностью нового сайта с нуля для моего бизнеса — Sushi Haus (Германия). Мне нужен современный, стильный и премиальный сайт для доставки суши, который будет удобным...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-9abf6f7e24dcf6",
-      "title": "Фиксированная цена: мобильное веб-приложение (PWA)",
-      "url": "https://freelancehunt.com/project/fiksovana-tsina-mobilniy-vebzastosunok-pwa/1667574.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T15:05:40+00:00",
-      "summary": "Ищу разработчика или небольшую команду (разработчик и дизайнер), чтобы оценить фиксированную стоимость мобильного PWA. ТЗ в приложении.В ТЗ описано приложение, где пользователи добавляют записи (текстом или голосом с расшифровкой), просят других людей подтвердить их через защищенные ссылки и делятся...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b0e93a0666fe2f",
-      "title": "Fitcers.com.ua",
-      "url": "https://freelancehunt.com/project/fitcers-com-ua/1667536.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T13:35:56+00:00",
-      "summary": "https://fitcers.pl/ выход на украинский рынок https://fitcers.com.ua/ Требования и ожидания: - Кастомный код WordPress - Обновление/конфликты плагинов - Решение проблем в течение 24 часов - Логика плагина, возможность предлагать собственные решения - ЗНАНИЕ АНГЛИЙСКОГО ЯЗЫКА - Портфолио (без генераторов...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-72fe100dc92138",
-      "title": "Бот Viber/Telegram/WhatsApp + Kommo: заказы, исполнители, сплит-оплата - 50000UAH",
-      "url": "https://freelancehunt.com/project/bot-viber-telegram-whatsapp-kommo-zakazyi-ispolniteli/1667532.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T13:25:43+00:00",
-      "summary": "Сервис ухода за могилами по всей Украине. Заказы приходят от клиентов (сами или через менеджера), выполняют местные исполнители (ФОП). Много клиентов — за рубежом. Нужен бот + формы: приём заказов, автоматическая раздача исполнителям, фотоотчёты, уведомления клиентам, оплата, учёт денег, партнёры. CRM...",
-      "budget": 50000,
       "currency": "UAH",
       "beginnerFriendly": false
     },
@@ -279,17 +246,6 @@
       "summary": "1. Доделать бота по публикации постов в тг каналы Сам бот привязан к ИИ и делает в автоматическом режиме посты для автомобилистов Бот публикует контент в телеграм чатах...",
       "budget": 3000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b57921e540f228",
-      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
-      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-22T08:51:16+00:00",
-      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
