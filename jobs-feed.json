@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:33:21.800556+00:00",
+  "updatedAt": "2026-12-02T18:08:03.599766+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -7,23 +7,45 @@
   "errors": [],
   "jobs": [
     {
+      "id": "freelancehunt-0f61e93c29199b",
+      "title": "Добавить товары на РОЗЕТКА поэтапно можно, качественно",
+      "url": "https://freelancehunt.com/project/dodati-tovari-na-rozetka-poetapno-mozhna/1667785.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T17:51:07+00:00",
+      "summary": "Необходимо добавить товары на сайт Розетка. Примерно 260 товаров. Позже также на Пром. Нужно качественное добавление от специалиста, который делает это не в первый раз, на достаточно высоком уровне. Можно перенести, если умеете (желательно) с сайта Хорошоп, там есть все эти товары и цены. (наш сайт...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d06e970ecd7bb7",
+      "title": "Дизайн шаблону ежемесячного аналитического дайджеста (PDF, 12 страниц, UA/EN) - 8000UAH",
+      "url": "https://freelancehunt.com/project/dizayn-shablonu-schomisyachnogo-analitichnogo-daydzhestu-pdf/1667777.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T17:00:13+00:00",
+      "summary": "Мы — UNIT 117, киевская аналитическая компания с рынка обороны. Каждый месяц выпускаем платный дайджест Defence Investment Monitor для инвестиционных фондов и компаний: 12 страниц PDF на украинском и английском. Примеры страниц текущего выпуска: unit117.tech/monitor.html Сейчас макет собран нашими...",
+      "budget": 8000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-63dedc9891f534",
+      "title": "Рилсы/TikTok и посты для Threads для Telegram-сервиса ЛовиТалон",
+      "url": "https://freelancehunt.com/project/reels-tiktok-posti-dlya-threads-dlya/1667769.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-02T16:12:26+00:00",
+      "summary": "ЛовиТалон — Telegram-бот, который помогает украинцам записаться в сервисный центр МВД на практический экзамен по вождению: следит за свободными талонами и сразу сообщает, как только появляется место. Наша аудитория — люди, которые готовятся к экзамену или уже не могут найти свободную запись. Необходимо...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-1b465edd367ce9",
       "title": "Веб-дизайнеры и разработчики на подряд: сайты, интернет-магазины, брендинг",
       "url": "https://freelancehunt.com/project/veb-dizayneri-ta-rozrobniki-na-pidryad-sayti/1667748.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-02T14:24:26+00:00",
       "summary": "Брендинговое агентство WOMAN BRAND LAB ищет веб-дизайнеров, веб-разработчиков и графических дизайнеров для сотрудничества на подрядной основе. Заказов становится больше, поэтому формируем команду проверенных исполнителей, с которыми будем работать на постоянной основе, проект за проектом.Что нужно делать...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-55889c413ee07e",
-      "title": "Набор в агентство по созданию превью для американского YouTube",
-      "url": "https://freelancehunt.com/project/nabir-agentstvo-zi-stvorennya-prev-yu/1667744.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T14:04:12+00:00",
-      "summary": "Набор в агентство по созданию превью (Thumbnails) для американского YouTubeЗапускаю веб-дизайн-агентство под сегмент американского YouTube, веду набор в команду из нескольких дизайнеров-профи, которые умеют делать красивые превью высокого уровня с высоким CTR.Что нужно: Создавать превью на заказ по четкому...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -126,17 +148,6 @@
       "budget": 50000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-f47356716c6c26",
-      "title": "Сделать копию моего сайта - WordPress",
-      "url": "https://freelancehunt.com/project/sdelat-kopiyu-moego-sayta-wordpress/1667515.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-01T12:10:45+00:00",
-      "summary": "Добрый день! Необходимо сделать копию сайта (https://prugivedutallinn.ee/) - заменить услугу по вывозу мусора на услугу демонтежных работ через WordPress, заменить текст (пришлю), цвета и тд, чтобы гуугл идентифицировал как новый сайт по сео. Реализовать можно например через all in one wp migration...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "fl.ru-b6d542a8a3c2e6",
