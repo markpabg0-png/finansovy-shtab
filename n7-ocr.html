@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>n7 OCR</title><script src="https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js"></script><script>
+let busy=false;
+window.addEventListener('message',async e=>{
+ if(e.source!==parent||e.data?.type!=='n7-ocr'||busy||!(e.data.file instanceof Blob))return;
+ const token=e.data.token;busy=true;let worker;
+ const send=(type,value)=>parent.postMessage({type,token,value},e.origin);
+ try{
+  if(!window.Tesseract)throw Error('Библиотека не загрузилась');
+  worker=await Tesseract.createWorker('rus+eng',1,{cacheMethod:'none',logger:m=>send('n7-progress',Math.round((m.progress||0)*100))});
+  const result=await worker.recognize(e.data.file);
+  send('n7-result',String(result.data.text||'').slice(0,20000));
+ }catch(e){send('n7-error',String(e.message||e).slice(0,200));}
+ finally{if(worker)try{await worker.terminate()}catch{}busy=false;}
+});
+parent.postMessage({type:'n7-ready'},'*');
+</script></html>
