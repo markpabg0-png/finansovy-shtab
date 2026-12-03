@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:54:59.496635+00:00",
+  "updatedAt": "2026-12-03T14:37:41.240524+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -7,23 +7,23 @@
   "errors": [],
   "jobs": [
     {
+      "id": "freelancehunt-f8fdbd5c0b646f",
+      "title": "Перенести существующий архитектурный проект (с ArchDaily) в ArchiCAD - 1500UAH",
+      "url": "https://freelancehunt.com/project/perenesti-isnuyuchiy-arhitekturniy-proekt-z-archdaily/1667898.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-03T11:54:28+00:00",
+      "summary": "Здравствуйте! Нужно перенести готовый проект с ArchDaily в ArchiCAD. Все исходные материалы с сайта (планы, фото, разрезы) у меня есть. Необходимо сделать: — 3D-модель здания; — планы этажей с расстановкой мебели и экспликацией; — кладочный план (размеры, привязки стен и проемов); — базовую расстановку...",
+      "budget": 1500,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-16559785cd0451",
       "title": "Сайт для моего бизнеса",
       "url": "https://freelancehunt.com/project/sayt-dlya-mogo-biznesu/1667887.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-03T10:48:15+00:00",
       "summary": "Необходимо сделать сайт-лендинг под ключ для пиццерии, все детали в личные И также бот для оформления заказов",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-71618c31aa846c",
-      "title": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress",
-      "url": "https://freelancehunt.com/project/redizayn-tehnicheskaya-integratsiya-novogo-dizayna/1667885.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T10:27:41+00:00",
-      "summary": "Имеется действующий сайт, дизайн которого необходимо обновить. Ищу специалиста для редизайна существующего сайта и технической интеграции нового дизайна с сохранением текущего функционала, структуры и контента, СЕО Необходимо рассчитать стоимость двух вариантов работы: 1. Разработка и внедрение нового...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
@@ -60,17 +60,6 @@
       "budget": 15000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-543b619afaefde",
-      "title": "Срочно исправить размер фото в галереях WordPress на ejalina.de",
-      "url": "https://freelancehunt.com/project/srochno-ispravit-razmer-foto-galereyah/1667845.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T23:30:40+00:00",
-      "summary": "ejalina.deСрочно исправить галереи WordPress на ejalina.de. Я заметила в Safari, что при перелистывании одни фото открываются крупно, а другие — маленькими. Нужно исправить ошибку во всех коллекциях и на всех языках, чтобы каждое фото открывалось крупно, без обрезки.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-79e49eee95a8be",
@@ -137,17 +126,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d06e970ecd7bb7",
-      "title": "Дизайн шаблону ежемесячного аналитического дайджеста (PDF, 12 страниц, UA/EN) - 8000UAH",
-      "url": "https://freelancehunt.com/project/dizayn-shablonu-schomisyachnogo-analitichnogo-daydzhestu-pdf/1667777.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T17:00:13+00:00",
-      "summary": "Мы — UNIT 117, киевская аналитическая компания с рынка обороны. Каждый месяц выпускаем платный дайджест Defence Investment Monitor для инвестиционных фондов и компаний: 12 страниц PDF на украинском и английском. Примеры страниц текущего выпуска: unit117.tech/monitor.html Сейчас макет собран нашими...",
-      "budget": 8000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-1b465edd367ce9",
