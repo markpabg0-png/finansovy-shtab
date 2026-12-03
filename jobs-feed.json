@@ -1,11 +1,55 @@
 {
-  "updatedAt": "2026-12-03T06:39:57.319122+00:00",
+  "updatedAt": "2026-12-03T10:54:59.496635+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-16559785cd0451",
+      "title": "Сайт для моего бизнеса",
+      "url": "https://freelancehunt.com/project/sayt-dlya-mogo-biznesu/1667887.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-03T10:48:15+00:00",
+      "summary": "Необходимо сделать сайт-лендинг под ключ для пиццерии, все детали в личные И также бот для оформления заказов",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-71618c31aa846c",
+      "title": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress",
+      "url": "https://freelancehunt.com/project/redizayn-tehnicheskaya-integratsiya-novogo-dizayna/1667885.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-03T10:27:41+00:00",
+      "summary": "Имеется действующий сайт, дизайн которого необходимо обновить. Ищу специалиста для редизайна существующего сайта и технической интеграции нового дизайна с сохранением текущего функционала, структуры и контента, СЕО Необходимо рассчитать стоимость двух вариантов работы: 1. Разработка и внедрение нового...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-f5e7f91aa8d1a3",
+      "title": "Обратные ссылки, крауд ссылки",
+      "url": "https://freelancehunt.com/project/obratnyie-ssyilki-kraud-ssyilki/1667868.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-03T08:34:21+00:00",
+      "summary": "Для ново созданного сайта интернет-услуги на .com интересуют любые ссылки (нофоллоу тоже). Редиты, каталоги и тп. все что знаете под США, Канаду подходит. Оплата только по факту индексации страницы.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-cf475442c82d51",
+      "title": "Сбор контактов",
+      "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-03T08:30:45+00:00",
+      "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-6e8b0b7194108f",
       "title": "Создать B2B-платформу для склада, который предлагает товар по системе дропшипинг, опт. - 15000UAH",
@@ -18,17 +62,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-4f0bc356dead06",
-      "title": "Анимация для заставки сайта",
-      "url": "https://freelancehunt.com/project/animatsiya-dlya-zastavki-sayta/1667847.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T23:48:38+00:00",
-      "summary": "анимированный ролик мп4 или вебм, в разрешении 10240х2880 пикселей. сценарий анимации: - первый и последний кадры полностью идентичны. - свет газовых горелок колеблется в фонарях, создавая игру теней. девушка стоит на пустой улице. справа приходит порыв ветра, который немного колышет её пальто. срывает...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-543b619afaefde",
       "title": "Срочно исправить размер фото в галереях WordPress на ejalina.de",
       "url": "https://freelancehunt.com/project/srochno-ispravit-razmer-foto-galereyah/1667845.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -37,17 +70,6 @@
       "summary": "ejalina.deСрочно исправить галереи WordPress на ejalina.de. Я заметила в Safari, что при перелистывании одни фото открываются крупно, а другие — маленькими. Нужно исправить ошибку во всех коллекциях и на всех языках, чтобы каждое фото открывалось крупно, без обрезки.",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-6aed0cb84ef147",
-      "title": "Создание (\"редакция\") сайта на Тильда - 15000UAH",
-      "url": "https://freelancehunt.com/project/stvorennya-redaktsiya-saytu-na-tilda/1667842.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T22:31:22+00:00",
-      "summary": "Сайт для врача-нейрохирурга, который профильно занимается в основном лечением позвоночника (дегенеративные, грыжи, стенозы, опухоли). В дополнение - опухоли головного мозга, заболевания (травмы) периферической нервной системы. В своей деятельности пользуюсь правилами, что операции только по необходимости,...",
-      "budget": 15000,
-      "currency": "UAH",
       "beginnerFriendly": true
     },
     {
@@ -63,13 +85,13 @@
     },
     {
       "id": "freelancehunt-df47a11e846468",
-      "title": "Нужен рилс мейкер - 700UAH",
+      "title": "Нужен рилс мейкер",
       "url": "https://freelancehunt.com/project/nuzhen-rils-meyker/1667820.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-02T20:45:53+00:00",
       "summary": "Создание рилс для инстаграм-аккаунта графического и веб-дизайнера. Что нужно: - Создать современные и динамичные видеоролики на основе моих готовых работ. - Анимировать мокапы упаковки, дизайн-макеты и страницы сайтов. - Подбирать музыку, переходы, эффекты. - Добавлять короткие тексты. Важно: Современный,...",
-      "budget": 700,
-      "currency": "UAH",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
     },
     {
@@ -134,17 +156,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-02T14:24:26+00:00",
       "summary": "Брендинговое агентство WOMAN BRAND LAB ищет веб-дизайнеров, веб-разработчиков и графических дизайнеров для сотрудничества на подрядной основе. Заказов становится больше, поэтому формируем команду проверенных исполнителей, с которыми будем работать на постоянной основе, проект за проектом.Что нужно делать...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ee591c8d3b0eb7",
-      "title": "Сайт для продажи батончиков на конструкторе",
-      "url": "https://freelancehunt.com/project/sayt-dlya-prodazhu-batonchikyiv-na-konstruktori/1667673.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-02T09:18:26+00:00",
-      "summary": "Нужен сайт для стартапа по продаже батончиков. Может быть на конструкторе, интересует интеграция с НП, платежной системой и складом фулфилмента. Также необходимо будет повесить пиксель и аналитику. Подробности в личные сообщения",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -227,17 +238,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-da034634ce9bfd",
-      "title": "Телеграм бот по Гаданиям с платежкой",
-      "url": "https://www.fl.ru/projects/5530696/telegram-bot-po-gadaniyam-s-platejkoy.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-26T20:06:53+00:00",
-      "summary": "Всем привет! Нужно создать бота по гаданиям таро на основе нейросети, прикрепить платежку юмани и добавить оплату за тг звезды, сделать возможность создавать рассылки. Сделать...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-686cddae0c5e8f",
       "title": "Доработка сайта интернет-магазина на WebAsyst + Shop-Script (Бюджет: 10 000 ₽)",
       "url": "https://www.fl.ru/projects/5530698/dorabotka-sayta-internet-magazina-na-webasyst--shop-script.html",
@@ -279,17 +279,6 @@
       "summary": "1. Доделать бота по публикации постов в тг каналы Сам бот привязан к ИИ и делает в автоматическом режиме посты для автомобилистов Бот публикует контент в телеграм чатах...",
       "budget": 3000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b57921e540f228",
-      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
-      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-22T08:51:16+00:00",
-      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
