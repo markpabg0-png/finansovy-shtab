@@ -1,11 +1,66 @@
 {
-  "updatedAt": "2026-12-04T05:29:03.828113+00:00",
+  "updatedAt": "2026-12-04T09:31:04.198179+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-d92ad33cfff330",
+      "title": "Magento 1.14.3.9: уменьшить нагрузку на интернет-магазин и провести технический аудит - 2000UAH",
+      "url": "https://freelancehunt.com/project/magento-1-14-3-9-zmenshiti-navantazhennya-na-internet-magazin/1668025.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T09:13:21+00:00",
+      "summary": "Ищем разработчика с практическим опытом работы с Magento 1, PHP и MySQL, который умеет находить причины сбоев по серверным журналам. Наш магазин работает на Magento 1.14.3.9 в «Хостинг Украина». Тариф предполагает 2 ядра CPU, 4 ГБ оперативной памяти и лимит в 2 млн файловых объектов (inodes). В сентябре...",
+      "budget": 2000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-8acf1393fe4839",
+      "title": "Аудит UX/UI и CRO сайта услуг trusty.pl – увеличение количества лидов",
+      "url": "https://freelancehunt.com/project/audyt-ux-ui-cro-strony-uslugowej/1668023.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T09:10:27+00:00",
+      "summary": "О проекте Trusty с 2016 года организует уход за пожилыми людьми в Польше: круглосуточный (сиделка живет с подопечным) и почасовой в крупнейших городах. Нашими клиентами являются семьи, ищущие уход для пожилых родственников. Сайт trusty.pl собирает запросы через формы («Оставьте номер, мы перезвоним»,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-7436b3a42a29f9",
+      "title": "Публикация готового HTML-сайта на хостинге - 1500UAH",
+      "url": "https://freelancehunt.com/project/publikatsiya-gotovogo-html-saytu-na-hostingu/1668019.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T08:48:27+00:00",
+      "summary": "Необходимо: Разместить сайт на украинском хостинге с сохранением оригинального дизайна. Подключить домен, SSL-сертификат и платежные ссылки WayForPay. Проверить корректность мобильной версии. Предоставить готовую активную ссылку на сайт и передать мне все доступы и исходные файлы. Разработка дизайна...",
+      "budget": 1500,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-9a71438c53d443",
+      "title": "**Создание сайта на платформе Weblium** - 2500UAH",
+      "url": "https://freelancehunt.com/project/stvorennya-saytu-na-platformi-weblium/1668005.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T07:18:10+00:00",
+      "summary": "Ищу специалиста для создания небольшого сайта для образовательного продукта «Читательский клуб по английскому языку». Желаемая структура сайта: 1. Главная страница: Первый экран с названием продукта, коротким описанием и кнопкой покупки. О читательском клубе. Для кого этот продукт. Формат обучения...",
+      "budget": 2500,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-66c79a3668aa51",
+      "title": "Замена блока баннеров на главной странице",
+      "url": "https://freelancehunt.com/project/zamina-bloku-baneriv-na-golovniy-storintsi/1668004.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T07:08:01+00:00",
+      "summary": "1. Цель Необходимо заменить верхний блок баннеров на главной странице на горизонтальную карусель вертикальных карточек в стиле шаблона Deals. Левое вертикальное меню категорий остается без изменений, а новый блок должен точно совпадать с ним по высоте. Параметр Значение Сайт dominant-cnc.ua CMS ocStore...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-543aed68cb6c68",
       "title": "Интернет-магазин сиропов и топпингов украинского бренда на WooCommerce (есть прототип и ТЗ)",
@@ -15,17 +70,6 @@
       "summary": "Необходимо разработать розничный интернет-магазин украинского бренда Maribell (сиропы, топпинги, концентраты, фруктовое пюре, чаи, лимонады, горячий шоколад). Около 100–200 товаров, только розница, Украина, сайт на украинском. Дизайн и все экраны уже готовы — есть полный прототип (компьютер и телефон): https://claude.ai/artifact/VwAN3LexjVxnpLqnogeui4 Подробное...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-476603d48cfcc5",
-      "title": "Разработка сайтов и правок на PHP — от 200 грн",
-      "url": "https://freelancehunt.com/project/rozrobka-saytiv-ta-pravok-na-php/1667986.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T21:21:06+00:00",
-      "summary": "Выполняю разработку и доработку сайтов на чистом PHP и базах данных MySQL. Работаю без посредников, согласовываю цену и сроки до начала работы. Услуги и базовые цены: * Правки, исправление багов, доработка форм — от 200 грн * Интеграция Telegram-ботов, API, платежных систем — от 300 грн * Сайт-визитка...",
-      "budget": 200,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -114,17 +158,6 @@
       "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-6e8b0b7194108f",
-      "title": "Создать B2B-платформу для склада, который предлагает товар по системе дропшипинг, опт. - 15000UAH",
-      "url": "https://freelancehunt.com/project/sozdat-b2b-platformu-dlya-sklada-kotoryiy/1667856.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T06:07:49+00:00",
-      "summary": "Нужно создать СРМ - Актуальное наличие товара должно браться с складской программы \"Торг Софт\", которая находится на сервере и выгружаться на сайт. - У продавцов должен быть личный кабинет, в котором он подключает свою \"новую почту\", \"чек бокс\" по АПИ, что бы далее на выбранные товары создавать ТТН,...",
-      "budget": 15000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
