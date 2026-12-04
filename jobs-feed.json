@@ -1,11 +1,44 @@
 {
-  "updatedAt": "2026-12-04T17:19:13.923319+00:00",
+  "updatedAt": "2026-12-04T21:06:35.205788+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-efbf9581254143",
+      "title": "Блогеры для продвижения карточной игры в Telegram (платный тест)",
+      "url": "https://freelancehunt.com/project/blogeryi-dlya-prodvizheniya-kartochnoy-igryi/1668156.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T20:12:03+00:00",
+      "summary": "MergeVerse — бесплатная карточная игра внутри Telegram (Mini App), 17 языков. Игроки открывают паки, объединяют карты до 10-го уровня, торгуют на рынке и разыгрывают настоящие подарки Telegram в ежемесячных Events. Запуск в декабре. Ссылку на игру и сайт пришлём в переписке. Ищем блогеров: TikTok,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-93fa22491f3265",
+      "title": "Скопировать сайт - 4000UAH",
+      "url": "https://freelancehunt.com/project/skopirovat-sayt/1668152.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T19:55:01+00:00",
+      "summary": "Здравствуйте мне нужно скопировать оригинальный сайт , весь его функционал 1:1 , и поставить его на мой домен чтобы он работал ! Подробнее в личные!",
+      "budget": 4000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-b825a3c7806588",
+      "title": "Посадить сайт на сервер, подключаем HTTPS, проверяем мобильную версию, формы заявок и аналитику. - 700UAH",
+      "url": "https://freelancehunt.com/project/posadit-sayt-na-server-podklyuchaem-https/1668130.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T17:48:04+00:00",
+      "summary": "Задача: Размещение готового лендинга на сервере и запуск сайта Я хочу разместить разработанный лендинг по услугам укладки напольных покрытий на сервере и обеспечить его полноценную работу в интернете. 1. Подготовка и перенос сайта Проверить готовность файлов лендинга и корректность структуры проекта....",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-9447a4847c949b",
       "title": "Запустить сайт - 25EUR",
@@ -123,39 +156,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-04T07:08:01+00:00",
       "summary": "1. Цель Необходимо заменить верхний блок баннеров на главной странице на горизонтальную карусель вертикальных карточек в стиле шаблона Deals. Левое вертикальное меню категорий остается без изменений, а новый блок должен точно совпадать с ним по высоте. Параметр Значение Сайт dominant-cnc.ua CMS ocStore...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-33449db158bb37",
-      "title": "Превышение допустимой нагрузки хостинг-аккаунта - 700UAH",
-      "url": "https://freelancehunt.com/project/perevischennya-dopustimogo-navantazhennya-hosting-akaunta/1667974.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T19:27:35+00:00",
-      "summary": "Хостинг-аккаунт превышает установленные нормы нагрузки. Необходимо провести анализ работы сайтов, их скриптов, запросов к базам данных, найти и устранить причину нагрузки.",
-      "budget": 700,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-0e8ecb1d1b8173",
-      "title": "Старший фронтенд-инженер – высококачественные веб-сайты и сложные анимации - 2000USD",
-      "url": "https://freelancehunt.com/project/senior-front-end-engineer-high-end-websites/1667948.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T16:39:54+00:00",
-      "summary": "Мы ищем опытного старшего фронтенд-разработчика, который сможет преобразовать сложные дизайны Figma в визуально впечатляющие, высокопроизводительные и интерактивные веб-сайты. Нас особенно интересуют разработчики с хорошим чувством дизайна, исключительным вниманием к деталям и опытом в области продвинутой...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-f0f7270f578aec",
-      "title": "Подготовить товары к импорту на сайт в Google sheet",
-      "url": "https://freelancehunt.com/project/pidgotuvati-tovari-do-importu-na-sayt/1667943.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T15:56:43+00:00",
-      "summary": "Подготовка товаров к импорту на сайт Необходимо проверить артикулы в двух таблицах и добавить в шаблон импорта только отсутствующие товары. Исходная таблица с товарами Шаблон для импорта товаров на сайтЧто нужно сделать Проверить каждый артикул из исходной таблицы в шаблоне импорта. Если артикул уже...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
