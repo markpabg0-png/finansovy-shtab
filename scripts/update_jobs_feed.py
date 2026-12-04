@@ -3,6 +3,7 @@ import hashlib, json, re, time, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
+from job_budgets import prices
 
 FEEDS = [
     ("FL.ru", "https://www.fl.ru/rss/all.xml?category=5"),
@@ -34,17 +35,13 @@ def fetch(source, url):
         if not title or not link or not GOOD.search(haystack) or EXCLUDE.search(title):
             continue
         pub=parse_date(item.findtext("pubDate"))
-        budget_match=re.search(r"(?:бюджет\s*[:—-]?\s*)?(\d[\d\s.,]{1,12})\s*(₽|руб\.?|UAH|грн)", haystack, re.I)
-        budget=0
-        if budget_match:
-            try: budget=int(float(re.sub(r"\s","",budget_match.group(1)).replace(",", ".")))
-            except Exception: budget=0
+        budget, currency = next(prices(haystack), (0, None))
         rows.append({
             "id": source.lower()+"-"+hashlib.sha1(link.encode("utf-8")).hexdigest()[:14],
             "title": title[:220], "url": link, "source": source,
             "publishedAt": pub, "summary": desc[:420],
             "budget": budget,
-            "currency": ("UAH" if budget_match.group(2).lower() in {"грн", "uah"} else "RUB") if budget_match else None,
+            "currency": currency,
             "beginnerFriendly": bool(BEGINNER.search(haystack))
         })
     return rows

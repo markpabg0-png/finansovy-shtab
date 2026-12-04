@@ -188,6 +188,10 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 .n7-title{font-size:clamp(28px,8vw,42px);letter-spacing:-1.6px;font-weight:800;line-height:1.12;margin:6px 0}
 .n7-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .n7-grid>*{min-width:0}
+.n7-quick-actions{margin-bottom:12px}
+.n7-quick-actions button{min-height:48px}
+#n7HomeTimer{font-variant-numeric:tabular-nums}
+#n7PayStatus:empty{display:none}
 .n7-metric{display:block;text-align:left;background:#1b1c20;border:1px solid #3c3d42;border-radius:12px;padding:12px;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .n7-metric small{display:block;color:var(--muted);font-size:.76rem;line-height:1.3}
 .n7-metric strong{display:block;font-size:clamp(18px,5.5vw,25px);line-height:1.2;margin:5px 0 0;font-variant-numeric:tabular-nums}
@@ -262,7 +266,11 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 <section id="home">
 <div class="section n7-hero"><div class="n7-line"><div><div class="n7-kicker">n7 / ЛИЧНЫЙ ШТАБ</div><div class="n7-title">Мой день</div></div><small class="muted" id="n7Date"></small></div><p class="muted" style="margin:0">Вера · дисциплина · развитие</p></div>
 <div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-line" style="margin-top:8px"><h3 style="margin:0">Намаз</h3><b class="n7-gold" id="n7HomePrayerCount">0 / 5</b></div><div class="n7-track"><i id="n7HomePrayerBar"></i></div><p id="n7HomeNext" class="muted" style="margin:5px 0 0">Настрой расписание молитв</p><button class="n7-full" type="button" onclick="show('prayer')">Открыть намаз</button></div>
-<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7assistant')"><small>n7 AI</small><strong>Помощник</strong></button><button type="button" class="n7-metric" onclick="show('pantry')"><small>n7 MASS</small><strong>Запасы</strong></button></div><div class="section"><div class="n7-kicker">n7 WORK</div><div class="n7-line"><h3 style="margin:8px 0">Рабочая цель</h3><button type="button" class="n7-compact" onclick="show('work');document.getElementById('n7Shift').scrollIntoView({block:'start'})">Записать смену</button></div><div class="n7-grid"><div class="n7-metric"><small>Начислено сегодня</small><strong id="n7TodayEarned">0 ₽</strong></div><div class="n7-metric"><small>Выполнено</small><strong id="n7TodayMeters">0 м</strong></div></div><div class="n7-track"><i id="n7WorkBar"></i></div><button type="button" class="n7-full" onclick="show('work');document.getElementById('n7WorkTimer').scrollIntoView({block:'start'})">Таймер смены · <span id="n7HomeTimer">Начать</span></button><small class="muted" id="n7WorkGoal"></small></div>
+<div class="n7-grid n7-quick-actions" aria-label="Быстрые действия">
+<button type="button" class="n7-primary" onclick="show('expenses');document.getElementById('expenseAmount').focus()">Записать расход</button>
+<button type="button" id="n7HomeTimer">Начать смену</button>
+</div>
+<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7assistant')"><small>n7 AI</small><strong>Помощник</strong></button><button type="button" class="n7-metric" onclick="show('pantry')"><small>n7 MASS</small><strong>Запасы</strong></button></div><div class="section"><div class="n7-kicker">n7 WORK</div><div class="n7-line"><h3 style="margin:8px 0">Рабочая цель</h3><button type="button" class="n7-compact" onclick="show('work');document.getElementById('n7Shift').scrollIntoView({block:'start'})">Записать смену</button></div><div class="n7-grid"><div class="n7-metric"><small>Начислено сегодня</small><strong id="n7TodayEarned">0 ₽</strong></div><div class="n7-metric"><small>Выполнено</small><strong id="n7TodayMeters">0 м</strong></div></div><div class="n7-track"><i id="n7WorkBar"></i></div><small class="muted" id="n7WorkGoal"></small></div>
 <div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=food]').click()"><small>n7 MASS · Питание</small><strong id="n7Food">0 ккал</strong><small id="n7FoodGoal">Цель 3100 ккал</small></button><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=weight]').click()"><small>n7 MASS · Вес</small><strong id="n7Weight">—</strong><small>Дневник веса</small></button><button type="button" class="n7-metric" onclick="show('income')"><small>Получено сегодня</small><strong id="n7CashIn">0 ₽</strong></button><button type="button" class="n7-metric" onclick="show('expenses')"><small>Расходы сегодня</small><strong id="n7CashOut">0 ₽</strong></button></div>
 <div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7goals')"><small>n7 GOALS</small><strong>Цели</strong></button><button type="button" class="n7-metric" onclick="show('n7calendar')"><small>n7 CALENDAR</small><strong>Планы</strong></button><button type="button" class="n7-metric" onclick="show('n7recovery')"><small>n7 RECOVERY</small><strong>Отдых</strong></button><button type="button" class="n7-metric" onclick="show('n7analytics')"><small>n7 ANALYTICS</small><strong>Итоги</strong></button></div><div class="section"><h3>Задачи дня</h3><div id="n7Tasks"></div><small class="muted" id="n7TaskCount"></small></div>
 <div class="section"><h3>Итоги дня</h3><div id="n7Report"></div><button type="button" class="n7-full" id="n7CopyReport">Скопировать отчёт</button><p class="n7-note" id="n7ReportStatus" role="status">Отчёт формируется из локальных записей; в Telegram автоматически не отправляется.</p></div>
@@ -379,7 +387,18 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 
 <section id="work" class="hidden">
 <div class="section" id="n7WorkTimer"><div class="n7-kicker">n7 WORK / LIVE</div><div class="n7-title" id="n7TimerClock">00:00:00</div><p class="muted" id="n7TimerState"></p><div class="n7-grid"><label>Ставка, ₽/м<input id="n7TimerRate" type="number" min=".01" max="100000" step=".01" inputmode="decimal"></label><label>Выполнено, м<input id="n7TimerMeters" type="number" min="0" max="100000" step=".01" inputmode="decimal"></label></div><div class="n7-metric"><small>Начислено за текущую смену</small><strong id="n7TimerEarn">0 ₽</strong></div><div class="n7-grid" style="margin-top:10px"><button type="button" class="n7-primary" id="n7TimerStart">Начать</button><button type="button" id="n7TimerPause">Перерыв</button><button type="button" id="n7TimerResume">Продолжить</button><button type="button" id="n7TimerFinish">Завершить</button></div><button type="button" class="n7-full danger" id="n7TimerCancel">Отменить таймер</button><p class="n7-note" id="n7TimerNote">Время считается по часам устройства даже после закрытия приложения. На перерыве нажимай «Перерыв». Смена учитывается по дате начала; более суток — введи вручную.</p></div>
-<div id="n7Shift" class="section"><div class="n7-kicker">n7 WORK / СДЕЛЬНАЯ РАБОТА</div><h3 style="margin-top:8px">Калькулятор смены</h3><form id="n7ShiftForm"><label>Дата<input type="date" id="n7ShiftDate" required></label><div class="n7-grid"><label>Метры<input type="number" id="n7Meters" min="0.01" max="100000" step="0.01" inputmode="decimal" required></label><label>Ставка, ₽/м<input type="number" id="n7Rate" min="0.01" max="100000" step="0.01" value="100" inputmode="decimal" required></label><label>Часов<input type="number" id="n7Hours" min="0.1" max="24" step="0.1" inputmode="decimal" required></label><label>Цель, ₽/день<input type="number" id="n7Goal" min="1" max="1000000" step="1" value="5000" inputmode="numeric" required></label></div><div class="n7-grid"><div class="n7-metric"><small>Начислено</small><strong id="n7ShiftTotal">—</strong></div><div class="n7-metric"><small>За час</small><strong id="n7Hourly">—</strong></div></div><button class="n7-full n7-primary" type="submit">Сохранить смену</button></form><p class="n7-note" id="n7ShiftStatus" role="status">Начисление не равно полученным деньгам. Запись в доходы — отдельно, когда заплатят.</p><h3 style="margin-top:18px">История смен</h3><div id="n7ShiftHistory"></div></div>
+<div id="n7Shift" class="section"><div class="n7-kicker">n7 WORK / СДЕЛЬНАЯ РАБОТА</div><h3 style="margin-top:8px">Калькулятор смены</h3><form id="n7ShiftForm"><label>Дата<input type="date" id="n7ShiftDate" required></label><div class="n7-grid"><label>Метры<input type="number" id="n7Meters" min="0.01" max="100000" step="0.01" inputmode="decimal" required></label><label>Ставка, ₽/м<input type="number" id="n7Rate" min="0.01" max="100000" step="0.01" value="100" inputmode="decimal" required></label><label>Часов<input type="number" id="n7Hours" min="0.1" max="24" step="0.1" inputmode="decimal" required></label><label>Цель, ₽/день<input type="number" id="n7Goal" min="1" max="1000000" step="1" value="5000" inputmode="numeric" required></label></div><div class="n7-grid"><div class="n7-metric"><small>Начислено</small><strong id="n7ShiftTotal">—</strong></div><div class="n7-metric"><small>За час</small><strong id="n7Hourly">—</strong></div></div><button class="n7-full n7-primary" type="submit">Сохранить смену</button></form><p class="n7-note" id="n7ShiftStatus" role="status">Начисление не равно полученным деньгам. Запись в доходы — отдельно, когда заплатят.</p><h3 style="margin-top:18px">К оплате за смены</h3>
+<strong class="total" id="n7ShiftDue"></strong>
+<form id="n7PayForm" hidden>
+<label for="n7PayTarget">За какие смены</label>
+<select id="n7PayTarget"></select>
+<label for="n7PayAmount">Получено, ₽</label>
+<input id="n7PayAmount" type="number" step="0.01" min="0.01" inputmode="decimal" required>
+<p class="n7-note">Перевод попадёт в доходы одной записью. Если уже внёс его вручную, не добавляй повторно.</p>
+<button type="submit" class="n7-primary">Записать оплату</button>
+</form>
+<p class="n7-note" id="n7PayStatus" role="status"></p>
+<h3 style="margin-top:18px">История смен</h3><div id="n7ShiftHistory"></div></div>
 <h3>Работа</h3><div class="tool-links"><button onclick="showProposal()">Подготовить отклик</button></div>
 <div class="section">
 <b>Задание на сегодня</b>
@@ -399,8 +418,10 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 <input id="jobTitle" placeholder="Например, лендинг для барбершопа">
 <label>Ссылка на объявление</label>
 <input id="jobUrl" type="url" placeholder="https://...">
-<label>Бюджет, ₽ (если известен)</label>
-<input id="jobBudget" type="number" min="0" step="1" placeholder="15000">
+<div class="n7-grid">
+<label>Бюджет (если известен)<input id="jobBudget" type="number" min="0" step="0.01" inputmode="decimal" placeholder="15000"></label>
+<label>Валюта<select id="jobCurrency"><option value="RUB">₽ · RUB</option><option value="UAH">₴ · UAH</option><option value="USD">USD</option><option value="EUR">€ · EUR</option></select></label>
+</div>
 <label>Заметка / требования</label>
 <input id="jobNote" placeholder="Срок, стек, контакты без личных секретов">
 <button onclick="addJob()">＋ Сохранить заказ</button>
@@ -434,6 +455,7 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 </section>
 
 <script src="./p2p.js"></script>
+<script src="./shift-payments.js"></script>
 <script>
 const STORAGE_KEY='financeData';
 let data;
@@ -451,7 +473,11 @@ data.debts.forEach(d=>{if(!d.id)d.id=makeId();d.amount=Math.max(0,Number(d.amoun
 data.entries.forEach(e=>{if(!e.id)e.id=makeId();});
 function money(n){return Number(n||0).toLocaleString('ru-RU',{maximumFractionDigits:2})+' ₽';}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));render();}
+function save(){
+ localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+ render();
+ document.dispatchEvent(new Event('n7-finance-saved'));
+}
 function show(id){
  document.querySelectorAll('body > section').forEach(section=>section.classList.toggle('hidden',section.id!==id));
  const parent={debts:'schedule',income:'home',expenses:'home',replyExpense:'work',food:'more',prayer:'home',qibla:'home',pantry:'fitness',n7assistant:'more',n7goals:'home',n7calendar:'home',n7recovery:'fitness',n7analytics:'home',n7receipt:'more'};
@@ -519,6 +545,10 @@ function editEntry(id){
  const e=data.entries.find(x=>x.id===id);if(!e)return;
  const raw=prompt('Новая сумма операции в рублях:',String(e.amount));if(raw===null)return;
  const amount=Number(raw);if(!Number.isFinite(amount)||amount<=0)return alert('Введи положительную сумму');
+ if ((e.n7ShiftId || e.shiftPayments) && (!ShiftPayments.toCents(amount) ||
+     !ShiftPayments.resize(e, amount, JSON.parse(localStorage.getItem('n7.dashboard.v1') || '{}').shifts || [], data.entries))) {
+  return alert('Сумма должна быть больше нуля и не превышать начисления выбранных смен.');
+ }
  const old=Number(e.amount)||0,delta=amount-old;
  if(e.type==='payment'){
   const creditor=data.debts.find(d=>d.id===e.creditorId);
@@ -555,6 +585,28 @@ const practiceTasks=[
 "Сделай скриншоты проекта и короткое описание кейса для портфолио."
 ];
 function getDailyTask(){const day=Math.floor(Date.now()/86400000);return practiceTasks[((day%practiceTasks.length)+practiceTasks.length)%practiceTasks.length];}
+const jobCurrencyLabels = Object.freeze({RUB:'₽', UAH:'₴', USD:'USD', EUR:'€'});
+function jobCurrency(job) {
+ if (Object.hasOwn(jobCurrencyLabels, job.currency)) return job.currency;
+ // Manual budgets in earlier versions were entered in a field explicitly labelled ₽.
+ if (!job.sourceId && !job.source) return 'RUB';
+ const source = job.sourceId && jobsFeedItems.find(item => item.id === job.sourceId);
+ if (source && Number(source.budget) === Number(job.budget) && Object.hasOwn(jobCurrencyLabels, source.currency)) return source.currency;
+ const text = [job.title, job.summary, job.note].filter(Boolean).join(' ');
+ const matches = text.matchAll(/(\d+(?:[ \u00a0\u202f]\d{3})*(?:[.,]\d{1,2})?)\s*(UAH|грн|₴|RUB|руб|₽|USD|\$|EUR|€)|([$€₴₽])\s*(\d+(?:[ \u00a0\u202f]\d{3})*(?:[.,]\d{1,2})?)/gi);
+ const candidates = new Set();
+ for (const match of matches) {
+  if (Number((match[1] || match[4]).replace(/\s/g,'').replace(',','.')) !== Number(job.budget)) continue;
+  const unit = (match[2] || match[3]).toUpperCase();
+  candidates.add(({ГРН:'UAH','₴':'UAH',РУБ:'RUB','₽':'RUB','$':'USD','€':'EUR'})[unit] || unit);
+ }
+ return candidates.size === 1 ? [...candidates][0] : null;
+}
+function jobBudgetText(job) {
+ if (!(Number(job.budget) > 0)) return 'Бюджет не указан';
+ const amount = Number(job.budget).toLocaleString('ru-RU', {maximumFractionDigits:2});
+ return amount + ' ' + (jobCurrencyLabels[jobCurrency(job)] || '(валюта не указана)');
+}
 let jobsFeedItems=[],jobsFeedFilter='all';
 function setFeedFilter(filter){jobsFeedFilter=filter;renderJobsFeed();}
 async function loadJobsFeed(){
@@ -567,18 +619,19 @@ async function loadJobsFeed(){
   jobsFeedItems=Array.isArray(payload.jobs)?payload.jobs:[];
   if(status)status.textContent='Обновлено: '+(payload.updatedAt?new Date(payload.updatedAt).toLocaleString('ru-RU'):'время неизвестно')+' · Источники: FL.ru и Freelancehunt';
   renderJobsFeed();
+  render();
  }catch(e){if(status)status.textContent='Не удалось загрузить ленту. Проверь подключение и попробуй ещё раз.';}
 }
 function saveFeedJob(id){
  const j=jobsFeedItems.find(x=>x.id===id);if(!j)return;
  if(data.jobs.some(x=>x.sourceId===j.id))return alert('Этот заказ уже сохранён в «Мои заказы».');
- data.jobs.unshift({id:makeId(),sourceId:j.id,title:j.title,url:j.url||'',budget:Number(j.budget)||0,note:(j.source||'')+' · '+(j.publishedAt||'')+' · '+(j.summary||''),status:'Новый',createdAt:new Date().toISOString().slice(0,10)});
+ data.jobs.unshift({id:makeId(),sourceId:j.id,title:j.title,url:j.url||'',budget:Number(j.budget)||0,currency:jobCurrency(j),note:(j.source||'')+' · '+(j.publishedAt||'')+' · '+(j.summary||''),status:'Новый',createdAt:new Date().toISOString().slice(0,10)});
  save();alert('Заказ сохранён в «Мои заказы и отклики».');
 }
 function renderJobsFeed(){
  const box=document.getElementById('jobsFeedList');if(!box)return;
  const items=jobsFeedItems.filter(j=>jobsFeedFilter==='all'||j.beginnerFriendly);
- box.innerHTML=items.map(j=>'<div class="feed-job"><b>'+esc(j.title)+'</b><div class="feed-meta">'+esc(j.source||'Биржа')+' · '+esc(j.publishedAt||'Дата не указана')+' · '+(j.budget?money(j.budget):'Бюджет не указан')+(j.beginnerFriendly?' · подходит для старта':'')+'</div>'+(j.summary?'<div class="muted">'+esc(j.summary)+'</div>':'')+'<div class="small-actions"><button onclick="saveFeedJob(\''+esc(j.id)+'\')">＋ Сохранить</button>'+(j.url?'<button onclick="window.open(\''+esc(j.url)+'\',\'_blank\',\'noopener\')">Открыть заказ ↗</button>':'')+'</div></div>').join('')||'<div class="muted">Подходящих новых заказов пока нет. Попробуй позже.</div>';
+ box.innerHTML=items.map(j=>'<div class="feed-job"><b>'+esc(j.title)+'</b><div class="feed-meta">'+esc(j.source||'Биржа')+' · '+esc(j.publishedAt||'Дата не указана')+' · '+jobBudgetText(j)+(j.beginnerFriendly?' · подходит для старта':'')+'</div>'+(j.summary?'<div class="muted">'+esc(j.summary)+'</div>':'')+'<div class="small-actions"><button onclick="saveFeedJob(\''+esc(j.id)+'\')">＋ Сохранить</button>'+(j.url?'<button onclick="window.open(\''+esc(j.url)+'\',\'_blank\',\'noopener\')">Открыть заказ ↗</button>':'')+'</div></div>').join('')||'<div class="muted">Подходящих новых заказов пока нет. Попробуй позже.</div>';
 }
 function generateProposal(){
  const select=document.getElementById('proposalJobSelect'),job=data.jobs.find(j=>j.id===select.value);
@@ -586,7 +639,7 @@ function generateProposal(){
  const tone=document.getElementById('proposalTone').value;
  const title=String(job.title||'ваш проект').trim();
  const details=String(job.note||'').trim();
- const budget=Number(job.budget)>0?'Обсудим объём работ и бюджет около '+money(job.budget)+'.':'Предлагаю сначала уточнить объём работ, сроки и бюджет.';
+ const budget=Number(job.budget)>0 && jobCurrency(job)?'Обсудим объём работ и бюджет около '+jobBudgetText(job)+'.':'Предлагаю сначала уточнить объём работ, сроки и бюджет.';
  let message='';
  if(tone==='short'){
   message='Здравствуйте! Заинтересовал ваш проект «'+title+'».\n\nГотов обсудить задачу и предложить понятный план реализации. Перед стартом уточню ключевые требования, сроки и критерии готовности.\n\nПодскажите, пожалуйста, что для вас самое важное в результате?';
@@ -608,8 +661,8 @@ function addJob(){
  const title=document.getElementById('jobTitle').value.trim(),url=document.getElementById('jobUrl').value.trim(),budget=Number(document.getElementById('jobBudget').value||0),note=document.getElementById('jobNote').value.trim();
  if(!title)return alert('Укажи, что нужно сделать');
  if(url){try{const parsed=new URL(url);if(!['http:','https:'].includes(parsed.protocol))throw new Error('scheme');}catch(e){return alert('Укажи корректную ссылку, начинающуюся с http:// или https://');}}
- if(!Number.isFinite(budget)||budget<0)return alert('Проверь бюджет');
- data.jobs.unshift({id:makeId(),title,url,budget,note,status:'Новый',createdAt:new Date().toISOString().slice(0,10)});
+ if(!Number.isFinite(budget)||budget<0||!document.getElementById('jobBudget').checkValidity())return alert('Проверь бюджет');
+ data.jobs.unshift({id:makeId(),title,url,budget,currency:document.getElementById('jobCurrency').value,note,status:'Новый',createdAt:new Date().toISOString().slice(0,10)});
  ['jobTitle','jobUrl','jobBudget','jobNote'].forEach(id=>document.getElementById(id).value='');save();
 }
 function setJobStatus(id,status){const job=data.jobs.find(j=>j.id===id);if(!job)return;job.status=status;save();}
@@ -703,7 +756,7 @@ function render(){
  const earned=(data.workPayments||[]).reduce((sum,p)=>sum+(Number(p.amount)||0),0);
  const earnedEl=document.getElementById('workEarned');if(earnedEl)earnedEl.textContent=money(earned);
  const jobList=document.getElementById('jobList');
- if(jobList)jobList.innerHTML=(data.jobs||[]).map(j=>'<div class="item"><b>'+esc(j.title)+'</b><br><span class="muted">'+(j.budget?money(j.budget):'Бюджет не указан')+' · '+esc(j.status)+'</span>'+(j.url?'<br><a href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer" >Открыть объявление ↗</a>':'')+(j.note?'<br><small>'+esc(j.note)+'</small>':'')+'<div class="small-actions"><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Откликнулся\')">Откликнулся</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'В работе\')">В работе</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Завершён\')">Завершён</button><button class="danger" onclick="deleteJob(\''+esc(j.id)+'\')">Удалить</button></div></div>').join('')||'<span class="muted">Сохраняй сюда подходящие заказы из вечерней подборки.</span>';
+ if(jobList)jobList.innerHTML=(data.jobs||[]).map(j=>'<div class="item"><b>'+esc(j.title)+'</b><br><span class="muted">'+jobBudgetText(j)+' · '+esc(j.status)+'</span>'+(j.url?'<br><a href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer" >Открыть объявление ↗</a>':'')+(j.note?'<br><small>'+esc(j.note)+'</small>':'')+'<div class="small-actions"><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Откликнулся\')">Откликнулся</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'В работе\')">В работе</button><button onclick="setJobStatus(\''+esc(j.id)+'\',\'Завершён\')">Завершён</button><button class="danger" onclick="deleteJob(\''+esc(j.id)+'\')">Удалить</button></div></div>').join('')||'<span class="muted">Сохраняй сюда подходящие заказы из вечерней подборки.</span>';
 
  const proposalSelect=document.getElementById('proposalJobSelect');
  if(proposalSelect){
@@ -1001,8 +1054,138 @@ if(tg){
  function calc(){const m=Number($('n7Meters').value),r=Number($('n7Rate').value),h=Number($('n7Hours').value),total=m*r;$('n7ShiftTotal').textContent=m>0&&r>0?rub(total):'—';$('n7Hourly').textContent=h>0&&total>0?rub(total/h):'—';}
  ['n7Meters','n7Rate','n7Hours'].forEach(id=>$(id).oninput=calc);
  $('n7Goal').onchange=e=>{const n=Number(e.target.value);if(e.target.checkValidity()&&n>0){state.goal=n;persist('n7ShiftStatus');renderHome();}else e.target.value=state.goal;};
- $('n7ShiftForm').onsubmit=e=>{e.preventDefault();if(!e.target.checkValidity())return;const date=$('n7ShiftDate').value,meters=Number($('n7Meters').value),rate=Number($('n7Rate').value),hours=Number($('n7Hours').value),goal=Number($('n7Goal').value);if(!validDate(date)||date>today()||![meters,rate,hours,goal].every(n=>Number.isFinite(n)&&n>0)||hours>24)return;state.shifts.push({id:makeId(),date,meters,rate,hours});state.rate=rate;state.goal=goal;if(persist('n7ShiftStatus'))$('n7ShiftStatus').textContent='Смена сохранена. Начислено '+rub(meters*rate)+'.';$('n7Meters').value='';$('n7Hours').value='';calc();renderShifts();renderHome();};
- function renderShifts(){const root=$('n7ShiftHistory');root.replaceChildren();state.shifts.slice().sort((a,b)=>b.date.localeCompare(a.date)).forEach(x=>{const row=document.createElement('div');row.className='n7-shift-row';const a=document.createElement('div');a.className='n7-line';const title=document.createElement('b');title.textContent=x.date+' · '+fmt(x.meters)+' м';const val=document.createElement('b');val.textContent=rub(x.meters*x.rate);a.append(title,val);const desc=document.createElement('p');desc.className='n7-note';desc.textContent=fmt(x.hours)+' ч · '+rub(x.rate)+'/м · '+rub(x.meters*x.rate/x.hours)+'/ч';const actions=document.createElement('div');actions.className='small-actions';const pay=document.createElement('button');pay.type='button';const has=data.entries.some(e=>e.n7ShiftId===x.id);pay.textContent=has?'Оплата учтена':'Получил оплату';pay.disabled=has;pay.onclick=()=>{if(data.entries.some(e=>e.n7ShiftId===x.id))return;const amount=Math.round(x.meters*x.rate*100)/100;if(!confirm('Записать полученную сегодня оплату '+rub(amount)+' в доходы? Если уже записывал её вручную, не добавляй повторно.'))return;data.entries.push({id:makeId(),type:'income',amount,date:today(),note:'Оплата сдельной смены '+x.date,n7ShiftId:x.id});save();renderShifts();renderHome();};const del=document.createElement('button');del.type='button';del.className='danger';del.textContent='Удалить смену';del.onclick=()=>{if(!confirm('Удалить смену? Связанные финансовые операции не удаляются.'))return;state.shifts=state.shifts.filter(y=>y.id!==x.id);persist('n7ShiftStatus');renderShifts();renderHome();};actions.append(pay,del);row.append(a,desc,actions);root.append(row);});if(!root.children.length)root.textContent='Пока смен нет.';}
+ $('n7ShiftForm').onsubmit=e=>{e.preventDefault();if(!e.target.checkValidity())return;const date=$('n7ShiftDate').value,meters=Number($('n7Meters').value),rate=Number($('n7Rate').value),hours=Number($('n7Hours').value),goal=Number($('n7Goal').value);if(!validDate(date)||date>today()||![meters,rate,hours,goal].every(n=>Number.isFinite(n)&&n>0)||hours>24)return;state.shifts.push({id:makeId(),date,meters,rate,hours});state.rate=rate;state.goal=goal;if(!persist('n7ShiftStatus')){state.shifts.pop();return;}$('n7ShiftStatus').textContent='Смена сохранена. Начислено '+rub(meters*rate)+'.';$('n7Meters').value='';$('n7Hours').value='';calc();renderShifts();renderHome();};
+ document.addEventListener('n7-finance-saved', () => { renderHome(); renderShifts(); });
+ let paymentRows = [];
+ const payForm = $('n7PayForm'), payTarget = $('n7PayTarget'), payAmount = $('n7PayAmount');
+
+ function payable(rows, target) {
+  return rows.filter(row => row.due > 0 && (!target || row.shift.id === target))
+    .sort((a, b) => a.shift.date.localeCompare(b.shift.date));
+ }
+
+ function updatePayAmount() {
+  const due = payable(paymentRows, payTarget.value).reduce((sum, row) => sum + row.due, 0);
+  payAmount.max = String(due / 100);
+  payAmount.value = '';
+  payAmount.placeholder = 'До ' + rub(due / 100);
+ }
+ payTarget.onchange = updatePayAmount;
+
+ function renderShifts() {
+  paymentRows = ShiftPayments.balances(state.shifts, data.entries);
+  const due = payable(paymentRows);
+  $('n7ShiftDue').textContent = rub(due.reduce((sum, row) => sum + row.due, 0) / 100);
+  const selected = payTarget.value;
+  payTarget.replaceChildren(new Option('Все неоплаченные · сначала ранние', ''));
+  for (const {shift, due: cents} of due) {
+   payTarget.add(new Option(shift.date + ' · ' + fmt(shift.meters) + ' м · ' + rub(cents / 100), shift.id));
+  }
+  if (due.some(row => row.shift.id === selected)) payTarget.value = selected;
+  payForm.hidden = !due.length;
+  updatePayAmount();
+
+  const root = $('n7ShiftHistory');
+  root.replaceChildren();
+  for (const {shift, earned, received, due: remaining} of [...paymentRows].sort((a,b) => b.shift.date.localeCompare(a.shift.date))) {
+   const row = document.createElement('div');
+   row.className = 'n7-shift-row';
+   const header = document.createElement('div');
+   header.className = 'n7-line';
+   const title = document.createElement('b');
+   title.textContent = shift.date + ' · ' + fmt(shift.meters) + ' м';
+   const total = document.createElement('b');
+   total.textContent = rub(earned / 100);
+   header.append(title, total);
+   const desc = document.createElement('p');
+   desc.className = 'n7-note';
+   desc.textContent = fmt(shift.hours) + ' ч · ' + rub(shift.rate) + '/м · ' + rub(earned / 100 / shift.hours) + '/ч';
+   const status = document.createElement('p');
+   status.textContent = 'Получено ' + rub(received / 100) + ' · Осталось ' + rub(remaining / 100);
+   const actions = document.createElement('div');
+   actions.className = 'small-actions';
+   if (remaining > 0) {
+    const pay = document.createElement('button');
+    pay.type = 'button';
+    pay.textContent = 'Оплата этой смены';
+    pay.onclick = () => {
+     payTarget.value = shift.id;
+     updatePayAmount();
+     payAmount.focus();
+    };
+    actions.append(pay);
+   }
+   const del = document.createElement('button');
+   del.type = 'button';
+   del.className = 'danger';
+   del.textContent = 'Удалить смену';
+   del.onclick = () => {
+    if (!confirm('Удалить смену? Связанные финансовые операции останутся в доходах.')) return;
+    const previous = state.shifts;
+    state.shifts = previous.filter(item => item.id !== shift.id);
+    if (!persist('n7ShiftStatus')) { state.shifts = previous; return; }
+    renderShifts();
+    renderHome();
+   };
+   actions.append(del);
+   row.append(header, desc, status, actions);
+   root.append(row);
+  }
+  if (!root.children.length) root.textContent = 'Пока смен нет.';
+ }
+
+ payForm.onsubmit = async event => {
+  event.preventDefault();
+  const button = payForm.querySelector('button[type=submit]');
+  if (button.disabled || payForm.hidden || !payForm.reportValidity()) return;
+  const target = payTarget.value, cents = ShiftPayments.toCents(payAmount.value);
+  const snapshot = rows => JSON.stringify(payable(rows, target).map(row => [row.shift.id, row.due]));
+  const expected = snapshot(paymentRows);
+  button.disabled = true;
+  function record() {
+   // Read both journals again inside the lock. Only financeData is written.
+   const finance = JSON.parse(localStorage.getItem(STORAGE_KEY));
+   const shifts = JSON.parse(localStorage.getItem(key) || '{}').shifts || [];
+   const latest = ShiftPayments.balances(shifts, finance.entries);
+   const allocations = ShiftPayments.allocate(payable(latest, target), cents);
+   if (snapshot(latest) !== expected || !allocations) {
+    $('n7PayStatus').textContent = 'Остаток изменился. Проверь сумму перед записью.';
+   } else {
+    const amount = cents / 100;
+    const shiftDate = shifts.find(shift => shift.id === allocations[0].shiftId).date;
+    finance.entries.push({
+     id: makeId(), type: 'income', amount, date: today(),
+     note: allocations.length === 1 ? 'Оплата смены ' + shiftDate : 'Оплата за смены (' + allocations.length + ')',
+     ...(allocations.length === 1 ? {n7ShiftId: allocations[0].shiftId} : {shiftPayments: allocations})
+    });
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(finance));
+    $('n7PayStatus').textContent = 'Записано в доходы: ' + rub(amount) + '.';
+   }
+   data = finance;
+   state.shifts = shifts;
+   render();
+   renderShifts();
+   renderHome();
+  }
+  try {
+   if (navigator.locks) await navigator.locks.request('n7-shift-payment', record);
+   else record();
+  } catch {
+   $('n7PayStatus').textContent = 'Не удалось сохранить оплату. Проверь журнал перед повтором.';
+  } finally { button.disabled = false; }
+ };
+ window.addEventListener('storage', event => {
+  if (event.key !== STORAGE_KEY && event.key !== key) return;
+  // Keep the other open tab's forms in sync with completed or deleted payments.
+  const finance = read(STORAGE_KEY);
+  if (!Array.isArray(finance.entries)) return;
+  data = finance;
+  state.shifts = read(key).shifts || [];
+  if (payAmount.value) $('n7PayStatus').textContent = 'Записи обновились в другой вкладке. Проверь сумму.';
+  render();
+  renderShifts();
+  renderHome();
+ });
  // Refresh read-only dashboard after navigation or another section saves its data.
  const originalShow=show;window.show=function(id){originalShow(id);if(id==='home')renderHome();if(id==='work')renderShifts();if(id==='prayer')renderPrayer();};
  document.addEventListener('visibilitychange',()=>{if(!document.hidden){renderHome();updatePrayerCounts();}});
@@ -1011,7 +1194,7 @@ if(tg){
 })();
 </script>
 <div id="n7Foreground" role="status" hidden onclick="this.hidden=true"></div><script src="./n7-extras.js?v=3"></script>
-<script src="./n7-life.js?v=1"></script>
+<script src="./n7-life.js?v=2"></script>
 <script src="./n7-media.js?v=3"></script>
 </body>
 </html>
