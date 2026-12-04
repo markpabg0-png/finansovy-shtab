@@ -8,6 +8,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from job_budgets import SYMBOLS, currency_for
 
 FEED = Path("jobs-feed.json")
 STATE = Path("notification-state.json")
@@ -61,10 +62,7 @@ def matches(job, settings):
     if settings["topics"] and not any(re.search(TOPICS[t], text, re.I) for t in settings["topics"]):
         return False
     budget = job.get("budget") or 0
-    currency = job.get("currency")
-    if not currency and budget:
-        # Older feeds did not retain the currency. Only trust explicit ruble prices.
-        currency = "RUB" if re.search(r"₽|\bруб", text, re.I) and not re.search(r"грн|UAH", text, re.I) else None
+    currency = currency_for(job)
     if budget and (currency == "RUB" or settings["minimum"] == 0):
         return budget >= settings["minimum"]
     return settings["unknown"]
@@ -97,6 +95,13 @@ def read_commands(token, chat_id, state):
                 telegram_send(token, chat_id, f"{reply}\nСейчас: {topics} · от {f['minimum']} ₽ · без бюджета: {unknown}")
         state["offset"] = update["update_id"] + 1
 
+def budget_line(job):
+    if not job.get("budget"):
+        return "💰 Бюджет не указан"
+    unit = SYMBOLS.get(currency_for(job), "(валюта не указана)")
+    return f"💰 Бюджет: <b>{html.escape(str(job['budget']))} {unit}</b>"
+
+
 def send_test_notification():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
@@ -105,13 +110,11 @@ def send_test_notification():
     test = read_json(Path("test-notification.json"), {})
     title = html.escape((test.get("title") or "Тестовый заказ")[:180])
     summary = html.escape((test.get("summary") or "").strip()[:420])
-    budget = test.get("budget") or 0
-    budget_line = f"💰 Бюджет: <b>{html.escape(str(budget))}</b>" if budget else "💰 Бюджет не указан"
     message = (
         "🧪 <b>ТЕСТ УВЕДОМЛЕНИЙ — это не реальный заказ</b>\n\n"
         f"<b>{title}</b>\n"
         "📌 Источник: Тест системы\n"
-        f"{budget_line}\n"
+        f"{budget_line(test)}\n"
         + (f"\n{summary}\n" if summary else "")
         + "\nЕсли ты видишь это сообщение, доставка в Telegram работает."
     )
@@ -159,14 +162,12 @@ def main():
             title = html.escape((job.get("title") or "Новый заказ")[:180])
             source = html.escape(job.get("source") or "Биржа")
             summary = html.escape((job.get("summary") or "").strip()[:420])
-            budget = job.get("budget") or 0
-            budget_line = f"💰 Бюджет: <b>{html.escape(str(budget))}</b>" if budget else "💰 Бюджет не указан"
             url = html.escape(job.get("url") or "", quote=True)
             message = (
                 "🆕 <b>Новый фриланс-заказ</b>\n\n"
                 f"<b>{title}</b>\n"
                 f"📌 Источник: {source}\n"
-                f"{budget_line}\n"
+                f"{budget_line(job)}\n"
                 + (f"\n{summary}\n" if summary else "\n")
                 + (f'\n<a href="{url}">Открыть заказ</a>' if url else "")
             )
