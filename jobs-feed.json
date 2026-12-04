@@ -1,11 +1,55 @@
 {
-  "updatedAt": "2026-12-04T09:31:04.198179+00:00",
+  "updatedAt": "2026-12-04T13:39:02.323960+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-539990941784aa",
+      "title": "Анализ 5 конкурентов за последние 12 месяцев",
+      "url": "https://freelancehunt.com/project/analiz-konkurentov-za-poslednie/1668070.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T13:08:48+00:00",
+      "summary": "Необходимо провести комплексный сравнительный анализ пяти конкурентов за последние 12 месяцев. Цель: определить динамику развития конкурентов, их сильные и слабые стороны, основные источники привлечения аудитории и используемые маркетинговые стратегии.1. Анализ сайтов и SEO Динамика органического трафика...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ddb69ec5047bf9",
+      "title": "Дизайн сайта по HTML макету",
+      "url": "https://freelancehunt.com/project/dizayn-saytu-po-ntml-maketu/1668068.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T13:01:46+00:00",
+      "summary": "Необходимо разработать современный, привлекательный и удобный дизайн сайта на основе готового HTML-макета. Структура страниц, основные блоки и текстовое наполнение уже подготовлены. Основные задачи: Улучшить визуальное оформление сайта. Подобрать гармоничное сочетание цветов, шрифтов и графических...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-22738cf4d2a80b",
+      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-04T09:52:41+00:00",
+      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
+      "budget": 30000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-8f1bb8f506bcde",
+      "title": "Дополнение сайта на Ocstore 3 - 1000UAH",
+      "url": "https://freelancehunt.com/project/dopratsyuvannya-sayta-na-ocstore/1668029.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T09:33:15+00:00",
+      "summary": "Добрый день Нужно доработать некоторые моменты по сайту Ожидаем ваши ставки: цену и сроки ТЗ прикрепляю https://docs.google.com/document/d/1wrIhRyEVS_RssIDMocU7S8GJDELoMbCh/edit?usp=sharing&ouid=105344407605205919725&rtpof=true&sd=true",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-d92ad33cfff330",
       "title": "Magento 1.14.3.9: уменьшить нагрузку на интернет-магазин и провести технический аудит - 2000UAH",
@@ -27,17 +71,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-7436b3a42a29f9",
-      "title": "Публикация готового HTML-сайта на хостинге - 1500UAH",
-      "url": "https://freelancehunt.com/project/publikatsiya-gotovogo-html-saytu-na-hostingu/1668019.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T08:48:27+00:00",
-      "summary": "Необходимо: Разместить сайт на украинском хостинге с сохранением оригинального дизайна. Подключить домен, SSL-сертификат и платежные ссылки WayForPay. Проверить корректность мобильной версии. Предоставить готовую активную ссылку на сайт и передать мне все доступы и исходные файлы. Разработка дизайна...",
-      "budget": 1500,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-9a71438c53d443",
@@ -84,17 +117,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-9071a70c77ea05",
-      "title": "Экспорт отчета «Best by links» из Ahrefs (1 файл Excel/CSV)",
-      "url": "https://freelancehunt.com/project/eksport-zvitu-best-links/1667960.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T17:55:22+00:00",
-      "summary": "Пожалуйста, напишите стоимость услуги Необходимо сделать быстрый выгруз данных из платного аккаунта Ahrefs (Site Explorer) для новостного сайта rivnepost.rv.ua Зайдите в Site Explorer для домена rivnepost.rv.ua (режим *.domain/*), откройте раздел Pages → Best by links («Лучшие по ссылкам») и примените...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-0e8ecb1d1b8173",
       "title": "Старший фронтенд-инженер – высококачественные веб-сайты и сложные анимации - 2000USD",
       "url": "https://freelancehunt.com/project/senior-front-end-engineer-high-end-websites/1667948.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -117,17 +139,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-d92754b6323137",
-      "title": "Ручная регистрация компании в 15–20 доверительных каталогах Киева и Украины (Local Citations, точный NAP) - 2000UAH",
-      "url": "https://freelancehunt.com/project/ruchna-reestratsiya-kompaniyi-15-20-trastovih/1667933.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T14:39:28+00:00",
-      "summary": "Нужен специалист по локальному SEO для ручной регистрации сайта [https://vikna-kyiv.com.ua/] (металлопластиковые окна, двери, балконы в Киеве и области) в 15–20 доверенных бизнес-каталогах, справочниках и локальных порталах Киева и Украины.Обязательный единый NAP (копировать слово в слово, без изменений):...",
-      "budget": 2000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-f8fdbd5c0b646f",
       "title": "Перенести существующий архитектурный проект (с ArchDaily) в ArchiCAD - 1500UAH",
       "url": "https://freelancehunt.com/project/perenesti-isnuyuchiy-arhitekturniy-proekt-z-archdaily/1667898.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -137,17 +148,6 @@
       "budget": 1500,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-16559785cd0451",
-      "title": "Сайт для моего бизнеса",
-      "url": "https://freelancehunt.com/project/sayt-dlya-mogo-biznesu/1667887.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T10:48:15+00:00",
-      "summary": "Необходимо сделать сайт-лендинг под ключ для пиццерии, все детали в личные И также бот для оформления заказов",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "fl.ru-cf475442c82d51",
@@ -255,28 +255,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-26T03:57:01+00:00",
       "summary": "Нужно написать движок для сайта-конфигуратора домашних кинотеатров. По сути представляет собой последовательное включение фильтров в общей базе систем. Но есть некоторые...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b57921e540f228",
-      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
-      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-22T08:51:16+00:00",
-      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-218d60836599f8",
-      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
-      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-20T06:10:37+00:00",
-      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
