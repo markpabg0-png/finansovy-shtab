@@ -1,11 +1,44 @@
 {
-  "updatedAt": "2026-12-04T13:39:02.323960+00:00",
+  "updatedAt": "2026-12-04T17:19:13.923319+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-9447a4847c949b",
+      "title": "Запустить сайт - 25EUR",
+      "url": "https://freelancehunt.com/project/zapustit-sayt/1668122.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T16:57:16+00:00",
+      "summary": "Здравствуйте, из за неуплаты домена сайт перестал открыватся. Оплатил пару дней назат и не запускается. Не знаю что нужно делать. Может кто сможет помоч? Домен на names.co.uk и сам сайт на shopify",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-1512affef8dd57",
+      "title": "Парсер сайта Авториа",
+      "url": "https://freelancehunt.com/project/parser-sayta-avtoria/1668109.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T15:26:35+00:00",
+      "summary": "Доброго времени суток Интересует создания парсера под сайта Авториа. Ничего сверхестественного обычный парсер. Марка/Модель/год/имя/область/телефон. Напишите пожалуйста Вашу цену за создания данного парсера. Если будет какое то доп.задание по парсеру - обговариваем отдельно!",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-bf46a3af05b8be",
+      "title": "Нужен контент-менеджер для наполнения сайта на Wordpress",
+      "url": "https://freelancehunt.com/project/potriben-kontent-menedzher-dlya-napovnennya-saytu-na/1668092.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T14:28:42+00:00",
+      "summary": "Необходимо наполнить интернет-магазин готовым контентом: товары и тексты для категорий, блога. Около 100 товаров. Требования: - Опыт работы с Wordpress и WooCommerce - Базовое понимание SEO - Базовый английский Указывайте стоимость за одну позицию и общую сумму.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-539990941784aa",
       "title": "Анализ 5 конкурентов за последние 12 месяцев",
@@ -95,17 +128,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-543aed68cb6c68",
-      "title": "Интернет-магазин сиропов и топпингов украинского бренда на WooCommerce (есть прототип и ТЗ)",
-      "url": "https://freelancehunt.com/project/internet-magazin-siropiv-topingiv-ukrayinskogo-brendu/1667997.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T02:38:38+00:00",
-      "summary": "Необходимо разработать розничный интернет-магазин украинского бренда Maribell (сиропы, топпинги, концентраты, фруктовое пюре, чаи, лимонады, горячий шоколад). Около 100–200 товаров, только розница, Украина, сайт на украинском. Дизайн и все экраны уже готовы — есть полный прототип (компьютер и телефон): https://claude.ai/artifact/VwAN3LexjVxnpLqnogeui4 Подробное...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-33449db158bb37",
       "title": "Превышение допустимой нагрузки хостинг-аккаунта - 700UAH",
       "url": "https://freelancehunt.com/project/perevischennya-dopustimogo-navantazhennya-hosting-akaunta/1667974.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -136,17 +158,6 @@
       "summary": "Подготовка товаров к импорту на сайт Необходимо проверить артикулы в двух таблицах и добавить в шаблон импорта только отсутствующие товары. Исходная таблица с товарами Шаблон для импорта товаров на сайтЧто нужно сделать Проверить каждый артикул из исходной таблицы в шаблоне импорта. Если артикул уже...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-f8fdbd5c0b646f",
-      "title": "Перенести существующий архитектурный проект (с ArchDaily) в ArchiCAD - 1500UAH",
-      "url": "https://freelancehunt.com/project/perenesti-isnuyuchiy-arhitekturniy-proekt-z-archdaily/1667898.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-03T11:54:28+00:00",
-      "summary": "Здравствуйте! Нужно перенести готовый проект с ArchDaily в ArchiCAD. Все исходные материалы с сайта (планы, фото, разрезы) у меня есть. Необходимо сделать: — 3D-модель здания; — планы этажей с расстановкой мебели и экспликацией; — кладочный план (размеры, привязки стен и проемов); — базовую расстановку...",
-      "budget": 1500,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
