@@ -11,3 +11,11 @@ AI_TRANSCRIBE_MODEL = "@cf/openai/whisper-large-v3-turbo"
 
 [ai]
 binding = "AI"
+
+[[durable_objects.bindings]]
+name = "PRAYER_CLOCK"
+class_name = "PrayerClock"
+
+[[migrations]]
+tag = "prayer-clock-v1"
+new_sqlite_classes = ["PrayerClock"]
