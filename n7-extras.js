@@ -76,6 +76,53 @@
  $('n7EndpointSave').onclick=()=>{try{localStorage.setItem(endpointKey,endpoint());aiNote('Адрес сохранён. Это должен быть твой сервер.');}catch(e){aiNote(e.message);}};
  async function api(path,body){if(!tg?.initData)throw Error('Открой n7 в Telegram');const url=endpoint();const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),30000);try{const response=await fetch(url+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({initData:tg.initData,...body}),signal:ctl.signal});const j=await response.json();if(!response.ok)throw Error(j.error||'Ошибка сервера');return j;}finally{clearTimeout(timer);}}
  $('n7AIAsk').onclick=async()=>{const message=$('n7AIInput').value.trim();if(!message)return;const withContext=$('n7AIContext').checked;let target;try{target=endpoint();}catch(e){aiNote('Укажи HTTPS-адрес собственного сервера.');return;}if(!confirm('Отправить запрос на '+target+'? '+(withContext?'Будет добавлена сводка сегодняшних финансов, работы и питания. ':'Дневники не передаются. ')+'Отметки намаза не передаются.'))return;pending=null;$('n7AIConfirm').hidden=true;$('n7AIAsk').disabled=true;try{aiNote('Запрос к серверу…');const f=read('mass70.v1'),d=f.days?.[day()]||{},cal=[710,420,720,350,660,250].reduce((a,c,i)=>a+(d.meals?.[i]?c:0),0)+(d.shake?400:0);const context=withContext?'\n\nСводка пользователя за сегодня: '+summary()+' Питание '+cal+' из '+(Number(f.target)||3100)+' ккал.':'';const r=await api('/ai',{message:(message+context).slice(0,2000)});aiNote(r.answer||'Нет ответа');}catch(e){aiNote('ИИ не подключён или сервер недоступен: '+e.message);}finally{$('n7AIAsk').disabled=false;}};
+ const prayerNames={Fajr:'Фаджр',Dhuhr:'Зухр',Asr:'Аср',Maghrib:'Магриб',Isha:'Иша'};
+ const selects={}, panel=$('prayerAlerts'), prefKey='n7.prayer-modes.v1';
+ for(const [key,name] of Object.entries(prayerNames)){
+  const label=document.createElement('label'), select=document.createElement('select');
+  label.textContent=name;
+  for(const [v,t] of [['off','Выключено'],['at','При наступлении'],['before','За 15 минут'],['both','За 15 минут и при наступлении']])select.add(new Option(t,v));
+  select.value=read(prefKey)[key]||'off';selects[key]=select;label.append(select);$('prayerModes').append(label);
+ }
+ const repeatToken=new URLSearchParams(location.search).get('prayerRepeat');
+ if(repeatToken && /^[a-f0-9-]{36}$/.test(repeatToken)){
+  panel.querySelector('[data-prayer-action=snooze]').hidden=false;show('prayer');panel.scrollIntoView();
+ }
+ panel.onclick=async event=>{
+  const button=event.target.closest('[data-prayer-action]');if(!button||button.disabled)return;
+  const action=button.dataset.prayerAction, payload={action};
+  const buttons=panel.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);
+  try{
+   if(!tg?.initData)throw Error('Открой мини-апп из Telegram.');
+   if(!$('n7Endpoint').value.trim())throw Error('Укажи адрес своего сервера в «Ещё → n7 AI».');
+   const gateway=endpoint();
+   if(action==='save'||action==='test'){
+    if(!confirm((action==='save'?'Сохранить расписание на сервере ':'Запланировать тестовое сообщение через минуту на сервере ')+gateway+'?'))return;
+    if(tg.requestWriteAccess && !tg.initDataUnsafe?.user?.allows_write_to_pm){
+     if(!await new Promise(resolve=>tg.requestWriteAccess(resolve)))throw Error('Telegram не разрешил боту писать.');
+    }
+   }
+   const dash=read('n7.dashboard.v1'), cfg={city:'Saint Petersburg',country:'Russia',zone:'Europe/Moscow',method:'3',school:'0',...dash.settings};
+   if(action==='save'){
+    const modes=Object.fromEntries(Object.entries(selects).map(([k,v])=>[k,v.value]));
+    if(Object.values(modes).every(v=>v==='off'))throw Error('Выбери хотя бы одну молитву.');
+    const overrides={};
+    const today=new Date().toLocaleDateString('sv-SE',{timeZone:cfg.zone});
+    for(const [d,p] of Object.entries(dash.prayers||{})){
+     if(d>=today && p.source==='Ручная корректировка')overrides[d]=Object.fromEntries(Object.entries(p.times||{}).filter(([k,t])=>k in prayerNames && /^\d\d:\d\d$/.test(t)));
+    }
+    payload.config={...cfg,modes,overrides};
+   }
+   if(action==='snooze')payload.token=repeatToken;
+   const reply=await api('/prayers',payload);
+   if(reply.modes){write(prefKey,reply.modes);for(const k of Object.keys(selects))selects[k].value=reply.modes[k];}
+   if(action==='snooze')button.hidden=true;
+   const next=reply.next?' Ближайшее: '+new Date(reply.next.when).toLocaleString('ru-RU',{timeZone:cfg.zone})+' ('+cfg.zone+'). '+reply.next.text:'';
+   const message={test:'Закрой приложение. Тест запланирован через минуту.',stop:'Сообщения отключены.',save:'Расписание сохранено.',snooze:'Повтор запланирован.',status:reply.enabled?'Расписание включено.':'Расписание выключено.'};
+   note('prayerAlertStatus',message[action]+next);
+  }catch(e){note('prayerAlertStatus',e.message||'Сервер недоступен.');}
+  finally{buttons.forEach(b=>b.disabled=false);}
+ };
  // Foreground reminders, optional bot message test via owned server.
  const rk='n7.reminders.v1',rs=read(rk);$('n7ReminderEnable').checked=!!rs.enabled;$('n7ReminderEnable').onchange=()=>{rs.enabled=$('n7ReminderEnable').checked;write(rk,rs);note('n7ReminderStatus',rs.enabled?'Напоминания внутри открытого n7 включены.':'Выключено.');};
  $('n7WriteAccess').onclick=()=>{try{if(!tg?.requestWriteAccess)throw Error('Недоступно в браузере');tg.requestWriteAccess(ok=>note('n7ReminderStatus',ok?'Telegram разрешил боту писать. Для отправки нужен сервер.':'Разрешение не предоставлено.'));}catch(e){note('n7ReminderStatus',e.message);}};

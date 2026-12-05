@@ -1,3 +1,4 @@
+export {PrayerClock} from './prayers.mjs';
 // n7 private gateway, deploy separately from GitHub Pages.
 // No secrets in this file. Configure server-side environment variables.
 const ORIGIN_DEFAULT = "https://markpabg0-png.github.io";
@@ -81,7 +82,7 @@ export default {async fetch(req,env){
   const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers});
   if(supplied!==origin)return json({error:"Недопустимый источник"},403);
   const path=new URL(req.url).pathname;
-  if(!["/ai","/notify","/transcribe"].includes(path))return json({error:"Not found"},404);
+  if(!["/ai","/notify","/transcribe","/prayers"].includes(path))return json({error:"Not found"},404);
   if(req.method==="OPTIONS")return new Response(null,{status:204,headers});
   if(req.method!=="POST")return json({error:"Method not allowed"},405);
   if(!env.TELEGRAM_BOT_TOKEN||!env.N7_OWNER_ID)return json({error:"Сервер не настроен"},503);
@@ -118,6 +119,13 @@ export default {async fetch(req,env){
   let body;try{const raw=await req.text();if(raw.length>22000)return json({error:"Запрос слишком длинный"},413);body=JSON.parse(raw);}catch{return json({error:"Неверный запрос"},400);}
   let id;try{id=await authenticate(body?.initData,env);}catch{return json({error:"Ошибка авторизации"},401);}
   if(!id)return json({error:"Открой Mini App заново в Telegram"},401);
+  if(path==="/prayers"){
+    if(!env.PRAYER_CLOCK)return json({error:"Планировщик не подключён"},503);
+    if(!rate(id,path))return json({error:"Повтори через минуту"},429);
+    const clock=env.PRAYER_CLOCK.get(env.PRAYER_CLOCK.idFromName(id));
+    const reply=await clock.fetch("https://clock.local/",{method:"POST",body:JSON.stringify(body && {action:body.action,config:body.config,token:body.token})});
+    return json(await reply.json(),reply.status);
+  }
   if(typeof body.message!=="string"||!body.message.trim()||body.message.length>2000)return json({error:"Сообщение должно содержать 1–2000 символов"},400);
   if(!rate(id,path))return json({error:"Слишком много запросов. Повтори позже."},429);
   // Optional Cloudflare rate-limiter binding; in-memory limit alone is best-effort.
