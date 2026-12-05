@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:19:28.923176+00:00",
+  "updatedAt": "2026-12-05T09:10:14.339026+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,17 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-dcebe15cc7bfd0",
+      "title": "UX/UI дизайн сайта доставки премиальных морепродуктов Pan Crab (Mobile First)",
+      "url": "https://freelancehunt.com/project/ux-ui-dizayn-saytu-dostavki-premialnih-moreproduktiv/1668179.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T07:48:42+00:00",
+      "summary": "Ищем опытного UX/UI дизайнера для разработки нового дизайна сайта Pan Crab — доставки премиальных морепродуктов в формате Seafood Boil. Наш действующий сайт: https://pancrab.com.ua Бренд уже работает, имеет клиентскую базу, активные социальные сети и рекламные кампании. Основная цель проекта — создать...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-2f02d2657f4df1",
       "title": "UI/UX-дизайн пошагового подбора курсов и репетиторов для образовательной платформы (Figma)",
