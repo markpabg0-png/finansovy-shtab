@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/update_jobs_feed.py'
+      - 'scripts/job_budgets.py'
       - '.github/workflows/refresh-jobs-feed.yml'
   schedule:
     - cron: "17 */4 * * *"
