@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:10:14.339026+00:00",
+  "updatedAt": "2026-12-05T13:24:55.172646+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -8,6 +8,28 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-f62971aa5ea048",
+      "title": "Соцсеть, геймофикация, конкурсы и энциклопедия для аквариумистов и акваскейперов",
+      "url": "https://freelancehunt.com/project/sotsset-geymofikatsiya-konkursyi-entsiklopediya-dlya/1668213.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T12:46:09+00:00",
+      "summary": "Ищу опытного веб-дизайнера для разработки визуальной концепции и интерфейса международного интернет-сообщества, посвящённого аквариумистике и акваскейпингу. О проекте Тематическая социальная платформа, объединяющая сообщество аквариумистов, цифровую энциклопедию, личные коллекции, дневники аквариумов...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ddb3cdbdb138fc",
+      "title": "Ищу грамотного php-прогера исправить ошибку в плагине для WordPress",
+      "url": "https://freelancehunt.com/project/ischu-gramotnogo-php-progera-ispravit-oshibku/1668197.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T11:21:01+00:00",
+      "summary": "Здравствуйте! Есть сайт на wordpress с набором плагинов. В одном из этих плагинов есть модуль импорта данных из файла CSV. Этот модуль должен работать следующим образом: https://givewp.com/documentation/core/tools/import/import-donations/ Всё работало таким образом 2-3 года, но месяц назад начала вылазить...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-dcebe15cc7bfd0",
       "title": "UX/UI дизайн сайта доставки премиальных морепродуктов Pan Crab (Mobile First)",
@@ -75,6 +97,17 @@
       "beginnerFriendly": false
     },
     {
+      "id": "freelancehunt-d884da8e73996b",
+      "title": "Купим Qual Lead на встречу в зум или аудит звонков B2B Консалтинг + Бонусы - 1500UAH",
+      "url": "https://freelancehunt.com/project/kupim-qual-lead-na-vstrechu/1668098.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T14:38:45+00:00",
+      "summary": "Ищем веб-мастеров и специалистов по трафику в направлении SaleVisor. Мы проводим самые сильные тренинги по консалтингу в Украине — выстраиваем систему продаж, супервизию, контроль качества звонков, скрипты, воронки и обучение для владельцев бизнеса, РОПов и отделов продаж. Что платим и сроки • Средний...",
+      "budget": 1500,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-bf46a3af05b8be",
       "title": "Нужен контент-менеджер для наполнения сайта на Wordpress",
       "url": "https://freelancehunt.com/project/potriben-kontent-menedzher-dlya-napovnennya-saytu-na/1668092.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -116,50 +149,6 @@
       "summary": "Добрый день Нужно доработать некоторые моменты по сайту Ожидаем ваши ставки: цену и сроки ТЗ прикрепляю https://docs.google.com/document/d/1wrIhRyEVS_RssIDMocU7S8GJDELoMbCh/edit?usp=sharing&ouid=105344407605205919725&rtpof=true&sd=true",
       "budget": 1000,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d92ad33cfff330",
-      "title": "Magento 1.14.3.9: уменьшить нагрузку на интернет-магазин и провести технический аудит - 2000UAH",
-      "url": "https://freelancehunt.com/project/magento-1-14-3-9-zmenshiti-navantazhennya-na-internet-magazin/1668025.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T09:13:21+00:00",
-      "summary": "Ищем разработчика с практическим опытом работы с Magento 1, PHP и MySQL, который умеет находить причины сбоев по серверным журналам. Наш магазин работает на Magento 1.14.3.9 в «Хостинг Украина». Тариф предполагает 2 ядра CPU, 4 ГБ оперативной памяти и лимит в 2 млн файловых объектов (inodes). В сентябре...",
-      "budget": 2000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8acf1393fe4839",
-      "title": "Аудит UX/UI и CRO сайта услуг trusty.pl – увеличение количества лидов",
-      "url": "https://freelancehunt.com/project/audyt-ux-ui-cro-strony-uslugowej/1668023.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T09:10:27+00:00",
-      "summary": "О проекте Trusty с 2016 года организует уход за пожилыми людьми в Польше: круглосуточный (сиделка живет с подопечным) и почасовой в крупнейших городах. Нашими клиентами являются семьи, ищущие уход для пожилых родственников. Сайт trusty.pl собирает запросы через формы («Оставьте номер, мы перезвоним»,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-9a71438c53d443",
-      "title": "**Создание сайта на платформе Weblium** - 2500UAH",
-      "url": "https://freelancehunt.com/project/stvorennya-saytu-na-platformi-weblium/1668005.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T07:18:10+00:00",
-      "summary": "Ищу специалиста для создания небольшого сайта для образовательного продукта «Читательский клуб по английскому языку». Желаемая структура сайта: 1. Главная страница: Первый экран с названием продукта, коротким описанием и кнопкой покупки. О читательском клубе. Для кого этот продукт. Формат обучения...",
-      "budget": 2500,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-66c79a3668aa51",
-      "title": "Замена блока баннеров на главной странице",
-      "url": "https://freelancehunt.com/project/zamina-bloku-baneriv-na-golovniy-storintsi/1668004.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T07:08:01+00:00",
-      "summary": "1. Цель Необходимо заменить верхний блок баннеров на главной странице на горизонтальную карусель вертикальных карточек в стиле шаблона Deals. Левое вертикальное меню категорий остается без изменений, а новый блок должен точно совпадать с ним по высоте. Параметр Значение Сайт dominant-cnc.ua CMS ocStore...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
