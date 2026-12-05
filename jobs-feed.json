@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:05:41.334906+00:00",
+  "updatedAt": "2026-12-05T20:52:56.951954+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -46,8 +46,8 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-05T15:10:09+00:00",
       "summary": "Здравствуйте, у нас есть существующий проект в Figma. Существует дизайн-система, но ей нужно обновление. В настоящее время она кажется немного слабой, с легким ощущением ИИ. Проект в мире киберспорта/игровой индустрии.",
-      "budget": 0,
-      "currency": null,
+      "budget": 80,
+      "currency": "EUR",
       "beginnerFriendly": false
     },
     {
@@ -145,28 +145,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-04T14:28:42+00:00",
       "summary": "Необходимо наполнить интернет-магазин готовым контентом: товары и тексты для категорий, блога. Около 100 товаров. Требования: - Опыт работы с Wordpress и WooCommerce - Базовое понимание SEO - Базовый английский Указывайте стоимость за одну позицию и общую сумму.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-539990941784aa",
-      "title": "Анализ 5 конкурентов за последние 12 месяцев",
-      "url": "https://freelancehunt.com/project/analiz-konkurentov-za-poslednie/1668070.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T13:08:48+00:00",
-      "summary": "Необходимо провести комплексный сравнительный анализ пяти конкурентов за последние 12 месяцев. Цель: определить динамику развития конкурентов, их сильные и слабые стороны, основные источники привлечения аудитории и используемые маркетинговые стратегии.1. Анализ сайтов и SEO Динамика органического трафика...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ddb69ec5047bf9",
-      "title": "Дизайн сайта по HTML макету",
-      "url": "https://freelancehunt.com/project/dizayn-saytu-po-ntml-maketu/1668068.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T13:01:46+00:00",
-      "summary": "Необходимо разработать современный, привлекательный и удобный дизайн сайта на основе готового HTML-макета. Структура страниц, основные блоки и текстовое наполнение уже подготовлены. Основные задачи: Улучшить визуальное оформление сайта. Подобрать гармоничное сочетание цветов, шрифтов и графических...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
