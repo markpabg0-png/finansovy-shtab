@@ -1,11 +1,88 @@
 {
-  "updatedAt": "2026-12-04T23:34:18.596870+00:00",
+  "updatedAt": "2026-12-05T17:05:41.334906+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-1765893d8c659f",
+      "title": "Ищу Python-разработчика для Telegram-бота анализа OTC Pocket Option",
+      "url": "https://freelancehunt.com/project/ischu-python-razrabotchika-dlya-telegram-bota-analiza-otc/1668241.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T17:02:13+00:00",
+      "summary": "Имеется действующий Telegram-бот OTC Vision AI. Нужен Python-разработчик для его доработки. Основная задача: получать реальные OTC-свечи именно Pocket Option и анализировать их. Требуется: - Поддержка OTC-пар и таймфреймов. - Анализ свечей, тел, теней, импульсов и уровней. - Определение направления...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-677046600d8ced",
+      "title": "Дизайн веб-страницы о открытии",
+      "url": "https://freelancehunt.com/project/dizayn-veb-storinki-pro-vidkrittya/1668235.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T15:55:11+00:00",
+      "summary": "нужен начальный лендинг о открытии в 2027 тз - вскоре открытие - что-то типа этого - название и домен s1m partners - для покупки или продления номера можете написать в тг сервис по аренде номеров для различных сервисов по типу App le-Goo gle для понимания",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-a67331a9222c27",
+      "title": "Редизайн корпоративного сайта",
+      "url": "https://freelancehunt.com/project/redizayn-korporativnogo-sayta/1668234.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T15:29:06+00:00",
+      "summary": "Требуется визуальный редизайн существующего сайта https://epms.ee/. Желаемое направление дизайна — Futuristic Industrial с использованием 3D Wireframe-визуализации, технической графики, современной типографики, минимализма и плавных анимаций. Необходимо разработать современный, оригинальный и профессиональный...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-441032ed2d178b",
+      "title": "Обновление системы дизайна компонентов Figma, проект esports/iGaming. - 80EUR",
+      "url": "https://freelancehunt.com/project/figma-component-design-system-refresh-esports-igaming/1668230.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T15:10:09+00:00",
+      "summary": "Здравствуйте, у нас есть существующий проект в Figma. Существует дизайн-система, но ей нужно обновление. В настоящее время она кажется немного слабой, с легким ощущением ИИ. Проект в мире киберспорта/игровой индустрии.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f62971aa5ea048",
+      "title": "Соцсеть, геймофикация, конкурсы и энциклопедия для аквариумистов и акваскейперов",
+      "url": "https://freelancehunt.com/project/sotsset-geymofikatsiya-konkursyi-entsiklopediya-dlya/1668213.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T12:46:09+00:00",
+      "summary": "Ищу опытного веб-дизайнера для разработки визуальной концепции и интерфейса международного интернет-сообщества, посвящённого аквариумистике и акваскейпингу. О проекте Тематическая социальная платформа, объединяющая сообщество аквариумистов, цифровую энциклопедию, личные коллекции, дневники аквариумов...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ddb3cdbdb138fc",
+      "title": "Ищу грамотного php-прогера исправить ошибку в плагине для WordPress",
+      "url": "https://freelancehunt.com/project/ischu-gramotnogo-php-progera-ispravit-oshibku/1668197.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T11:21:01+00:00",
+      "summary": "Здравствуйте! Есть сайт на wordpress с набором плагинов. В одном из этих плагинов есть модуль импорта данных из файла CSV. Этот модуль должен работать следующим образом: https://givewp.com/documentation/core/tools/import/import-donations/ Всё работало таким образом 2-3 года, но месяц назад начала вылазить...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-dcebe15cc7bfd0",
+      "title": "UX/UI дизайн сайта доставки премиальных морепродуктов Pan Crab (Mobile First)",
+      "url": "https://freelancehunt.com/project/ux-ui-dizayn-saytu-dostavki-premialnih-moreproduktiv/1668179.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-05T07:48:42+00:00",
+      "summary": "Ищем опытного UX/UI дизайнера для разработки нового дизайна сайта Pan Crab — доставки премиальных морепродуктов в формате Seafood Boil. Наш действующий сайт: https://pancrab.com.ua Бренд уже работает, имеет клиентскую базу, активные социальные сети и рекламные кампании. Основная цель проекта — создать...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-2f02d2657f4df1",
       "title": "UI/UX-дизайн пошагового подбора курсов и репетиторов для образовательной платформы (Figma)",
@@ -15,17 +92,6 @@
       "summary": "Описание задачи: Мы — молодой проект (недавно запустили сайт и сейчас развиваемся), ищем опытного UI/UX-дизайнера для переработки интерфейса и пользовательского сценария образовательной платформы для поиска репетиторов и учебных курсов. Для нас важен разумный, взвешенный подход к бюджету и качеству:...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-c049b4c17659a3",
-      "title": "Frog Case (Telegram-бот) - 1000UAH",
-      "url": "https://freelancehunt.com/project/frog-case-telegram-bot/1668161.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T21:38:47+00:00",
-      "summary": "Нужно 5 исполнителей для перехода и базовой проверки запуска Telegram-бота Frog Case по реферальной ссылке.Обязательные требования к аккаунту Telegram: Активная подписка Telegram Premium. Уровень профиля в самом Telegram — от 1 уровня и выше (пустые аккаунты 0 уровня не подходят).Что нужно сделать: Перейти...",
-      "budget": 1000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -40,17 +106,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-93fa22491f3265",
-      "title": "Скопировать сайт - 4000UAH",
-      "url": "https://freelancehunt.com/project/skopirovat-sayt/1668152.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T19:55:01+00:00",
-      "summary": "Здравствуйте мне нужно скопировать оригинальный сайт , весь его функционал 1:1 , и поставить его на мой домен чтобы он работал ! Подробнее в личные!",
-      "budget": 4000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-b825a3c7806588",
       "title": "Посадить сайт на сервер, подключаем HTTPS, проверяем мобильную версию, формы заявок и аналитику. - 700UAH",
       "url": "https://freelancehunt.com/project/posadit-sayt-na-server-podklyuchaem-https/1668130.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -62,17 +117,6 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-9447a4847c949b",
-      "title": "Запустить сайт - 25EUR",
-      "url": "https://freelancehunt.com/project/zapustit-sayt/1668122.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T16:57:16+00:00",
-      "summary": "Здравствуйте, из за неуплаты домена сайт перестал открыватся. Оплатил пару дней назат и не запускается. Не знаю что нужно делать. Может кто сможет помоч? Домен на names.co.uk и сам сайт на shopify",
-      "budget": 25,
-      "currency": "EUR",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-1512affef8dd57",
       "title": "Парсер сайта Авториа",
       "url": "https://freelancehunt.com/project/parser-sayta-avtoria/1668109.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -81,6 +125,17 @@
       "summary": "Доброго времени суток Интересует создания парсера под сайта Авториа. Ничего сверхестественного обычный парсер. Марка/Модель/год/имя/область/телефон. Напишите пожалуйста Вашу цену за создания данного парсера. Если будет какое то доп.задание по парсеру - обговариваем отдельно!",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d884da8e73996b",
+      "title": "Купим Qual Lead на встречу в зум или аудит звонков B2B Консалтинг + Бонусы - 1500UAH",
+      "url": "https://freelancehunt.com/project/kupim-qual-lead-na-vstrechu/1668098.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T14:38:45+00:00",
+      "summary": "Ищем веб-мастеров и специалистов по трафику в направлении SaleVisor. Мы проводим самые сильные тренинги по консалтингу в Украине — выстраиваем систему продаж, супервизию, контроль качества звонков, скрипты, воронки и обучение для владельцев бизнеса, РОПов и отделов продаж. Что платим и сроки • Средний...",
+      "budget": 1500,
+      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -125,50 +180,6 @@
       "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
       "budget": 30000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8f1bb8f506bcde",
-      "title": "Дополнение сайта на Ocstore 3 - 1000UAH",
-      "url": "https://freelancehunt.com/project/dopratsyuvannya-sayta-na-ocstore/1668029.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T09:33:15+00:00",
-      "summary": "Добрый день Нужно доработать некоторые моменты по сайту Ожидаем ваши ставки: цену и сроки ТЗ прикрепляю https://docs.google.com/document/d/1wrIhRyEVS_RssIDMocU7S8GJDELoMbCh/edit?usp=sharing&ouid=105344407605205919725&rtpof=true&sd=true",
-      "budget": 1000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d92ad33cfff330",
-      "title": "Magento 1.14.3.9: уменьшить нагрузку на интернет-магазин и провести технический аудит - 2000UAH",
-      "url": "https://freelancehunt.com/project/magento-1-14-3-9-zmenshiti-navantazhennya-na-internet-magazin/1668025.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T09:13:21+00:00",
-      "summary": "Ищем разработчика с практическим опытом работы с Magento 1, PHP и MySQL, который умеет находить причины сбоев по серверным журналам. Наш магазин работает на Magento 1.14.3.9 в «Хостинг Украина». Тариф предполагает 2 ядра CPU, 4 ГБ оперативной памяти и лимит в 2 млн файловых объектов (inodes). В сентябре...",
-      "budget": 2000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8acf1393fe4839",
-      "title": "Аудит UX/UI и CRO сайта услуг trusty.pl – увеличение количества лидов",
-      "url": "https://freelancehunt.com/project/audyt-ux-ui-cro-strony-uslugowej/1668023.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T09:10:27+00:00",
-      "summary": "О проекте Trusty с 2016 года организует уход за пожилыми людьми в Польше: круглосуточный (сиделка живет с подопечным) и почасовой в крупнейших городах. Нашими клиентами являются семьи, ищущие уход для пожилых родственников. Сайт trusty.pl собирает запросы через формы («Оставьте номер, мы перезвоним»,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-9a71438c53d443",
-      "title": "**Создание сайта на платформе Weblium** - 2500UAH",
-      "url": "https://freelancehunt.com/project/stvorennya-saytu-na-platformi-weblium/1668005.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T07:18:10+00:00",
-      "summary": "Ищу специалиста для создания небольшого сайта для образовательного продукта «Читательский клуб по английскому языку». Желаемая структура сайта: 1. Главная страница: Первый экран с названием продукта, коротким описанием и кнопкой покупки. О читательском клубе. Для кого этот продукт. Формат обучения...",
-      "budget": 2500,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -277,6 +288,17 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-26T03:57:01+00:00",
       "summary": "Нужно написать движок для сайта-конфигуратора домашних кинотеатров. По сути представляет собой последовательное включение фильтров в общей базе систем. Но есть некоторые...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b57921e540f228",
+      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
+      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-22T08:51:16+00:00",
+      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
