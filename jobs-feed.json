@@ -1,22 +1,42 @@
 {
-  "updatedAt": "2026-12-06T09:08:14.884914+00:00",
+  "updatedAt": "2026-12-06T13:18:44.226926+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
-  "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-639b924ebc7ffd",
-      "title": "Устранение проблем с взломом сервера - 3546UAH",
-      "url": "https://freelancehunt.com/project/ustranenie-problem-vzlomom-servera/1668283.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-8f0dfa049156eb",
+      "title": "Салон красоты, перманентный макияж",
+      "url": "https://freelancehunt.com/project/salon-krasotyi-permanentnyiy-makiyazh/1668300.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T01:34:13+00:00",
-      "summary": "в следствии взлома сервера сайт начал не корректно работать сайт работает на ок стор 2.3 ос убунту, панель управления брейни сп проблема в том, что как я понял были внесены изменения с бекап менеджментом исчезли задания на бекап а также проблема на сайте он отдает мусорные ссылки в разметке веб страниц! задачи: 1)найти...",
-      "budget": 3546,
-      "currency": "UAH",
+      "publishedAt": "2026-12-06T11:28:33+00:00",
+      "summary": "Продвижение услуг перманентного макияжа, салона красоты, реклама в социальных сетях и реклама сайта салона",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-f2d9fca998f914",
+      "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T06:08:41+00:00",
+      "summary": "Разработка Telegram-бота с AI-поиском автомобилей и запчастей Ищем разработчика для создания Telegram-бота с интегрированным искусственным интеллектом, предназначенного для...",
+      "budget": 10000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-52f5ca528c6d0a",
+      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
+      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T04:26:38+00:00",
+      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
+      "budget": 70000,
+      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -130,15 +150,125 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-bf46a3af05b8be",
-      "title": "Нужен контент-менеджер для наполнения сайта на Wordpress",
-      "url": "https://freelancehunt.com/project/potriben-kontent-menedzher-dlya-napovnennya-saytu-na/1668092.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T14:28:42+00:00",
-      "summary": "Необходимо наполнить интернет-магазин готовым контентом: товары и тексты для категорий, блога. Около 100 товаров. Требования: - Опыт работы с Wordpress и WooCommerce - Базовое понимание SEO - Базовый английский Указывайте стоимость за одну позицию и общую сумму.",
+      "id": "fl.ru-22738cf4d2a80b",
+      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-04T09:52:41+00:00",
+      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
+      "budget": 30000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-cf475442c82d51",
+      "title": "Сбор контактов",
+      "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-03T08:30:45+00:00",
+      "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b6d542a8a3c2e6",
+      "title": "Консультация Senior DevOps / сетевого инженера (Бюджет: 8 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531094/konsultatsiya-senior-devops---setevogo-injenera.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T21:13:55+00:00",
+      "summary": "Разрабатываем демонстрационный проект (сайт, Telegram-бот и Mini App). Нужна разовая консультация по облачной инфраструктуре веб-сервиса: выбор провайдера с учетом его правил,...",
+      "budget": 8000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-f5b3957049e43a",
+      "title": "Торговый бот для Санкт-Петербургской биржи",
+      "url": "https://www.fl.ru/projects/5531038/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T11:24:48+00:00",
+      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b8ca8b56dc67c5",
+      "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
+      "url": "https://www.fl.ru/projects/5531030/python-razrabotchik-fastapi-dorabotat-i-zadeploit-ii-bota-dlya-avito.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T10:33:01+00:00",
+      "summary": "Ищу Python-разработчика (уровень middle) для доработки и запуска ИИ-менеджера продаж для компании по кровельным материалам. Бот должен отвечать клиентам в чате Авито через LLM...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b28a6c8daace0b",
+      "title": "① Доработка ПО: смена условия начисления бонуса (просмотр → клик) (Бюджет: 10 000 ₽)",
+      "url": "https://www.fl.ru/projects/5530897/-dorabotka-po-smena-usloviya-nachisleniya-bonusa-prosmotr--klik.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-29T07:00:39+00:00",
+      "summary": "Здравствуйте! Ищу разработчика для доработки собственного программного обеспечения. О ПРОЕКТЕ Есть готовое приложение [укажите платформу: Windows / Android / веб-приложение /...",
+      "budget": 10000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-68200a7946af3b",
+      "title": "Крауд-ссылки (форумы, блоги) для аниме-портала",
+      "url": "https://www.fl.ru/projects/5530790/kraud-ssyilki-forumyi-blogi-dlya-anime-portala.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-27T15:00:03+00:00",
+      "summary": "Требуется размещение естественных крауд-ссылок в живых обсуждениях (комментарии на форумах, тематических порталах, Q&A-сервисах) для продвижения сайта по просмотру аниме...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-a0c07087e4105f",
+      "title": "Telegram Mini App (личный кабинет + подписки) (Бюджет: 2 000 ₽)",
+      "url": "https://www.fl.ru/projects/5530719/telegram-mini-app-lichnyiy-kabinet--podpiski.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-27T06:08:05+00:00",
+      "summary": "Нужно разработать современный, быстрый Telegram Web Mini App (на React / Vue / HTML5) для сервиса. Серверная логика бота, таблицы ключей, автовыдача и приём платежей уже...",
+      "budget": 2000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-8d14cd0da7f02a",
+      "title": "Бот в телеграм",
+      "url": "https://www.fl.ru/projects/5530718/bot-v-telegram-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-27T06:03:44+00:00",
+      "summary": "Бот в телеграм для автоматической слежки и возможности автоматического бронирования в портале ГИС ЭПД Резервирование.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-686cddae0c5e8f",
+      "title": "Доработка сайта интернет-магазина на WebAsyst + Shop-Script (Бюджет: 10 000 ₽)",
+      "url": "https://www.fl.ru/projects/5530698/dorabotka-sayta-internet-magazina-na-webasyst--shop-script.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-26T20:04:38+00:00",
+      "summary": "Условия заказа Привет! Нужно доработать лендинг, чтобы выросло количество заявок. Сейчас конверсия низкая: люди доходят до формы, но не отправляют. Что надо сделать:...",
+      "budget": 10000,
+      "currency": "RUB",
       "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-1b95f9fe501bfb",
+      "title": "Разработка сайта-конфигуратора",
+      "url": "https://www.fl.ru/projects/5530599/razrabotka-sayta-konfiguratora.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-26T03:57:01+00:00",
+      "summary": "Нужно написать движок для сайта-конфигуратора домашних кинотеатров. По сути представляет собой последовательное включение фильтров в общей базе систем. Но есть некоторые...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     }
   ]
 }
