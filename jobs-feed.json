@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:03:43.724932+00:00",
+  "updatedAt": "2026-12-06T21:05:00.017587+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -7,15 +7,37 @@
   "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-1ae8e44c5922fe",
-      "title": "Редакция лендинга - 700UAH",
-      "url": "https://freelancehunt.com/project/redaktsiya-lending/1668335.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-bd95e0c490053a",
+      "title": "Хаддл - 1000UAH",
+      "url": "https://freelancehunt.com/project/huddle/1668347.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T16:59:42+00:00",
-      "summary": "У меня есть лендинг, его нужно редактировать (там 1 товар имеет разные цвета, нужно все поставить в наличии, потому что сейчас не все в наличии по этому лендингу) и привязать к боту телеграм, чтобы заказы туда попадали без СРМ. Лучше скопировать лендинг, новый субдомен делать, вся задача нужно сделать...",
-      "budget": 700,
+      "publishedAt": "2026-12-06T19:51:07+00:00",
+      "summary": "Нужна помощь веб-дизайнера: сайт для социального проекта для семей с детьми (пока без оплаты) Сразу скажу честно: сейчас у меня нет финансирования, поэтому я не могу заплатить за работу. Я прошу о помощи и хочу рассказать, ради чего. Детям нужны друзья, а взрослым нужны люди рядом, с которыми можно...",
+      "budget": 1000,
       "currency": "UAH",
-      "beginnerFriendly": true
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-3e7f390710a0c4",
+      "title": "Таргетолог / маркетолог для запуска онлайн-центра психологии (Instagram, Wix) - 5000UAH",
+      "url": "https://freelancehunt.com/project/targetolog-marketolog-dlya-zapuska-onlayn-tsentra/1668344.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-06T19:09:53+00:00",
+      "summary": "О проекте: Запускаю онлайн-центр психологического консалтинга и образования. Основная специализация — провокативный метод (яркий, нестандартный подход, работа с личными и бизнес-запросами). Работаем полностью онлайн. Сайт сделан на конструкторе Wix, активно развиваем Instagram (Reels).Главная цель на...",
+      "budget": 5000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-28a772d88ac330",
+      "title": "Сделать слайд-шоу (но есть особое условие)",
+      "url": "https://freelancehunt.com/project/zrobiti-slayd-shou-ale-osobliva-umova/1668341.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-06T18:32:45+00:00",
+      "summary": "Необходимо будет сделать слайд-шоу в виде новогоднего подарка. Но заказ с звездочкой) Ищем исполнителя, который будет готов после выполнения этого заказа к сотрудничеству в рамках нового проекта (коротко - сайт, где будут различные услуги, на первом этапе до 10, в том числе слайд-шоу, мы ищем клиентов,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-8e671b7f8120ab",
