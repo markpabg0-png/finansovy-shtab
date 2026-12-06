@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:20:37.549088+00:00",
+  "updatedAt": "2026-12-06T09:08:14.884914+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -105,6 +105,39 @@
       "summary": "Задача: Размещение готового лендинга на сервере и запуск сайта Я хочу разместить разработанный лендинг по услугам укладки напольных покрытий на сервере и обеспечить его полноценную работу в интернете. 1. Подготовка и перенос сайта Проверить готовность файлов лендинга и корректность структуры проекта....",
       "budget": 700,
       "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-1512affef8dd57",
+      "title": "Парсер сайта Авториа",
+      "url": "https://freelancehunt.com/project/parser-sayta-avtoria/1668109.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T15:26:35+00:00",
+      "summary": "Доброго времени суток Интересует создания парсера под сайта Авториа. Ничего сверхестественного обычный парсер. Марка/Модель/год/имя/область/телефон. Напишите пожалуйста Вашу цену за создания данного парсера. Если будет какое то доп.задание по парсеру - обговариваем отдельно!",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d884da8e73996b",
+      "title": "Купим Qual Lead на встречу в зум или аудит звонков B2B Консалтинг + Бонусы - 1500UAH",
+      "url": "https://freelancehunt.com/project/kupim-qual-lead-na-vstrechu/1668098.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T14:38:45+00:00",
+      "summary": "Ищем веб-мастеров и специалистов по трафику в направлении SaleVisor. Мы проводим самые сильные тренинги по консалтингу в Украине — выстраиваем систему продаж, супервизию, контроль качества звонков, скрипты, воронки и обучение для владельцев бизнеса, РОПов и отделов продаж. Что платим и сроки • Средний...",
+      "budget": 1500,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-bf46a3af05b8be",
+      "title": "Нужен контент-менеджер для наполнения сайта на Wordpress",
+      "url": "https://freelancehunt.com/project/potriben-kontent-menedzher-dlya-napovnennya-saytu-na/1668092.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-04T14:28:42+00:00",
+      "summary": "Необходимо наполнить интернет-магазин готовым контентом: товары и тексты для категорий, блога. Около 100 товаров. Требования: - Опыт работы с Wordpress и WooCommerce - Базовое понимание SEO - Базовый английский Указывайте стоимость за одну позицию и общую сумму.",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": true
     }
   ]
