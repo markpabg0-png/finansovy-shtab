@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:30:46.797767+00:00",
+  "updatedAt": "2026-12-06T05:20:37.549088+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -9,15 +9,15 @@
   ],
   "jobs": [
     {
-      "id": "freelancehunt-df27f22726537a",
-      "title": "Правки в HTML/CSS/JS сайт - 1500UAH",
-      "url": "https://freelancehunt.com/project/pravki-html-css-js-sayt/1668279.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-639b924ebc7ffd",
+      "title": "Устранение проблем с взломом сервера - 3546UAH",
+      "url": "https://freelancehunt.com/project/ustranenie-problem-vzlomom-servera/1668283.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T00:45:09+00:00",
-      "summary": "Редизайн цветов, обновление шапки (Header), клонирование шаблона лендинга под 4 страницы услуг, наполнение SEO-контентом и внедрение микроразметки Schema.org. Подробно ТЗ, контент, новый лого и разметка прикреплены к этому заданию.",
-      "budget": 1500,
+      "publishedAt": "2026-12-06T01:34:13+00:00",
+      "summary": "в следствии взлома сервера сайт начал не корректно работать сайт работает на ок стор 2.3 ос убунту, панель управления брейни сп проблема в том, что как я понял были внесены изменения с бекап менеджментом исчезли задания на бекап а также проблема на сайте он отдает мусорные ссылки в разметке веб страниц! задачи: 1)найти...",
+      "budget": 3546,
       "currency": "UAH",
-      "beginnerFriendly": true
+      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-1765893d8c659f",
@@ -106,17 +106,6 @@
       "budget": 700,
       "currency": "UAH",
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-1512affef8dd57",
-      "title": "Парсер сайта Авториа",
-      "url": "https://freelancehunt.com/project/parser-sayta-avtoria/1668109.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T15:26:35+00:00",
-      "summary": "Доброго времени суток Интересует создания парсера под сайта Авториа. Ничего сверхестественного обычный парсер. Марка/Модель/год/имя/область/телефон. Напишите пожалуйста Вашу цену за создания данного парсера. Если будет какое то доп.задание по парсеру - обговариваем отдельно!",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
     }
   ]
 }
