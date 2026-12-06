@@ -71,10 +71,36 @@
  return 'Локальный режим понимает команды: «сделал 35 м за 8 ч», «получил 3500», «потратил 500 еда», «итоги дня», «что купить». Для свободного диалога подключи сервер ИИ.';}
  $('n7AIForm').onsubmit=e=>{e.preventDefault();aiNote(local($('n7AIInput').value.trim()));};
  $('n7AIConfirm').onclick=()=>{if(!pending)return;const x=pending;pending=null;$('n7AIConfirm').hidden=true;if(x.kind==='shift'){const a=read('n7.dashboard.v1');a.shifts=Array.isArray(a.shifts)?a.shifts:[];a.shifts.push({id:'n7-ai-'+crypto.randomUUID(),date:day(),meters:x.meters,hours:x.hours,rate:x.rate});write('n7.dashboard.v1',a);location.reload();return;}if(typeof data==='undefined'||!Array.isArray(data.entries)){aiNote('Финансовый журнал недоступен.');return;}data.entries.push({id:makeId(),type:x.kind,amount:x.amount,date:day(),note:x.description||'Запись через n7',...(x.kind==='expense'?{category:'Другое'}:{})});save();aiNote('Записано. '+summary());};
- const endpointKey='n7.ai.endpoint.v1';$('n7Endpoint').value=localStorage.getItem(endpointKey)||'';
- function endpoint(){const u=new URL($('n7Endpoint').value.trim());if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash)throw Error('Нужен HTTPS-адрес собственного сервера без параметров');return u.href.replace(/\/$/,'');}
- $('n7EndpointSave').onclick=()=>{try{localStorage.setItem(endpointKey,endpoint());aiNote('Адрес сохранён. Это должен быть твой сервер.');}catch(e){aiNote(e.message);}};
- async function api(path,body){if(!tg?.initData)throw Error('Открой n7 в Telegram');const url=endpoint();const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),30000);try{const response=await fetch(url+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({initData:tg.initData,...body}),signal:ctl.signal});const j=await response.json();if(!response.ok)throw Error(j.error||'Ошибка сервера');return j;}finally{clearTimeout(timer);}}
+ const endpointKey='n7.ai.endpoint.v1';
+ const productionGateway='https://n7-private-gateway.nierolas.workers.dev';
+ $('n7Endpoint').value=localStorage.getItem(endpointKey)||productionGateway;
+ function endpoint(){
+  const raw=$('n7Endpoint').value.trim()||productionGateway;
+  let u;
+  try{
+   u=new URL(/^[-a-z0-9.]+\.workers\.dev(?:\/|$)/i.test(raw)?'https://'+raw:raw);
+  }catch{throw Error('Проверь адрес в «Ещё → n7 AI». Адрес сервера: '+productionGateway);}
+  if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash)throw Error('Нужен HTTPS-адрес собственного сервера без параметров.');
+  if(u.origin===productionGateway && /^\/(prayers|ai|notify|transcribe)\/?$/.test(u.pathname))return u.origin;
+  return u.href.replace(/\/$/,'');
+ }
+ $('n7EndpointSave').onclick=()=>{try{const url=endpoint();localStorage.setItem(endpointKey,url);$('n7Endpoint').value=url;aiNote('Адрес сохранён.');}catch(e){aiNote(e.message);}};
+ async function api(path,body){
+  if(!tg?.initData)throw Error('Открой n7 в Telegram');
+  const url=endpoint(),ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),30000);
+  try{
+   const response=await fetch(url+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({initData:tg.initData,...body}),signal:ctl.signal});
+   let result;
+   try{result=await response.json();}catch{throw Error('Сервер '+new URL(url).hostname+' вернул ответ другого формата (HTTP '+response.status+'). Проверь адрес в «Ещё → n7 AI».');}
+   if(!result||typeof result!=='object')throw Error('Сервер вернул неожиданный ответ (HTTP '+response.status+').');
+   if(!response.ok)throw Error(result.error||'Ошибка сервера (HTTP '+response.status+').');
+   return result;
+  }catch(e){
+   if(ctl.signal.aborted)throw Error('Сервер не ответил за 30 секунд.');
+   if(e instanceof TypeError)throw Error('Не удалось получить ответ от '+new URL(url).hostname+'. Проверь адрес сервера в «Ещё → n7 AI».');
+   throw e;
+  }finally{clearTimeout(timer);}
+ }
  $('n7AIAsk').onclick=async()=>{const message=$('n7AIInput').value.trim();if(!message)return;const withContext=$('n7AIContext').checked;let target;try{target=endpoint();}catch(e){aiNote('Укажи HTTPS-адрес собственного сервера.');return;}if(!confirm('Отправить запрос на '+target+'? '+(withContext?'Будет добавлена сводка сегодняшних финансов, работы и питания. ':'Дневники не передаются. ')+'Отметки намаза не передаются.'))return;pending=null;$('n7AIConfirm').hidden=true;$('n7AIAsk').disabled=true;try{aiNote('Запрос к серверу…');const f=read('mass70.v1'),d=f.days?.[day()]||{},cal=[710,420,720,350,660,250].reduce((a,c,i)=>a+(d.meals?.[i]?c:0),0)+(d.shake?400:0);const context=withContext?'\n\nСводка пользователя за сегодня: '+summary()+' Питание '+cal+' из '+(Number(f.target)||3100)+' ккал.':'';const r=await api('/ai',{message:(message+context).slice(0,2000)});aiNote(r.answer||'Нет ответа');}catch(e){aiNote('ИИ не подключён или сервер недоступен: '+e.message);}finally{$('n7AIAsk').disabled=false;}};
  const prayerNames={Fajr:'Фаджр',Dhuhr:'Зухр',Asr:'Аср',Maghrib:'Магриб',Isha:'Иша'};
  const selects={}, panel=$('prayerAlerts'), prefKey='n7.prayer-modes.v1';
@@ -94,7 +120,6 @@
   const buttons=panel.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);
   try{
    if(!tg?.initData)throw Error('Открой мини-апп из Telegram.');
-   if(!$('n7Endpoint').value.trim())throw Error('Укажи адрес своего сервера в «Ещё → n7 AI».');
    const gateway=endpoint();
    if(action==='save'||action==='test'){
     if(!confirm((action==='save'?'Сохранить расписание на сервере ':'Запланировать тестовое сообщение через минуту на сервере ')+gateway+'?'))return;
