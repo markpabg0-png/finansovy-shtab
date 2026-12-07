@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-07T01:37:57.447445+00:00",
+  "updatedAt": "2026-12-07T05:32:39.702849+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-a68aaae75236eb",
+      "title": "Веб дизайн - 25USD",
+      "url": "https://freelancehunt.com/project/veb-dizayn/1668371.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T05:30:11+00:00",
+      "summary": "Нужно обновить мой старый сайт. Продвинуть его по Google. В топ пять на Google в определённых городах Америки.",
+      "budget": 25,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d4d8bc5dbe2f03",
+      "title": "Диагностика, восстановление и настройка сайта WordPress (Houzez + Elementor)",
+      "url": "https://freelancehunt.com/project/diagnostika-vosstanovlenie-nastroyka-sayta-wordpress/1668370.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T04:15:17+00:00",
+      "summary": "Необходимо провести полную техническую диагностику существующего сайта на WordPress, выявить причины нестабильной работы, устранить ошибки и настроить систему для стабильной эксплуатации. На данном этапе НЕ требуется разработка нового дизайна, создание новых страниц или полная переделка сайта. Главная...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-bd95e0c490053a",
       "title": "Хаддл - 1000UAH",
@@ -125,39 +147,6 @@
       "summary": "Здравствуйте, у нас есть существующий проект в Figma. Существует дизайн-система, но ей нужно обновление. В настоящее время она кажется немного слабой, с легким ощущением ИИ. Проект в мире киберспорта/игровой индустрии.",
       "budget": 80,
       "currency": "EUR",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ddb3cdbdb138fc",
-      "title": "Ищу грамотного php-прогера исправить ошибку в плагине для WordPress",
-      "url": "https://freelancehunt.com/project/ischu-gramotnogo-php-progera-ispravit-oshibku/1668197.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-05T11:21:01+00:00",
-      "summary": "Здравствуйте! Есть сайт на wordpress с набором плагинов. В одном из этих плагинов есть модуль импорта данных из файла CSV. Этот модуль должен работать следующим образом: https://givewp.com/documentation/core/tools/import/import-donations/ Всё работало таким образом 2-3 года, но месяц назад начала вылазить...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-dcebe15cc7bfd0",
-      "title": "UX/UI дизайн сайта доставки премиальных морепродуктов Pan Crab (Mobile First)",
-      "url": "https://freelancehunt.com/project/ux-ui-dizayn-saytu-dostavki-premialnih-moreproduktiv/1668179.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-05T07:48:42+00:00",
-      "summary": "Ищем опытного UX/UI дизайнера для разработки нового дизайна сайта Pan Crab — доставки премиальных морепродуктов в формате Seafood Boil. Наш действующий сайт: https://pancrab.com.ua Бренд уже работает, имеет клиентскую базу, активные социальные сети и рекламные кампании. Основная цель проекта — создать...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-2f02d2657f4df1",
-      "title": "UI/UX-дизайн пошагового подбора курсов и репетиторов для образовательной платформы (Figma)",
-      "url": "https://freelancehunt.com/project/ui-ux-dizayn-poshagovogo-podbora-kursov-repetitorov/1668165.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T22:13:05+00:00",
-      "summary": "Описание задачи: Мы — молодой проект (недавно запустили сайт и сейчас развиваемся), ищем опытного UI/UX-дизайнера для переработки интерфейса и пользовательского сценария образовательной платформы для поиска репетиторов и учебных курсов. Для нас важен разумный, взвешенный подход к бюджету и качеству:...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     },
     {
