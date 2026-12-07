@@ -1,11 +1,57 @@
 {
-  "updatedAt": "2026-12-07T17:19:14.586637+00:00",
+  "updatedAt": "2026-12-07T21:15:17.554332+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
-  "errors": [],
+  "errors": [
+    "FL.ru: HTTP Error 403: Forbidden"
+  ],
   "jobs": [
+    {
+      "id": "freelancehunt-c46ed1f9c14070",
+      "title": "Линкбилдер для международного проекта (Европа, Мода) - 20000UAH",
+      "url": "https://freelancehunt.com/project/linkbuilder-dlya-mizhnarodnogo-proektu-europe-fashion/1668521.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T19:37:56+00:00",
+      "summary": "Ищем сильного линкбилдера для активного наращивания ссылочной массы сети fashion-сайтов в Европе. Задачи: Поиск нестандартных источников получения ссылок. Анализ и отработка ссылочных профилей конкурентов. Аутрич, гостевые посты, каталоги, крауд, партнерские размещения. Получение максимального результата...",
+      "budget": 20000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-5d9ef7d6c337c4",
+      "title": "Ищем специалиста по Google Merchant Center и Google Ads - 150EUR",
+      "url": "https://freelancehunt.com/project/ischem-spetsialista-po-google-merchant-center/1668517.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T19:00:52+00:00",
+      "summary": "Интернет-магазин электроники в Германии ищет опытного специалиста для оперативной настройки Google Merchant Center, товарных фидов и запуска рекламы Google Shopping. Обязателен опыт работы с европейским рынком. Готовы начать сотрудничество сразу. В личные сообщения присылайте ваши кейсы, стоимость услуг...",
+      "budget": 150,
+      "currency": "EUR",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-9c1cd9f1e7df27",
+      "title": "Сайт на WordPress для двух роскошных вилл в Аланье, Турция - 7500UAH",
+      "url": "https://freelancehunt.com/project/wordpress-website-for-two-luxury-villas/1668514.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T18:53:09+00:00",
+      "summary": "Я ищу опытного веб-разработчика для создания современного, элегантного и мобильного сайта для продажи двух частных вилл в Аланье, Турция. Основные требования: Дизайн премиум-класса для недвижимости. Предпочтительно WordPress. Главная страница и отдельные страницы для каждой виллы. Пять языков: английский,...",
+      "budget": 7500,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-7d0938766c07fc",
+      "title": "Диагностика и устранение высокой нагрузки на сайт WordPress (ошибки 503, медленная работа админки)",
+      "url": "https://freelancehunt.com/project/diagnostika-ustranenie-vyisokoy-nagruzki-na/1668509.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T18:11:20+00:00",
+      "summary": "Сайт работает на WordPress. Используются Elementor, Elementor Pro и тема Astra. Описание проблемы: В последние дни сайт начал испытывать сильные нагрузки на сервер и потреблять значительно больше оперативной памяти, чем раньше. Особенно заметна проблема при работе с административной панелью WordPress. Когда...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-a038fee9d9777a",
       "title": "Разработка AI-агента на базе Claude для мониторинга товаров",
@@ -125,182 +171,6 @@
       "summary": "нужно выгрузить отчеты по 7 ключевым словам (топ выдачи) также выгрузить ключи конкурентов - 10 сайтов предлагайте цены",
       "budget": 700,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a68aaae75236eb",
-      "title": "Веб дизайн - 25USD",
-      "url": "https://freelancehunt.com/project/veb-dizayn/1668371.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T05:30:11+00:00",
-      "summary": "Нужно обновить мой старый сайт. Продвинуть его по Google. В топ пять на Google в определённых городах Америки.",
-      "budget": 25,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d4d8bc5dbe2f03",
-      "title": "Диагностика, восстановление и настройка сайта WordPress (Houzez + Elementor)",
-      "url": "https://freelancehunt.com/project/diagnostika-vosstanovlenie-nastroyka-sayta-wordpress/1668370.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T04:15:17+00:00",
-      "summary": "Необходимо провести полную техническую диагностику существующего сайта на WordPress, выявить причины нестабильной работы, устранить ошибки и настроить систему для стабильной эксплуатации. На данном этапе НЕ требуется разработка нового дизайна, создание новых страниц или полная переделка сайта. Главная...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-bd95e0c490053a",
-      "title": "Хаддл",
-      "url": "https://freelancehunt.com/project/huddle/1668347.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T19:51:07+00:00",
-      "summary": "Нужна помощь веб-дизайнера: сайт для социального проекта для семей с детьми. Детям нужны друзья, а взрослым нужны люди рядом, с которыми можно просто побыть вместе и выдохнуть. Но когда знакомых нет, а сил и времени мало, даже простой поход в парк с другой семьей кажется слишком сложным. Именно из...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-3e7f390710a0c4",
-      "title": "Таргетолог / маркетолог для запуска онлайн-центра психологии (Instagram, Wix) - 5000UAH",
-      "url": "https://freelancehunt.com/project/targetolog-marketolog-dlya-zapuska-onlayn-tsentra/1668344.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T19:09:53+00:00",
-      "summary": "О проекте: Запускаю онлайн-центр психологического консалтинга и образования. Основная специализация — провокативный метод (яркий, нестандартный подход, работа с личными и бизнес-запросами). Работаем полностью онлайн. Сайт сделан на конструкторе Wix, активно развиваем Instagram (Reels).Главная цель на...",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-f2d9fca998f914",
-      "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-06T06:08:41+00:00",
-      "summary": "Разработка Telegram-бота с AI-поиском автомобилей и запчастей Ищем разработчика для создания Telegram-бота с интегрированным искусственным интеллектом, предназначенного для...",
-      "budget": 10000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-52f5ca528c6d0a",
-      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
-      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-06T04:26:38+00:00",
-      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
-      "budget": 70000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-22738cf4d2a80b",
-      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-04T09:52:41+00:00",
-      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
-      "budget": 30000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-cf475442c82d51",
-      "title": "Сбор контактов",
-      "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-03T08:30:45+00:00",
-      "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b6d542a8a3c2e6",
-      "title": "Консультация Senior DevOps / сетевого инженера (Бюджет: 8 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531094/konsultatsiya-senior-devops---setevogo-injenera.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-30T21:13:55+00:00",
-      "summary": "Разрабатываем демонстрационный проект (сайт, Telegram-бот и Mini App). Нужна разовая консультация по облачной инфраструктуре веб-сервиса: выбор провайдера с учетом его правил,...",
-      "budget": 8000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-f5b3957049e43a",
-      "title": "Торговый бот для Санкт-Петербургской биржи",
-      "url": "https://www.fl.ru/projects/5531038/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-30T11:24:48+00:00",
-      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b8ca8b56dc67c5",
-      "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
-      "url": "https://www.fl.ru/projects/5531030/python-razrabotchik-fastapi-dorabotat-i-zadeploit-ii-bota-dlya-avito.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-30T10:33:01+00:00",
-      "summary": "Ищу Python-разработчика (уровень middle) для доработки и запуска ИИ-менеджера продаж для компании по кровельным материалам. Бот должен отвечать клиентам в чате Авито через LLM...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b28a6c8daace0b",
-      "title": "① Доработка ПО: смена условия начисления бонуса (просмотр → клик) (Бюджет: 10 000 ₽)",
-      "url": "https://www.fl.ru/projects/5530897/-dorabotka-po-smena-usloviya-nachisleniya-bonusa-prosmotr--klik.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-29T07:00:39+00:00",
-      "summary": "Здравствуйте! Ищу разработчика для доработки собственного программного обеспечения. О ПРОЕКТЕ Есть готовое приложение [укажите платформу: Windows / Android / веб-приложение /...",
-      "budget": 10000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-68200a7946af3b",
-      "title": "Крауд-ссылки (форумы, блоги) для аниме-портала",
-      "url": "https://www.fl.ru/projects/5530790/kraud-ssyilki-forumyi-blogi-dlya-anime-portala.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-27T15:00:03+00:00",
-      "summary": "Требуется размещение естественных крауд-ссылок в живых обсуждениях (комментарии на форумах, тематических порталах, Q&A-сервисах) для продвижения сайта по просмотру аниме...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-a0c07087e4105f",
-      "title": "Telegram Mini App (личный кабинет + подписки) (Бюджет: 2 000 ₽)",
-      "url": "https://www.fl.ru/projects/5530719/telegram-mini-app-lichnyiy-kabinet--podpiski.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-27T06:08:05+00:00",
-      "summary": "Нужно разработать современный, быстрый Telegram Web Mini App (на React / Vue / HTML5) для сервиса. Серверная логика бота, таблицы ключей, автовыдача и приём платежей уже...",
-      "budget": 2000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-8d14cd0da7f02a",
-      "title": "Бот в телеграм",
-      "url": "https://www.fl.ru/projects/5530718/bot-v-telegram-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-27T06:03:44+00:00",
-      "summary": "Бот в телеграм для автоматической слежки и возможности автоматического бронирования в портале ГИС ЭПД Резервирование.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b57921e540f228",
-      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
-      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-22T08:51:16+00:00",
-      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
