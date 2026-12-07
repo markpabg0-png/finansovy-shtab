@@ -81,7 +81,11 @@ def read_commands(token, chat_id, state):
         parts = (msg.get("text") or "").strip().split(maxsplit=1)
         if str(chat.get("id")) == chat_id and chat.get("type") == "private" and parts:
             command = parts[0].split("@")[0]
-            if command in {"/filter", "/filters", "/start"}:
+            action = parts[1] if command == "/start" and len(parts) == 2 else command.lstrip("/")
+            if action in {"prayer_on", "prayer_off", "prayer_test"}:
+                from prayer_bot import handle
+                handle(token, chat_id, action)
+            elif command in {"/filter", "/filters", "/start"}:
                 reply = FILTER_HELP
                 if command == "/filter" and len(parts) == 2:
                     try:
