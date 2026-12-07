@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-07T05:32:39.702849+00:00",
+  "updatedAt": "2026-12-07T09:43:04.863514+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-19ae1a1791fe29",
+      "title": "SMM-специалист / Запуск страниц бренда в соцсетях — США",
+      "url": "https://freelancehunt.com/project/smm-spetsialist-zapusk-storinok-brendu/1668406.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T09:07:39+00:00",
+      "summary": "Kiss of Aroma — американский интернет-магазин парфюмерии (образцы и деканты), аудитория США. Ищем SMM-специалиста, который настроит и запустит официальные страницы нашего бренда в соцсетях (Instagram, TikTok, YouTube и другие).Задачи: — создать и оформить страницы бренда: имя, описание, аватар, шапка...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-3c27d4ee6ac915",
+      "title": "Выгрузить данные из serpstat - 700UAH",
+      "url": "https://freelancehunt.com/project/vigruzit-dani-serpstat/1668401.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T08:58:49+00:00",
+      "summary": "нужно выгрузить отчеты по 7 ключевым словам (топ выдачи) также выгрузить ключи конкурентов - 10 сайтов предлагайте цены",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-a68aaae75236eb",
       "title": "Веб дизайн - 25USD",
@@ -30,14 +52,14 @@
     },
     {
       "id": "freelancehunt-bd95e0c490053a",
-      "title": "Хаддл - 1000UAH",
+      "title": "Хаддл",
       "url": "https://freelancehunt.com/project/huddle/1668347.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-06T19:51:07+00:00",
-      "summary": "Нужна помощь веб-дизайнера: сайт для социального проекта для семей с детьми (пока без оплаты) Сразу скажу честно: сейчас у меня нет финансирования, поэтому я не могу заплатить за работу. Я прошу о помощи и хочу рассказать, ради чего. Детям нужны друзья, а взрослым нужны люди рядом, с которыми можно...",
-      "budget": 1000,
-      "currency": "UAH",
-      "beginnerFriendly": false
+      "summary": "Нужна помощь веб-дизайнера: сайт для социального проекта для семей с детьми. Детям нужны друзья, а взрослым нужны люди рядом, с которыми можно просто побыть вместе и выдохнуть. Но когда знакомых нет, а сил и времени мало, даже простой поход в парк с другой семьей кажется слишком сложным. Именно из...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-3e7f390710a0c4",
@@ -125,28 +147,6 @@
       "summary": "Имеется действующий Telegram-бот OTC Vision AI. Нужен Python-разработчик для его доработки. Основная задача: получать реальные OTC-свечи именно Pocket Option и анализировать их. Требуется: - Поддержка OTC-пар и таймфреймов. - Анализ свечей, тел, теней, импульсов и уровней. - Определение направления...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a67331a9222c27",
-      "title": "Редизайн корпоративного сайта",
-      "url": "https://freelancehunt.com/project/redizayn-korporativnogo-sayta/1668234.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-05T15:29:06+00:00",
-      "summary": "Требуется визуальный редизайн существующего сайта https://epms.ee/. Желаемое направление дизайна — Futuristic Industrial с использованием 3D Wireframe-визуализации, технической графики, современной типографики, минимализма и плавных анимаций. Необходимо разработать современный, оригинальный и профессиональный...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-441032ed2d178b",
-      "title": "Обновление системы дизайна компонентов Figma, проект esports/iGaming. - 80EUR",
-      "url": "https://freelancehunt.com/project/figma-component-design-system-refresh-esports-igaming/1668230.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-05T15:10:09+00:00",
-      "summary": "Здравствуйте, у нас есть существующий проект в Figma. Существует дизайн-система, но ей нужно обновление. В настоящее время она кажется немного слабой, с легким ощущением ИИ. Проект в мире киберспорта/игровой индустрии.",
-      "budget": 80,
-      "currency": "EUR",
       "beginnerFriendly": false
     },
     {
@@ -266,6 +266,17 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-20T06:10:37+00:00",
       "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-dc0c5cc297561f",
+      "title": "Логист-Бот WBLogistics",
+      "url": "https://www.fl.ru/projects/5529812/logist-bot-wblogistics.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-19T07:52:00+00:00",
+      "summary": "Ознакомится можно в прикрепленном файле",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
