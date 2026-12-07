@@ -1,11 +1,99 @@
 {
-  "updatedAt": "2026-12-07T09:43:04.863514+00:00",
+  "updatedAt": "2026-12-07T13:40:31.162297+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-3b44ec7615dda8",
+      "title": "Хроника",
+      "url": "https://freelancehunt.com/project/chronika/1668449.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T13:21:51+00:00",
+      "summary": "Что именно нужно сделать и для чего будет использоваться работа? Ищем специалиста по B2B-продажам для привлечения клиентов и развития партнерской сети Chronika — украинской CRM-системы для автоматизации работы СТО. Сайт продукта: https://chronika.co Основные направления работы: Холодные звонки по готовой...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-4f32da25cfc4fc",
+      "title": "Небольшой интернет-магазин пеллет igpellets.de: немецкий язык, заказ и онлайн-оплата",
+      "url": "https://freelancehunt.com/project/nebolshoy-internet-magazin-pellet-igpellets-de-nemetskiy-yazyik/1668446.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T13:03:33+00:00",
+      "summary": "Нужен компактный сайт для продажи древесных пеллет в Германии с возможностью оформить и оплатить заказ. Домен igpellets.de приобретает заказчик. Объём для расчёта предложения 1. Одна-две основные страницы: главная с товаром, преимуществами и характеристиками; информация о доставке, компании и контактах....",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-3cd85fc26fbd9d",
+      "title": "Лустеро",
+      "url": "https://freelancehunt.com/project/lustero/1668439.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T12:29:36+00:00",
+      "summary": "Логотип для украинского бьюти-сервиса Lustero. Это сайт, а затем и приложение, которое помогает подобрать декоративную косметику: анализ кожи и цветотипа, разбор косметички, поиск альтернатив.Нужен шрифтовой логотип LUSTERO и отдельный знак для аватарки и иконки приложения.Концепция (уже есть наработки)...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-220f81fda55ff5",
+      "title": "Несказанная тату-студия",
+      "url": "https://freelancehunt.com/project/unsaid-tattoe-studio/1668428.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T11:43:43+00:00",
+      "summary": "Доработка и финализация дизайн-концепции сайта для тату-студии (10–20 страниц)О проекте: Мы готовимся к открытию современной тату-студии и создаем для нее вебсайт. Сейчас у нас есть готовый визуальный концепт и структура сайта (около 10–20 страниц).Чтобы вы могли оценить текущий уровень проработки и...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-e07d538f417a13",
+      "title": "Наполнение интернет-магазина товарами и генерация фото с помощью AI - 1000UAH",
+      "url": "https://freelancehunt.com/project/napovnennya-internet-magazinu-tovarami-ta-generatsiya-foto/1668421.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T10:40:04+00:00",
+      "summary": "Наполнение интернет-магазина товарами и генерация фото с помощью AI Ищем исполнителя для наполнения интернет-магазина товарами. Основные задачи: 1. Добавление товаров в интернет-магазин. 2. Заполнение информации о товарах (названия, описания, варианты товара с атрибутами объем, цвет, размер). 3....",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-787812d5333c8d",
+      "title": "Сайт Zinka.ua",
+      "url": "https://freelancehunt.com/project/sayt-zinka-ua/1668420.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T10:34:08+00:00",
+      "summary": "Предложение по обновлению и усовершенствованию сайта Предлагаем провести обновление дизайна и функционала сайта с целью создания современного, удобного и интуитивно понятного интерфейса для пользователей. Основная цель — сделать сайт более современным, привлекательным, функциональным и комфортным в...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-c663fb3f789fcb",
+      "title": "Корпоративный сайт - 25000UAH",
+      "url": "https://freelancehunt.com/project/koorporativniy-sayt/1668418.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T10:14:21+00:00",
+      "summary": "Ищем подрядчика с ТОП ФОП для корпоративного сайта Детали в файле Пишите бюджет и сроки 25 000 - просто стоит для примера",
+      "budget": 25000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a59c685d357c76",
+      "title": "CRO-специалист для повышения конверсии сайта с строительными материалами - 10000UAH",
+      "url": "https://freelancehunt.com/project/cro-spetsialist-dlya-pidvischennya-konversiyi-saytu/1668416.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T10:00:31+00:00",
+      "summary": "Мы производим и продаем кровельные и фасадные материалы: металлочерепицу, профнастил, сайдинг, заборы, ворота и навесы и т.д. У нас есть филиалы в Ивано-Франковске, Львове, Киеве, работаем по всей Украине. За 3-6 месяцев хотим поднять конверсию сайта в лид с ~1,6% до 2,2–2,5%, не ухудшив качество обращений. Что...",
+      "budget": 10000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-19ae1a1791fe29",
       "title": "SMM-специалист / Запуск страниц бренда в соцсетях — США",
@@ -106,17 +194,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-8f0dfa049156eb",
-      "title": "Салон красоты, перманентный макияж",
-      "url": "https://freelancehunt.com/project/salon-krasotyi-permanentnyiy-makiyazh/1668300.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T11:28:33+00:00",
-      "summary": "Продвижение услуг перманентного макияжа, салона красоты, реклама в социальных сетях и реклама сайта салона",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-f2d9fca998f914",
       "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
       "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
@@ -136,17 +213,6 @@
       "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
       "budget": 70000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1765893d8c659f",
-      "title": "Ищу Python-разработчика для Telegram-бота анализа OTC Pocket Option",
-      "url": "https://freelancehunt.com/project/ischu-python-razrabotchika-dlya-telegram-bota-analiza-otc/1668241.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-05T17:02:13+00:00",
-      "summary": "Имеется действующий Telegram-бот OTC Vision AI. Нужен Python-разработчик для его доработки. Основная задача: получать реальные OTC-свечи именно Pocket Option и анализировать их. Требуется: - Поддержка OTC-пар и таймфреймов. - Анализ свечей, тел, теней, импульсов и уровней. - Определение направления...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     },
     {
@@ -255,28 +321,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-22T08:51:16+00:00",
       "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-218d60836599f8",
-      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
-      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-20T06:10:37+00:00",
-      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-dc0c5cc297561f",
-      "title": "Логист-Бот WBLogistics",
-      "url": "https://www.fl.ru/projects/5529812/logist-bot-wblogistics.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-19T07:52:00+00:00",
-      "summary": "Ознакомится можно в прикрепленном файле",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
