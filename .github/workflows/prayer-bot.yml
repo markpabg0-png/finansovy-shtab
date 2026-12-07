@@ -1,0 +1,36 @@
+name: Prayer reminders via Telegram
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: n7-prayer-bot
+  cancel-in-progress: false
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env: &bot
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/prayer_bot.py plan
+      - id: prior
+        if: steps.plan.outputs.key != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: prayer-marker
+          key: ${{ steps.plan.outputs.key }}
+          lookup-only: true
+      - if: steps.plan.outputs.key != '' && steps.prior.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: prayer-marker
+          key: ${{ steps.plan.outputs.key }}
+      - if: steps.plan.outputs.key != '' && steps.prior.outputs.cache-hit != 'true'
+        env: *bot
+        run: python scripts/prayer_bot.py send
