@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:05:00.017587+00:00",
+  "updatedAt": "2026-12-07T01:37:57.447445+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
@@ -161,17 +161,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-efbf9581254143",
-      "title": "Блогеры для продвижения карточной игры в Telegram (платный тест)",
-      "url": "https://freelancehunt.com/project/blogeryi-dlya-prodvizheniya-kartochnoy-igryi/1668156.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-04T20:12:03+00:00",
-      "summary": "MergeVerse — бесплатная карточная игра внутри Telegram (Mini App), 17 языков. Игроки открывают паки, объединяют карты до 10-го уровня, торгуют на рынке и разыгрывают настоящие подарки Telegram в ежемесячных Events. Запуск в декабре. Ссылку на игру и сайт пришлём в переписке. Ищем блогеров: TikTok,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-22738cf4d2a80b",
       "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
       "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
@@ -271,23 +260,23 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-686cddae0c5e8f",
-      "title": "Доработка сайта интернет-магазина на WebAsyst + Shop-Script (Бюджет: 10 000 ₽)",
-      "url": "https://www.fl.ru/projects/5530698/dorabotka-sayta-internet-magazina-na-webasyst--shop-script.html",
+      "id": "fl.ru-b57921e540f228",
+      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
+      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
       "source": "FL.ru",
-      "publishedAt": "2026-11-26T20:04:38+00:00",
-      "summary": "Условия заказа Привет! Нужно доработать лендинг, чтобы выросло количество заявок. Сейчас конверсия низкая: люди доходят до формы, но не отправляют. Что надо сделать:...",
-      "budget": 10000,
-      "currency": "RUB",
-      "beginnerFriendly": true
+      "publishedAt": "2026-11-22T08:51:16+00:00",
+      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-1b95f9fe501bfb",
-      "title": "Разработка сайта-конфигуратора",
-      "url": "https://www.fl.ru/projects/5530599/razrabotka-sayta-konfiguratora.html",
+      "id": "fl.ru-218d60836599f8",
+      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
+      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
       "source": "FL.ru",
-      "publishedAt": "2026-11-26T03:57:01+00:00",
-      "summary": "Нужно написать движок для сайта-конфигуратора домашних кинотеатров. По сути представляет собой последовательное включение фильтров в общей базе систем. Но есть некоторые...",
+      "publishedAt": "2026-11-20T06:10:37+00:00",
+      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
