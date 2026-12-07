@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-07T13:40:31.162297+00:00",
+  "updatedAt": "2026-12-07T17:19:14.586637+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt"
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-a038fee9d9777a",
+      "title": "Разработка AI-агента на базе Claude для мониторинга товаров",
+      "url": "https://freelancehunt.com/project/rozrobka-ai-agenta-na-bazi-claude-dlya/1668499.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T17:13:38+00:00",
+      "summary": "Разработка AI-агента на базе Claude для мониторинга товаров, цен и наличия у поставщика Описание проекта Ищу специалиста с опытом работы с AI-агентами, Claude API и автоматизацией веб-процессов для разработки агента на базе Claude (Anthropic). Цель проекта: Создать автоматизированного AI-агента,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-34b4b9159d451b",
+      "title": "Сбор семантики и формирование структуры каталога",
+      "url": "https://freelancehunt.com/project/sbor-semantiki-formirovanie-strukturyi-kataloga/1668474.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T15:04:36+00:00",
+      "summary": "Для нового сайта строительного магазина, по асортименту похож на https://m500.com.ua/ - необходимо собрать семантическое ядро и предложить полную структуру товарного каталога",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-3b44ec7615dda8",
       "title": "Хроника",
@@ -27,17 +49,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-3cd85fc26fbd9d",
-      "title": "Лустеро",
-      "url": "https://freelancehunt.com/project/lustero/1668439.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T12:29:36+00:00",
-      "summary": "Логотип для украинского бьюти-сервиса Lustero. Это сайт, а затем и приложение, которое помогает подобрать декоративную косметику: анализ кожи и цветотипа, разбор косметички, поиск альтернатив.Нужен шрифтовой логотип LUSTERO и отдельный знак для аватарки и иконки приложения.Концепция (уже есть наработки)...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-220f81fda55ff5",
@@ -157,39 +168,6 @@
       "publishedAt": "2026-12-06T19:09:53+00:00",
       "summary": "О проекте: Запускаю онлайн-центр психологического консалтинга и образования. Основная специализация — провокативный метод (яркий, нестандартный подход, работа с личными и бизнес-запросами). Работаем полностью онлайн. Сайт сделан на конструкторе Wix, активно развиваем Instagram (Reels).Главная цель на...",
       "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-28a772d88ac330",
-      "title": "Сделать слайд-шоу (но есть особое условие)",
-      "url": "https://freelancehunt.com/project/zrobiti-slayd-shou-ale-osobliva-umova/1668341.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T18:32:45+00:00",
-      "summary": "Необходимо будет сделать слайд-шоу в виде новогоднего подарка. Но заказ с звездочкой) Ищем исполнителя, который будет готов после выполнения этого заказа к сотрудничеству в рамках нового проекта (коротко - сайт, где будут различные услуги, на первом этапе до 10, в том числе слайд-шоу, мы ищем клиентов,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8e671b7f8120ab",
-      "title": "Сайт на Wix для индивидуальных зеркал с живым краем - 300USD",
-      "url": "https://freelancehunt.com/project/sayt-na-wix-dlya-custom-live/1668320.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T15:10:09+00:00",
-      "summary": "ТЕХНИЧЕ ЗАДАНИЕСоздание сайта FEDENKO MIRRORS на Wix1. Информация о проекте Необходимо быстро создать стильный, современный и коммерчески эффективный сайт для американского бренда FEDENKO MIRRORS. Домен: fedenkomirrors.com Основатель и мастер: Дионисий Феденко Продукция: авторские зеркала ручной работы...",
-      "budget": 300,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-310c911080fa96",
-      "title": "Устранить баг в телеграм боте + прочие задачи - 6000UAH",
-      "url": "https://freelancehunt.com/project/ustranit-bag-telegram-bote/1668308.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-06T13:21:23+00:00",
-      "summary": "У меня уже есть готовый бот, код которого дам. Он рабочий, есть баг - сайтов стало много и интерфейс телеграма перегружается. Вероятная причина такая: Когда сайтов становится много, бот пытается отправить всё одним сообщением и получает отказ API. 4096 символов в тексте одного сообщения 100 кнопок в...",
-      "budget": 6000,
       "currency": "UAH",
       "beginnerFriendly": false
     },
