@@ -242,6 +242,16 @@ body>section:not(.hidden){animation:n7-enter .24s ease-out}
 .n7-fold{margin:12px 0;border:1px solid #392830;border-radius:14px;padding:12px;background:#1a1519}.n7-fold>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#e3bac7;font-weight:650}.n7-fold>summary::after{content:'＋';margin-left:auto}.n7-fold[open]>summary::after{content:'−'}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style id="n7-compact-v2">
+#home{padding-top:12px}#home .n7-hero{margin:0 0 9px;padding:0}#home .n7-title{font-size:30px;margin:2px 0}#home .n7-hero .n7-kicker{font-size:10px}
+#home .n7-mission{padding:14px;margin-bottom:10px}#home .n7-mission h3{font-size:clamp(28px,8vw,38px);margin:7px 0}#home .n7-mission .n7-track{height:5px;margin:8px 0}
+#home .n7-mission small{font-size:12px;color:#e3bac7}
+.n7-compact-stats,.n7-compact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.n7-stat{text-align:left;padding:12px;min-width:0}.n7-stat b{display:block;font-size:clamp(16px,5vw,24px);margin:5px 0;overflow-wrap:anywhere}.n7-stat small{display:block;color:var(--muted);font-size:11px}
+.n7-compact-actions{grid-template-columns:2fr 1fr}.n7-module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:8px 0}
+.n7-module-grid button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:66px;padding:7px 3px;font-size:12px;font-weight:600;overflow-wrap:anywhere}.n7-module-grid button span{font-size:23px;color:#d991a4;line-height:1}
+.bottom-tabs button{flex-basis:calc(var(--measure) / 3);min-height:58px}.bottom-tabs [aria-current=page]{color:#e28ca2}
+</style>
 </head>
 <body>
 <svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
@@ -1233,23 +1243,29 @@ if(tg){
 <script src="./n7-widget-sync.js?v=1"></script>
 <script>
 (function(){
-const home=document.getElementById('home');if(!home)return;
-const hero=home.querySelector('.n7-hero'),work=document.getElementById('n7TodayEarned')?.closest('.section');
-if(!hero||!work)return;
-hero.querySelector('.n7-title').textContent='Построить себя.';
-hero.querySelector('.n7-kicker').textContent='N7 / МИССИЯ 001';
-const mission=document.createElement('div');mission.className='section n7-mission';
-mission.innerHTML='<div class="n7-kicker">CAPITAL / ФИНАНСОВАЯ ЦЕЛЬ</div><h3>275 000 ₽</h3><div id="n7MissionDays" class="muted"></div><div class="n7-track"><i id="n7MissionBar"></i></div><div id="n7MissionReceived"></div>';
-hero.after(mission);mission.after(work);
-const modules=document.createElement('div');modules.className='section n7-system';
-const label=document.createElement('div');label.className='n7-kicker';label.textContent='ТВОЯ СИСТЕМА';modules.append(label);
-[['CAPITAL','Финансы и обязательства','schedule'],['WORK','Работа и заработок','work'],['LIFE','Цели и дисциплина','n7goals'],['FAITH','Вера и намаз','prayer'],['BODY','Здоровье и питание','fitness'],['LAB','Проекты и фриланс','work'],['AI','Личный помощник','n7assistant'],['SETTINGS','Облако и настройки','more']].forEach(([name,desc,page],i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<span class="num">0'+(i+1)+'</span><span><b>'+name+'</b><small>'+desc+'</small></span><span class="arr">↗</span>';b.onclick=()=>window.show(page);modules.append(b);});
-const sync=[...home.children].find(x=>x.querySelector('h3')?.textContent==='N7 LIFE · Марафон');if(sync){work.after(sync);sync.after(modules);}else work.after(modules);
-const fold=document.createElement('details');fold.className='n7-fold';const sum=document.createElement('summary');sum.textContent='Подробности дня и операции';fold.append(sum);
-for(const el of [...home.children])if(![hero,mission,work,sync,modules].includes(el))fold.append(el);home.append(fold);
+const home=document.getElementById('home'),nav=document.querySelector('.bottom-tabs');if(!home||!nav)return;
+const hero=home.querySelector('.n7-hero'),work=document.getElementById('n7TodayEarned')?.closest('.section'),sync=[...home.children].find(x=>x.querySelector('h3')?.textContent==='N7 LIFE · Марафон'),timer=document.getElementById('n7HomeTimer');if(!hero||!work||!sync||!timer)return;
+function page(id,title){const el=document.createElement('section');el.id=id;el.className='hidden';const h=document.createElement('h2');h.textContent=title;el.append(h);document.body.append(el);return el;}
+const marathon=page('n7marathon','Марафон'),capital=page('n7capital','Финансы'),modules=page('n7modules','Модули'),daily=page('n7daily','Мой день');
+marathon.append(sync);
+const mission=document.createElement('div');mission.className='section n7-mission';mission.innerHTML='<div class="n7-line"><div class="n7-kicker">МИССИЯ 001</div><small id="n7MissionDays" class="muted"></small></div><h3>275 000 ₽</h3><div class="n7-track"><i id="n7MissionBar"></i></div><small id="n7MissionReceived"></small>';hero.querySelector('.n7-title').textContent='N7.';hero.querySelector('.n7-kicker').textContent='ЛИЧНЫЙ ШТАБ';hero.querySelector('p')?.remove();
+const grid=document.createElement('div');grid.className='n7-module-grid';
+const shortcuts=[['Финансы','₽','n7capital'],['Работа','↗','work'],['Марафон','◎','n7marathon'],['Намаз','☾','prayer'],['Здоровье','＋','fitness'],['Цели','◇','n7goals'],['Планы','▦','n7calendar'],['Аналитика','▥','n7analytics'],['N7 AI','✳','n7assistant'],['Запасы','□','pantry'],['Отдых','◷','n7recovery'],['Мой день','✓','n7daily']];
+function tiles(target,items){for(const [name,icon,id] of items){const b=document.createElement('button');b.type='button';b.innerHTML='<span aria-hidden="true">'+icon+'</span>'+name;b.onclick=()=>window.show(id);target.append(b);}}
+tiles(grid,shortcuts.slice(0,9));const all=document.createElement('div');all.className='n7-module-grid';tiles(all,shortcuts);modules.append(all);
+const stats=document.createElement('div');stats.className='n7-compact-stats';stats.innerHTML='<button type="button" class="n7-stat" id="n7CompactWork"><small>Работа сегодня</small><b id="n7CompactMeters">0 / 75 м</b><small id="n7CompactEarned"></small></button><button type="button" class="n7-stat" id="n7CompactDebt"><small>Остаток долгов</small><b id="n7CompactDebtValue">—</b><small>Мои кредиторы</small></button>';
+const actions=document.createElement('div');actions.className='n7-compact-actions';actions.append(timer);timer.classList.add('n7-primary');const details=document.createElement('button');details.type='button';details.textContent='Подробнее';details.onclick=()=>window.show('n7daily');actions.append(details);
+for(const el of [...home.children]){if(el===hero)continue;if(el.matches('.balance-card,.actions,.activity')||el.tagName==='H3'||el.getAttribute('onclick')?.includes('n7receipt'))capital.append(el);else daily.append(el);}
+const heading=document.createElement('div');heading.className='n7-kicker';heading.textContent='МОДУЛИ';home.append(mission,stats,actions,heading,grid);
+const fnav=document.createElement('div');fnav.className='n7-grid';for(const [name,id] of [['Платежи','schedule'],['Кредиторы','debts']]){const b=document.createElement('button');b.textContent=name;b.onclick=()=>window.show(id);fnav.append(b);}capital.insertBefore(fnav,capital.children[1]);
+document.getElementById('n7CompactWork').onclick=()=>window.show('work');document.getElementById('n7CompactDebt').onclick=()=>window.show('debts');
+nav.replaceChildren();for(const [id,name,icon] of [['home','Штаб','i-home'],['n7modules','Модули','i-more'],['more','Настройки','i-card']]){const b=document.createElement('button');b.dataset.page=id;b.innerHTML='<svg class="icon" aria-hidden="true"><use href="#'+icon+'"/></svg><span>'+name+'</span>';b.onclick=()=>window.show(id);nav.append(b);}
+const original=window.show;window.show=function(id){original(id);const active=id==='home'?'home':id==='more'?'more':'n7modules';nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});update();};
 function refresh(){const date=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'});const days=Math.max(0,Math.round((Date.parse('2027-01-06')-Date.parse(date))/86400000));let entries=[];try{entries=JSON.parse(localStorage.getItem('financeData')||'{}').entries||[];}catch{}const received=Array.isArray(entries)?entries.filter(x=>x.type==='income'&&x.date>='2026-12-08'&&x.date<='2026-12-31'&&x.date<=date).reduce((a,x)=>a+Math.max(0,Number(x.amount)||0),0):0;document.getElementById('n7MissionDays').textContent=days+' дн. до дня рождения';document.getElementById('n7MissionReceived').textContent='Получено '+Math.round(received).toLocaleString('ru-RU')+' ₽ / '+Math.round(received/275000*100)+'%';document.getElementById('n7MissionBar').style.width=Math.min(100,received/275000*100)+'%';}
-refresh();document.addEventListener('n7-finance-saved',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,10000);
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){try{window.Telegram?.WebApp?.HapticFeedback?.impactOccurred('light');}catch{}}});
+
+function update(){refresh();document.getElementById('n7CompactMeters').textContent=(document.getElementById('n7TodayMeters').textContent.replace(/\s*м\s*$/,'')||'0')+' / 75 м';document.getElementById('n7CompactEarned').textContent=document.getElementById('n7TodayEarned').textContent+' начислено';document.getElementById('n7CompactDebtValue').textContent=document.getElementById('total').textContent||'—';}
+update();setInterval(update,3000);document.addEventListener('visibilitychange',update);document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){try{window.Telegram?.WebApp?.HapticFeedback?.impactOccurred('light');}catch{}}});
+const visible=document.querySelector('body > section:not(.hidden)');if(visible)nav.querySelector('[data-page="'+(visible.id==='home'?'home':visible.id==='more'?'more':'n7modules')+'"]')?.setAttribute('aria-current','page');
 })();
 </script>
 </body>
