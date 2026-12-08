@@ -1,14 +1,34 @@
 {
-  "updatedAt": "2026-12-08T17:25:50.672731+00:00",
+  "updatedAt": "2026-12-08T21:08:21.667367+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "Пишем24 41054: URLError"
-  ],
+  "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-3de8508183b216",
+      "title": "Разработка вебсайта для криптовалютного проекта",
+      "url": "https://freelancehunt.com/project/rozrobka-vebsaytu-dlya-kriptovalyutnogo-proektu/1668697.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T20:45:33+00:00",
+      "summary": "Разработка вебсайта для криптовалютного проекта Ищу опытного веб-разработчика или команду для создания современного, профессионального и безопасного вебсайта для нового криптовалютного проекта на базе блокчейна Ethereum. Проект предполагает 24-месячный период предварительной продажи токенов с последующим...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-0aeb87923c21ad",
+      "title": "Контент менеджер",
+      "url": "https://freelancehunt.com/project/kontent-menedzher/1668687.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T20:01:35+00:00",
+      "summary": "Ищем контент-менеджера для долгосрочного сотрудничества с PowerPlay Powerplay.com.ua — интернет-магазин спортивных товаров. Ищем фрилансера, который регулярно будет готовить и обновлять карточки товаров на Prom.ua. Что нужно делать - Писать названия и описания товаров на украинском. - Заполнять характеристики...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-b8adb0381770ff",
       "title": "Сайт интернет-магазина - 27000UAH",
@@ -32,17 +52,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-05ec8da0d591d8",
-      "title": "Постоянный дизайн инфографики для маркетплейсов (Rozetka, Prom, OLX)",
-      "url": "https://freelancehunt.com/project/postiyniy-dizayn-infografiki-dlya-marketpleysiv-rozetka/1668634.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T14:45:37+00:00",
-      "summary": "Ищу 1–2 надежных дизайнеров (рассмотрю также начинающих с хорошим вкусом и знанием Figma/Canva/Photoshop) для регулярного сотрудничества. Что нужно делать:Оформление карточек товаров (преимущественно пакеты по 5 слайдов, иногда по 1 главному слайду). Как мы работаем:1. Я полностью беру на себя поиск...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-1cb462e8174bf1",
       "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
       "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
@@ -62,6 +71,18 @@
       "summary": "После ручного переноса сайта на другой домен и обновления шаблона NewStore сайт выдает ошибки. Нужно их проверить и исправить.",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "pishem24-41054",
+      "source": "Пишем24",
+      "url": "https://pishem24.ru/projects/doshkolnoe-obrazovanie/kontrolnaja-rabota/41054",
+      "title": "Прововое обеспечение профессиональной деятельности",
+      "summary": "Контрольная работа · Сдать до 14.12.2026\nДобрый день! Нужно сделать контрольную работу по предмету \"правовое обеспечение профессиональной деятельности \" по теме \"воспитаники и их родители (законые представители) как участники образовательных правоотношений\" нужно сделать так же к ней презентацию, реферат и текст.",
+      "publishedAt": "2026-12-08T12:55:00+00:00",
+      "deadline": "2026-12-14",
+      "budget": 5000,
+      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -109,46 +130,13 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-5d9ef7d6c337c4",
-      "title": "Ищем специалиста по Google Merchant Center и Google Ads - 150EUR",
-      "url": "https://freelancehunt.com/project/ischem-spetsialista-po-google-merchant-center/1668517.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T19:00:52+00:00",
-      "summary": "Интернет-магазин электроники в Германии ищет опытного специалиста для оперативной настройки Google Merchant Center, товарных фидов и запуска рекламы Google Shopping. Обязателен опыт работы с европейским рынком. Готовы начать сотрудничество сразу. В личные сообщения присылайте ваши кейсы, стоимость услуг...",
-      "budget": 150,
-      "currency": "EUR",
-      "beginnerFriendly": false
-    },
-    {
       "id": "pishem24-41051",
       "source": "Пишем24",
       "url": "https://pishem24.ru/projects/life_safety/other/41051",
       "title": "Анализ, систематизация и оценка общей физической и строевой подготовки (в том числе: а) базовых упражнений, применяемых для решения задач общей физической подготовки военнослужащих; б) действий при построении, передвижен",
       "summary": "Другое · Сдать до 09.12.2026\nТип работы - практическая работа в которой важно привести авторское видение, в которой необходимо раскрыть элементы под буквами( а), б),..), где каждый элемент является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соот",
-      "publishedAt": "2026-12-07T18:58:00+00:00",
+      "publishedAt": "2026-12-06T21:00:00+00:00",
       "deadline": "2026-12-09",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-9c1cd9f1e7df27",
-      "title": "Сайт на WordPress для двух роскошных вилл в Аланье, Турция - 7500UAH",
-      "url": "https://freelancehunt.com/project/wordpress-website-for-two-luxury-villas/1668514.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T18:53:09+00:00",
-      "summary": "Я ищу опытного веб-разработчика для создания современного, элегантного и мобильного сайта для продажи двух частных вилл в Аланье, Турция. Основные требования: Дизайн премиум-класса для недвижимости. Предпочтительно WordPress. Главная страница и отдельные страницы для каждой виллы. Пять языков: английский,...",
-      "budget": 7500,
-      "currency": "UAH",
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-a038fee9d9777a",
-      "title": "Разработка AI-агента на базе Claude для мониторинга товаров",
-      "url": "https://freelancehunt.com/project/rozrobka-ai-agenta-na-bazi-claude-dlya/1668499.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T17:13:38+00:00",
-      "summary": "Разработка AI-агента на базе Claude для мониторинга товаров, цен и наличия у поставщика Описание проекта Ищу специалиста с опытом работы с AI-агентами, Claude API и автоматизацией веб-процессов для разработки агента на базе Claude (Anthropic). Цель проекта: Создать автоматизированного AI-агента,...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
