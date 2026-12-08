@@ -218,6 +218,30 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 @media(max-width:350px){.n7-grid{gap:6px}.n7-metric{padding:9px}.n7-prayer-row{grid-template-columns:minmax(0,1fr) minmax(0,92px) 23px;gap:5px}}
 </style>
 <style id="n7-extras-css">.n7-compass{position:relative;margin:20px auto;width:210px;height:210px;border-radius:50%;border:2px solid #66563c;background:radial-gradient(circle,#343028,#1b1c20);display:grid;place-items:center}.n7-compass span{position:absolute;font-weight:800;color:#dec18b}.n7-north{top:3px;left:calc(50% - 6px)}.n7-south{bottom:3px;left:calc(50% - 6px)}.n7-east{right:7px;top:calc(50% - 9px)}.n7-west{left:7px;top:calc(50% - 9px)}#n7QiblaArrow{height:170px;width:40px;transition:transform .15s linear}#n7Foreground{position:fixed;z-index:100;top:calc(env(safe-area-inset-top) + 52px);left:12px;right:12px;background:#302b23;color:#dec18b;border:1px solid #66563c;border-radius:10px;padding:12px;box-shadow:0 6px 20px #0008;cursor:pointer}#n7Foreground[hidden],#n7AIConfirm[hidden]{display:none!important}#n7PantryRows .item{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,110px);gap:8px;align-items:end}#n7PantryRows .item small{grid-column:1/-1}#n7PantryRows label{min-width:0}#n7PantryRows input{width:100%;margin-bottom:0}#n7PantryRows button{padding:9px 5px;font-size:.8rem}#n7AIInput{width:100%;box-sizing:border-box;min-height:84px}#n7CloudPanel button{overflow-wrap:anywhere}</style>
+<style id="n7-bordeaux">
+:root{--bg:#111012;--surface:#20191d;--line:#46333c;--ink:#f4efeb;--muted:#b9aab1;--red:#78253d;--active:#e28ca2}
+.app-header,.bottom-tabs{background:#171216;border-color:#38262e}
+.section,.balance-card,.debt-chart,.debt-progress-card{border-color:#392830;border-radius:16px}
+.n7-hero{background:transparent;border:0;padding:12px 0}
+.n7-title{font-size:clamp(34px,9vw,48px);letter-spacing:-1.9px}
+.n7-kicker{color:#d991a4;letter-spacing:1.9px}
+.n7-metric,button{background:#271d23;border-color:#49333d}
+.n7-primary,.actions button:first-child,#p2pCommit{background:#78253d;border-color:#93405a;color:#fff}
+input,select,textarea{background:#171216}
+.n7-faith{background:#24201d;border-color:#584b36}
+.n7-track i,.debt-fill,.debt-progress-fill{transition:width .55s cubic-bezier(.2,.8,.2,1)}
+button{transition:transform .14s ease,filter .14s ease}
+button:active:not(:disabled){transform:scale(.97)}
+body>section:not(.hidden){animation:n7-enter .24s ease-out}
+@keyframes n7-enter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+#home .n7-mission{background:linear-gradient(145deg,#60192d,#351923);border-color:#79334a;padding:20px}
+.n7-mission h3{font-size:30px;margin:6px 0 12px}.n7-mission strong{font-size:32px;font-variant-numeric:tabular-nums}
+.n7-mission .n7-track{background:#854456}.n7-mission .n7-track i{background:#f4c5d0}
+.n7-system{display:grid;gap:0}.n7-system button{display:flex;align-items:center;text-align:left;gap:12px;background:transparent;border:0;border-bottom:1px solid #392830;border-radius:0;padding:13px 4px;min-height:60px}
+.n7-system button:last-child{border:0}.n7-system small{display:block;color:var(--muted);font-weight:400}.n7-system b{letter-spacing:.7px}.n7-system .num{color:#d991a4;font-size:12px}.n7-system .arr{margin-left:auto;color:#d991a4}
+.n7-fold{margin:12px 0;border:1px solid #392830;border-radius:14px;padding:12px;background:#1a1519}.n7-fold>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#e3bac7;font-weight:650}.n7-fold>summary::after{content:'＋';margin-left:auto}.n7-fold[open]>summary::after{content:'−'}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 <svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
@@ -1207,5 +1231,26 @@ if(tg){
 <script src="./n7-life.js?v=2"></script>
 <script src="./n7-media.js?v=3"></script>
 <script src="./n7-widget-sync.js?v=1"></script>
+<script>
+(function(){
+const home=document.getElementById('home');if(!home)return;
+const hero=home.querySelector('.n7-hero'),work=document.getElementById('n7TodayEarned')?.closest('.section');
+if(!hero||!work)return;
+hero.querySelector('.n7-title').textContent='Построить себя.';
+hero.querySelector('.n7-kicker').textContent='N7 / МИССИЯ 001';
+const mission=document.createElement('div');mission.className='section n7-mission';
+mission.innerHTML='<div class="n7-kicker">CAPITAL / ФИНАНСОВАЯ ЦЕЛЬ</div><h3>275 000 ₽</h3><div id="n7MissionDays" class="muted"></div><div class="n7-track"><i id="n7MissionBar"></i></div><div id="n7MissionReceived"></div>';
+hero.after(mission);mission.after(work);
+const modules=document.createElement('div');modules.className='section n7-system';
+const label=document.createElement('div');label.className='n7-kicker';label.textContent='ТВОЯ СИСТЕМА';modules.append(label);
+[['CAPITAL','Финансы и обязательства','schedule'],['WORK','Работа и заработок','work'],['LIFE','Цели и дисциплина','n7goals'],['FAITH','Вера и намаз','prayer'],['BODY','Здоровье и питание','fitness'],['LAB','Проекты и фриланс','work'],['AI','Личный помощник','n7assistant'],['SETTINGS','Облако и настройки','more']].forEach(([name,desc,page],i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<span class="num">0'+(i+1)+'</span><span><b>'+name+'</b><small>'+desc+'</small></span><span class="arr">↗</span>';b.onclick=()=>window.show(page);modules.append(b);});
+const sync=[...home.children].find(x=>x.querySelector('h3')?.textContent==='N7 LIFE · Марафон');if(sync){work.after(sync);sync.after(modules);}else work.after(modules);
+const fold=document.createElement('details');fold.className='n7-fold';const sum=document.createElement('summary');sum.textContent='Подробности дня и операции';fold.append(sum);
+for(const el of [...home.children])if(![hero,mission,work,sync,modules].includes(el))fold.append(el);home.append(fold);
+function refresh(){const date=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'});const days=Math.max(0,Math.round((Date.parse('2027-01-06')-Date.parse(date))/86400000));let entries=[];try{entries=JSON.parse(localStorage.getItem('financeData')||'{}').entries||[];}catch{}const received=Array.isArray(entries)?entries.filter(x=>x.type==='income'&&x.date>='2026-12-08'&&x.date<='2026-12-31'&&x.date<=date).reduce((a,x)=>a+Math.max(0,Number(x.amount)||0),0):0;document.getElementById('n7MissionDays').textContent=days+' дн. до дня рождения';document.getElementById('n7MissionReceived').textContent='Получено '+Math.round(received).toLocaleString('ru-RU')+' ₽ / '+Math.round(received/275000*100)+'%';document.getElementById('n7MissionBar').style.width=Math.min(100,received/275000*100)+'%';}
+refresh();document.addEventListener('n7-finance-saved',refresh);document.addEventListener('visibilitychange',refresh);setInterval(refresh,10000);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){try{window.Telegram?.WebApp?.HapticFeedback?.impactOccurred('light');}catch{}}});
+})();
+</script>
 </body>
 </html>
