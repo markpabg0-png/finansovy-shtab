@@ -1,13 +1,36 @@
 {
-  "updatedAt": "2026-12-07T21:15:17.554332+00:00",
+  "updatedAt": "2026-12-08T01:12:40.550129+00:00",
   "sources": [
     "FL.ru",
-    "Freelancehunt"
+    "Freelancehunt",
+    "Пишем24"
   ],
   "errors": [
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-761fe7347a9fd1",
+      "title": "Партнёрская программа Soulmate: платим за каждую живую анкету в боте знакомств (CPA, Telegram) - 5000UAH",
+      "url": "https://freelancehunt.com/project/partnerska-programa-soulmate-platimo-za-kozhnu/1668547.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T23:44:02+00:00",
+      "summary": "Soulmate — бот знакомств в Telegram для Украины. Ищем арбитражников, SMM-щиков, владельцев Telegram-каналов, TikTok/Instagram-аккаунтов и нарезчиков, которые приведут живых взрослых пользователей.Сколько платим (за одного пользователя, ₴): Заполнил анкетуПрошел верификациюАктивный на 7-й деньВсего до...",
+      "budget": 5000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-dd9c0e7b8eed0c",
+      "title": "Демо-видео 40-60 секунд для страницы приложения - 3000UAH",
+      "url": "https://freelancehunt.com/project/demo-video-40-60-sekund-dlya-storinki-zastosunku/1668539.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-07T21:44:31+00:00",
+      "summary": "Бюджет не является настоящим пожалуйста, напишите ваше предложение. FrameTap, визуальный конструктор мобильных приложений для Shopify-магазинов: что-то похожее на Tilda или Figma вебсайт: frametap.app листинг: https://apps.shopify.com/frametap Нужен ролик 40-60 секунд, который показывает, как магазин...",
+      "budget": 3000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-c46ed1f9c14070",
       "title": "Линкбилдер для международного проекта (Европа, Мода) - 20000UAH",
@@ -31,6 +54,18 @@
       "beginnerFriendly": false
     },
     {
+      "id": "pishem24-41051",
+      "source": "Пишем24",
+      "url": "https://pishem24.ru/projects/life_safety/other/41051",
+      "title": "Анализ, систематизация и оценка общей физической и строевой подготовки (в том числе: а) базовых упражнений, применяемых для решения задач общей физической подготовки военнослужащих; б) действий при построении, передвижен",
+      "summary": "Другое · Сдать до 09.12.2026\nТип работы - практическая работа в которой важно привести авторское видение, в которой необходимо раскрыть элементы под буквами( а), б),..), где каждый элемент является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соот",
+      "publishedAt": "2026-12-07T18:58:00+00:00",
+      "deadline": "2026-12-09",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-9c1cd9f1e7df27",
       "title": "Сайт на WordPress для двух роскошных вилл в Аланье, Турция - 7500UAH",
       "url": "https://freelancehunt.com/project/wordpress-website-for-two-luxury-villas/1668514.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -40,6 +75,18 @@
       "budget": 7500,
       "currency": "UAH",
       "beginnerFriendly": true
+    },
+    {
+      "id": "pishem24-41050",
+      "source": "Пишем24",
+      "url": "https://pishem24.ru/projects/life_safety/other/41050",
+      "title": "Практические элементы безопасного поведения граждан (в том числе: а) пользование первичными средствами пожаротушения при различных типах возгорания согласно инструкции; б) мероприятия по эвакуации населения из мест чрезв",
+      "summary": "Другое · Сдать до 09.12.2026\nКаждая тема по буквой( а), б),..) является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соответствии с названием темы \" Анализ...\" Подробные требования к оформлению работы указаны в файле \"Фонд оценочных средств...\" на",
+      "publishedAt": "2026-12-07T18:33:00+00:00",
+      "deadline": "2026-12-09",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-7d0938766c07fc",
@@ -127,50 +174,6 @@
       "summary": "Предложение по обновлению и усовершенствованию сайта Предлагаем провести обновление дизайна и функционала сайта с целью создания современного, удобного и интуитивно понятного интерфейса для пользователей. Основная цель — сделать сайт более современным, привлекательным, функциональным и комфортным в...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-c663fb3f789fcb",
-      "title": "Корпоративный сайт - 25000UAH",
-      "url": "https://freelancehunt.com/project/koorporativniy-sayt/1668418.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T10:14:21+00:00",
-      "summary": "Ищем подрядчика с ТОП ФОП для корпоративного сайта Детали в файле Пишите бюджет и сроки 25 000 - просто стоит для примера",
-      "budget": 25000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a59c685d357c76",
-      "title": "CRO-специалист для повышения конверсии сайта с строительными материалами - 10000UAH",
-      "url": "https://freelancehunt.com/project/cro-spetsialist-dlya-pidvischennya-konversiyi-saytu/1668416.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T10:00:31+00:00",
-      "summary": "Мы производим и продаем кровельные и фасадные материалы: металлочерепицу, профнастил, сайдинг, заборы, ворота и навесы и т.д. У нас есть филиалы в Ивано-Франковске, Львове, Киеве, работаем по всей Украине. За 3-6 месяцев хотим поднять конверсию сайта в лид с ~1,6% до 2,2–2,5%, не ухудшив качество обращений. Что...",
-      "budget": 10000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-19ae1a1791fe29",
-      "title": "SMM-специалист / Запуск страниц бренда в соцсетях — США",
-      "url": "https://freelancehunt.com/project/smm-spetsialist-zapusk-storinok-brendu/1668406.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T09:07:39+00:00",
-      "summary": "Kiss of Aroma — американский интернет-магазин парфюмерии (образцы и деканты), аудитория США. Ищем SMM-специалиста, который настроит и запустит официальные страницы нашего бренда в соцсетях (Instagram, TikTok, YouTube и другие).Задачи: — создать и оформить страницы бренда: имя, описание, аватар, шапка...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3c27d4ee6ac915",
-      "title": "Выгрузить данные из serpstat - 700UAH",
-      "url": "https://freelancehunt.com/project/vigruzit-dani-serpstat/1668401.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T08:58:49+00:00",
-      "summary": "нужно выгрузить отчеты по 7 ключевым словам (топ выдачи) также выгрузить ключи конкурентов - 10 сайтов предлагайте цены",
-      "budget": 700,
-      "currency": "UAH",
       "beginnerFriendly": false
     }
   ]
