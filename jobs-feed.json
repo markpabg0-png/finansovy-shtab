@@ -1,12 +1,58 @@
 {
-  "updatedAt": "2026-12-08T13:37:55.515407+00:00",
+  "updatedAt": "2026-12-08T17:25:50.672731+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [],
+  "errors": [
+    "Пишем24 41054: URLError"
+  ],
   "jobs": [
+    {
+      "id": "freelancehunt-b8adb0381770ff",
+      "title": "Сайт интернет-магазина - 27000UAH",
+      "url": "https://freelancehunt.com/project/sayt-internet-magazinu/1668661.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T17:21:23+00:00",
+      "summary": "Техническое задание (ТЗ) для программиста 1. Общие требования и платформа  Назначение сайта: интернет-магазин издательства с поддержкой розничных заказов и оптовых/партнерских сценариев.  Адаптивность: корректное отображение на десктопах, планшетах и смартфонах (с акцентом на удобную мобильную навигацию...",
+      "budget": 27000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-af259d030a4452",
+      "title": "Нужно визуально \"дополнить\" сайт + исправление - 25USD",
+      "url": "https://freelancehunt.com/project/nuzhno-vizualno-dopolnit-sayt-ispravlenie/1668650.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T16:02:50+00:00",
+      "summary": "Нужно визуально \"дополнить\" сайт + исправление. 1. Сайт визуально сырой нужно его допилить, нужно чтобы сами предложили варианты визуала. 2. Есть исправление на сайте, список приложу. Напишите, сколько времени займет всё и за сколько возьмёте за всю работу. сайт Vera-dermis.com",
+      "budget": 25,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-05ec8da0d591d8",
+      "title": "Постоянный дизайн инфографики для маркетплейсов (Rozetka, Prom, OLX)",
+      "url": "https://freelancehunt.com/project/postiyniy-dizayn-infografiki-dlya-marketpleysiv-rozetka/1668634.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T14:45:37+00:00",
+      "summary": "Ищу 1–2 надежных дизайнеров (рассмотрю также начинающих с хорошим вкусом и знанием Figma/Canva/Photoshop) для регулярного сотрудничества. Что нужно делать:Оформление карточек товаров (преимущественно пакеты по 5 слайдов, иногда по 1 главному слайду). Как мы работаем:1. Я полностью беру на себя поиск...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-1cb462e8174bf1",
+      "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T14:44:40+00:00",
+      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
+      "budget": 900000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-c494501fce33fa",
       "title": "Настройка сайта Опенкарт 2.3.0.2.3 после ручного переноса и установки шаблона NewStore",
@@ -16,29 +62,6 @@
       "summary": "После ручного переноса сайта на другой домен и обновления шаблона NewStore сайт выдает ошибки. Нужно их проверить и исправить.",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-32e9019de87595",
-      "title": "Доработка карточек услуг на главной странице WordPress - 165USD",
-      "url": "https://freelancehunt.com/project/dorabotka-kartochek-uslug-na-glavnoy-stranitse/1668612.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T13:20:58+00:00",
-      "summary": "Необходимо разработать новый дизайн, выполнить вёрстку и подключить к административной панели WordPress карточки категорий услуг на главной странице сайта FixItAllServices.ca в рамках существующей темы. Содержание карточек: Кликабельное название категории услуг. Фотографии до и после Краткое описание...",
-      "budget": 165,
-      "currency": "USD",
-      "beginnerFriendly": true
-    },
-    {
-      "id": "pishem24-41054",
-      "source": "Пишем24",
-      "url": "https://pishem24.ru/projects/doshkolnoe-obrazovanie/kontrolnaja-rabota/41054",
-      "title": "Прововое обеспечение профессиональной деятельности",
-      "summary": "Контрольная работа · Сдать до 14.12.2026\nДобрый день! Нужно сделать контрольную работу по предмету \"правовое обеспечение профессиональной деятельности \" по теме \"воспитаники и их родители (законые представители) как участники образовательных правоотношений\" нужно сделать так же к ней презентацию, реферат и текст.",
-      "publishedAt": "2026-12-08T12:55:00+00:00",
-      "deadline": "2026-12-14",
-      "budget": 5000,
-      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -120,34 +143,12 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-7d0938766c07fc",
-      "title": "Диагностика и устранение высокой нагрузки на сайт WordPress (ошибки 503, медленная работа админки)",
-      "url": "https://freelancehunt.com/project/diagnostika-ustranenie-vyisokoy-nagruzki-na/1668509.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T18:11:20+00:00",
-      "summary": "Сайт работает на WordPress. Используются Elementor, Elementor Pro и тема Astra. Описание проблемы: В последние дни сайт начал испытывать сильные нагрузки на сервер и потреблять значительно больше оперативной памяти, чем раньше. Особенно заметна проблема при работе с административной панелью WordPress. Когда...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
       "id": "freelancehunt-a038fee9d9777a",
       "title": "Разработка AI-агента на базе Claude для мониторинга товаров",
       "url": "https://freelancehunt.com/project/rozrobka-ai-agenta-na-bazi-claude-dlya/1668499.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-07T17:13:38+00:00",
       "summary": "Разработка AI-агента на базе Claude для мониторинга товаров, цен и наличия у поставщика Описание проекта Ищу специалиста с опытом работы с AI-агентами, Claude API и автоматизацией веб-процессов для разработки агента на базе Claude (Anthropic). Цель проекта: Создать автоматизированного AI-агента,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-34b4b9159d451b",
-      "title": "Сбор семантики и формирование структуры каталога",
-      "url": "https://freelancehunt.com/project/sbor-semantiki-formirovanie-strukturyi-kataloga/1668474.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-07T15:04:36+00:00",
-      "summary": "Для нового сайта строительного магазина, по асортименту похож на https://m500.com.ua/ - необходимо собрать семантическое ядро и предложить полную структуру товарного каталога",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
