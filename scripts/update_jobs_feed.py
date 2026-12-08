@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from job_budgets import prices
+import study_jobs
 
 FEEDS = [
     ("FL.ru", "https://www.fl.ru/rss/all.xml?category=5"),
@@ -52,6 +53,9 @@ for source,url in FEEDS:
     try: jobs.extend(fetch(source,url))
     except Exception as exc: errors.append(source+": "+str(exc)[:180])
 
+try: jobs.extend(study_jobs.collect(errors))
+except (OSError, ValueError) as exc: errors.append(study_jobs.SOURCE + ": " + str(exc)[:180])
+
 # Newest first; stable de-duplication by URL.
 seen=set(); unique=[]
 for job in jobs:
@@ -60,7 +64,7 @@ for job in jobs:
 unique.sort(key=lambda x:x["publishedAt"], reverse=True)
 payload={
     "updatedAt": datetime.now(timezone.utc).isoformat(),
-    "sources": [s for s,_ in FEEDS],
+    "sources": [s for s,_ in FEEDS] + [study_jobs.SOURCE],
     "errors": errors,
     "jobs": unique[:60]
 }
