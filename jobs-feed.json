@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:37:54.041466+00:00",
+  "updatedAt": "2026-12-08T05:22:02.971471+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-67a70ac86e1134",
+      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
+      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T05:17:56+00:00",
+      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-761fe7347a9fd1",
       "title": "Партнёрская программа Soulmate: платим за каждую живую анкету в боте знакомств (CPA, Telegram) - 5000UAH",
@@ -17,17 +28,6 @@
       "budget": 5000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-67a70ac86e1134",
-      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
-      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-07T22:34:27+00:00",
-      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-dd9c0e7b8eed0c",
@@ -84,18 +84,6 @@
       "budget": 7500,
       "currency": "UAH",
       "beginnerFriendly": true
-    },
-    {
-      "id": "pishem24-41050",
-      "source": "Пишем24",
-      "url": "https://pishem24.ru/projects/life_safety/other/41050",
-      "title": "Практические элементы безопасного поведения граждан (в том числе: а) пользование первичными средствами пожаротушения при различных типах возгорания согласно инструкции; б) мероприятия по эвакуации населения из мест чрезв",
-      "summary": "Другое · Сдать до 09.12.2026\nКаждая тема по буквой( а), б),..) является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соответствии с названием темы \" Анализ...\" Подробные требования к оформлению работы указаны в файле \"Фонд оценочных средств...\" на",
-      "publishedAt": "2026-12-07T18:33:00+00:00",
-      "deadline": "2026-12-09",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-7d0938766c07fc",
