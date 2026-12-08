@@ -1,5 +1,9 @@
 {
   "known_ids": [
+    "fl.ru-22738cf4d2a80b",
+    "fl.ru-52f5ca528c6d0a",
+    "fl.ru-67a70ac86e1134",
+    "fl.ru-f2d9fca998f914",
     "freelancehunt-26be8d1eb2b73d",
     "freelancehunt-32e9019de87595",
     "freelancehunt-34b4b9159d451b",
@@ -10,7 +14,8 @@
     "freelancehunt-a038fee9d9777a",
     "freelancehunt-c494501fce33fa",
     "freelancehunt-fe0a9c4cc84ffd",
-    "pishem24-41051"
+    "pishem24-41051",
+    "pishem24-41054"
   ],
   "offset": 262322627
 }
