@@ -20,6 +20,6 @@
   return {version:1,updatedAt:Date.now(),date,metersToday:sum(shifts.filter(x=>x.date===date),x=>num(x.meters)),earnedToday:sum(shifts.filter(x=>x.date===date),x=>num(x.meters)*num(x.rate)),earned:sum(shifts.filter(x=>within(x.date)),x=>num(x.meters)*num(x.rate)),received:sum(entries.filter(x=>x.type==='income'),x=>num(x.amount)),spent:sum(entries.filter(x=>x.type==='expense'),x=>num(x.amount)),paid:sum(entries.filter(x=>x.type==='payment'),x=>num(x.amount))};
  }
  function render(){const s=snapshot();summary.textContent='Сегодня: '+s.metersToday+' / 75 м · '+rub(s.earnedToday)+'\nНачислено за период: '+rub(s.earned)+'\nПолучено за период: '+rub(s.received)+'\nРасходы: '+rub(s.spent)+' · Погашено долгов: '+rub(s.paid);}
- btn.onclick=()=>{const url='scriptable:///run?scriptName='+encodeURIComponent('n7 life')+'&snapshot='+encodeURIComponent(JSON.stringify(snapshot()));location.href=url;};
+ btn.onclick=()=>{const url='scriptable:///run?scriptName='+encodeURIComponent('n7 test')+'&snapshot='+encodeURIComponent(JSON.stringify(snapshot()));location.href=url;};
  document.addEventListener('n7-finance-saved',render);document.addEventListener('visibilitychange',render);document.getElementById('n7ShiftForm')?.addEventListener('submit',()=>setTimeout(render,0));setInterval(render,5000);render();
 })();
