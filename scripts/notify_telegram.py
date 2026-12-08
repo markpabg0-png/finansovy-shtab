@@ -8,6 +8,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from datetime import datetime
+from study_jobs import SOURCE as STUDY_SOURCE, MOSCOW
 from job_budgets import SYMBOLS, currency_for
 
 FEED = Path("jobs-feed.json")
@@ -27,7 +29,7 @@ TOPICS = {
 DEFAULT_FILTER = {"topics": [], "minimum": 0, "unknown": True}
 FILTER_HELP = (
     "Фильтр рассылки: /filter сайты,боты 10000 да\n"
-    "Темы: сайты, боты или все. Затем минимум в ₽ и да/нет для заказов без известного бюджета в ₽.\n"
+    "Темы: сайты, боты, учёба или все. Затем минимум в ₽ и да/нет для заказов без известного бюджета в ₽.\n"
     "Сброс: /filter все 0 да"
 )
 APP_URL = "https://markpabg0-png.github.io/finansovy-shtab/"
@@ -53,13 +55,16 @@ def telegram_send(token, chat_id, text, keyboard=None):
 def parse_filter(args):
     topic_text, amount, unknown = args.casefold().rsplit(maxsplit=2)
     topics = [] if topic_text == "все" else list(dict.fromkeys(t.strip() for t in topic_text.split(",")))
-    if any(t not in TOPICS for t in topics) or not re.fullmatch(r"[0-9]{1,9}", amount) or unknown not in {"да", "нет"}:
+    if any(t not in TOPICS and t != "учёба" for t in topics) or not re.fullmatch(r"[0-9]{1,9}", amount) or unknown not in {"да", "нет"}:
         raise ValueError("invalid filter")
     return {"topics": topics, "minimum": int(amount), "unknown": unknown == "да"}
 
 def matches(job, settings):
     text = f"{job.get('title', '')} {job.get('summary', '')}"
-    if settings["topics"] and not any(re.search(TOPICS[t], text, re.I) for t in settings["topics"]):
+    study = job.get("source") == STUDY_SOURCE
+    if study and job.get("deadline", "") < datetime.now(MOSCOW).date().isoformat():
+        return False
+    if settings["topics"] and not any((study if t == "учёба" else re.search(TOPICS[t], text, re.I)) for t in settings["topics"]):
         return False
     budget = job.get("budget") or 0
     currency = currency_for(job)
@@ -177,6 +182,9 @@ def main():
             )
             query = urllib.parse.urlencode({"replyJob": job["id"], "title": (job.get("title") or "")[:100]})
             button = {"text": "Откликнулся за 80 ₽", "web_app": {"url": APP_URL + "?" + query}}
+            if job.get("source") == STUDY_SOURCE:
+                message = message.replace("Новый фриланс-заказ", "Заказ по учёбе", 1)
+                button = {"text": "Открыть заказ", "url": job["url"]}
             telegram_send(token, chat_id, message, [[button]])
             sent_ids.append(job["id"])
             print("Sent:", job["id"])
