@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:54:33.618936+00:00",
+  "updatedAt": "2026-12-09T10:09:35.169204+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,39 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-8921b0a5104e06",
+      "title": "Линкбилдинг для сети fashion-сайтов в Европе - 20000UAH",
+      "url": "https://freelancehunt.com/project/linkbilding-dlya-merezhi-fashion-saytiv-evropi/1668746.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-09T09:44:50+00:00",
+      "summary": "Необходимо организовать активное наращивание ссылочной массы для сети fashion-агрегаторов на европейских рынках. Основные задачи: Анализ и отработка ссылочных профилей конкурентов. Поиск нестандартных, бесплатных и бюджетных источников ссылок. Outreach, гостевые посты, крауд, каталоги и другие методы...",
+      "budget": 20000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-1127d8a2b859ab",
+      "title": "Восстановление работы сайта на VPS сервере (CentOS 7, FASTPANEL, Joomla 3) - 1000UAH",
+      "url": "https://freelancehunt.com/project/vidnovlennya-roboti-saytu-na-vps-serveri/1668744.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-09T09:18:23+00:00",
+      "summary": "У нас есть VPS сервер, на котором стоит CentOS 7 и работает 1 сайт. Недавно перестала работать FASTPANEL, сайт не обновляет сертификат Let's Encrypt. Задача - мигрировать (перенести) сайт на более новую операционную систему, настроить бесплатную панель управления сайтом на ваш выбор.",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-3592b72b1b18b5",
+      "title": "Создание сайта для компании (полный редизайн)",
+      "url": "https://freelancehunt.com/project/sozdanie-sayta-dlya-kompanii-polnyiy-redizayn/1668733.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-09T07:43:42+00:00",
+      "summary": "Ищем специалиста для создания нового или редизайна существующего сайта медиакомпании. Необходимо создать современный, стильный, визуально привлекательный сайт, объединяющий три направления компании. С главной страницы пользователь должен иметь возможность перейти в отдельный раздел каждого направления. Пожелания:...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-81b0e547dae56f",
       "title": "Разработка двуязычного сайта на Wix для визового агентства в США",
@@ -17,17 +50,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ccbafbb9fff33b",
-      "title": "Срочно: 3D-модель одноэтажного дома с мебелью и переключением камер в AutoCAD (2–3 дня)",
-      "url": "https://freelancehunt.com/project/srochno-3d-model-odnoetazhnogo-doma-mebelyu/1668721.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T01:52:40+00:00",
-      "summary": "Добрый день! Нужно для студенческой работы перенести готовый проект одноэтажного дома в AutoCAD и сделать его в 3D. Срок — 2–3 дня (хочу сдать как можно быстрее). Что должно быть в работе: Стены, окна, двери и крыша дома в 3D по плану с сайта. Внутри комнат должна стоять 3D-мебель (простая, из готовых...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-b88655563aa839",
@@ -58,17 +80,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-08T20:45:33+00:00",
       "summary": "Разработка вебсайта для криптовалютного проекта Ищу опытного веб-разработчика или команду для создания современного, профессионального и безопасного вебсайта для нового криптовалютного проекта на базе блокчейна Ethereum. Проект предполагает 24-месячный период предварительной продажи токенов с последующим...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-0aeb87923c21ad",
-      "title": "Контент менеджер",
-      "url": "https://freelancehunt.com/project/kontent-menedzher/1668687.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T20:01:35+00:00",
-      "summary": "Ищем контент-менеджера для долгосрочного сотрудничества с PowerPlay Powerplay.com.ua — интернет-магазин спортивных товаров. Ищем фрилансера, который регулярно будет готовить и обновлять карточки товаров на Prom.ua. Что нужно делать - Писать названия и описания товаров на украинском. - Заполнять характеристики...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -138,6 +149,17 @@
       "summary": "Доработка и программирование: создание новых отчетов, обработок, печатных форм, обмен данными с другими системами (CRM, сайт, банк-клиент). Поддержка и обновление: установка обновлений, исправление ошибок, консультирование пользователей и разграничение прав доступа.",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-fe0a9c4cc84ffd",
+      "title": "Аудит Google ads - 2000UAH",
+      "url": "https://freelancehunt.com/project/audit-google-ads/1668573.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-08T09:01:31+00:00",
+      "summary": "Исходные данные Сайт на Prom.ua и привязанный Google Ads аккаунт. Основные продажи идут черезGoogle Merchant. Всего товаров:16 000. Проблема За последнюю неделю наблюдается резкое падение продаж.Задача Провести аудит рекламных кампаний Google Ads, чтобы: Определить возможные причины просадки. Подготовить...",
+      "budget": 2000,
+      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
