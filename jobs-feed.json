@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-09T21:25:35.649371+00:00",
+  "updatedAt": "2026-12-10T02:01:10.135506+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-c8660e3c6103bf",
+      "title": "Создание бота или алгоритма для заполнения сайта",
+      "url": "https://www.fl.ru/projects/5532026/sozdanie-bota-ili-algoritma-dlya-zapolneniya-sayta-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-09T23:31:58+00:00",
+      "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-584b21487b1e8c",
       "title": "Платформа для обучения ИИ - 100USD",
@@ -65,17 +74,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-b629cd4bc780a5",
-      "title": "Очистка хостинга от вируса (10 000+ спам-ссылок), поиск причины взлома и восстановление основного сайта - 5000UAH",
-      "url": "https://freelancehunt.com/project/ochischennya-hostingu-vid-virusu-10-000plus/1668800.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T15:53:26+00:00",
-      "summary": "На хостинг-акаунте произошел взлом. Вирус сгенерировал более 10 000 спам-ссылок на трех сайтах, которые находятся на этом аккаунте.Нужен специалист по безопасности вебсайтов, который выполнит полное очищение среды, найдет точку входа и восстановит один главный (большой) сайт. Два других сайта на этом...",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-1776f8e9e6e145",
       "title": "Новогоднее оформление сайта, ДЖУМЛА",
       "url": "https://freelancehunt.com/project/novogodnee-oformlenie-sayta-dzhumla/1668795.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -106,6 +104,17 @@
       "summary": "Ищем UX/UI-дизайнера для разработки адаптивного интерфейса международной платформы аквариумной тематики с элементами социальной сети и энциклопедии. Концепция проекта, предварительное техническое задание, визуальная стилистика и референсы экранов уже подготовлены. Предварительный объём — около 79...",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-2d22e09fe38da5",
+      "title": "Front-end разработчик для автомобильного сайта - фронт (HTML5, CSS3, JS, jQuery, Angular, Vue, PHP7) (Бюджет: 30 000 ₽, для всех)",
+      "url": "https://www.fl.ru/projects/5384118/front-end-razrabotchik-dlya-avtomobilnogo-sayta---front-html5-css3-js-jquery-angular-vue-php7.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-09T10:41:57+00:00",
+      "summary": "Требуется взять автомобильный сайт каталог на доработку (front-end). Нужен веб-разработчик фронт (HTML5, CSS3, JS, свой шаблонизатор, jQuery 1.11, иногда AngularJS 1.7, иногда Vue 2.5). Блок на 30 часов. Сам сайт PHP 7.0, свой движок, MySQL. Нужен человек с опытом, кому будет интересно заниматься такими вопросами как - верстка frontend. В ответе пишите цену часа для ориентира. А так же ориентир по времени по фронт-за",
+      "budget": 30000,
+      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -219,6 +228,28 @@
       "beginnerFriendly": false
     },
     {
+      "id": "fl.ru-1cb462e8174bf1",
+      "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T14:44:40+00:00",
+      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
+      "budget": 900000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-67a70ac86e1134",
+      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
+      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T05:17:56+00:00",
+      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
       "id": "pishem24-41054",
       "source": "Пишем24",
       "url": "https://pishem24.ru/projects/doshkolnoe-obrazovanie/kontrolnaja-rabota/41054",
@@ -228,6 +259,83 @@
       "deadline": "2026-12-14",
       "budget": 5000,
       "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-f2d9fca998f914",
+      "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T06:08:41+00:00",
+      "summary": "Разработка Telegram-бота с AI-поиском автомобилей и запчастей Ищем разработчика для создания Telegram-бота с интегрированным искусственным интеллектом, предназначенного для...",
+      "budget": 10000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-52f5ca528c6d0a",
+      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
+      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T04:26:38+00:00",
+      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
+      "budget": 70000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-22738cf4d2a80b",
+      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-04T09:52:41+00:00",
+      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
+      "budget": 30000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-cf475442c82d51",
+      "title": "Сбор контактов",
+      "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-03T08:30:45+00:00",
+      "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b6d542a8a3c2e6",
+      "title": "Консультация Senior DevOps / сетевого инженера (Бюджет: 8 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531094/konsultatsiya-senior-devops---setevogo-injenera.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T21:13:55+00:00",
+      "summary": "Разрабатываем демонстрационный проект (сайт, Telegram-бот и Mini App). Нужна разовая консультация по облачной инфраструктуре веб-сервиса: выбор провайдера с учетом его правил,...",
+      "budget": 8000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-f5b3957049e43a",
+      "title": "Торговый бот для Санкт-Петербургской биржи",
+      "url": "https://www.fl.ru/projects/5531038/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T11:24:48+00:00",
+      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b8ca8b56dc67c5",
+      "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
+      "url": "https://www.fl.ru/projects/5531030/python-razrabotchik-fastapi-dorabotat-i-zadeploit-ii-bota-dlya-avito.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-30T10:33:01+00:00",
+      "summary": "Ищу Python-разработчика (уровень middle) для доработки и запуска ИИ-менеджера продаж для компании по кровельным материалам. Бот должен отвечать клиентам в чате Авито через LLM...",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
     }
   ]
