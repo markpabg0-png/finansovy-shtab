@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:00:12.606745+00:00",
+  "updatedAt": "2026-12-10T10:19:00.890802+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,39 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-da474556458ebe",
+      "title": "Создать сайт на WordPress - 125EUR",
+      "url": "https://freelancehunt.com/project/sozdat-sayt-na-wordpress/1668891.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T09:52:36+00:00",
+      "summary": "Здравствуйте! Ищу специалиста для создания простого сайта на WordPress. Сайт из 3 страниц. Без интернет-магазина, корзины и онлайн-оплаты. Современный, простой и удобный дизайн. Домен уже есть. Тексты, описания и фотографии предоставлю.",
+      "budget": 125,
+      "currency": "EUR",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-9aaa9e61630cec",
+      "title": "Создать простой сайт-визитку (лендинг) для проката велосипедов в Киеве - 1000UAH",
+      "url": "https://freelancehunt.com/project/zrobiti-prostiy-sayt-vizitivku-lending-dlya-prokatu/1668871.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T07:04:39+00:00",
+      "summary": "Добрый день! Нужно сделать простой, красивый и понятный одностраничный сайт для аренды велосипедов в Киеве. Я в технических моментах не разбираюсь, поэтому нужен специалист, который сделает всё «под ключ» (дизайн, сборка, запуск в интернете) и подскажет, что от меня нужно.Что должно быть на сайте: Красивая...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-a20ffa1cfcf02c",
+      "title": "Написать бота для распределения бюджета",
+      "url": "https://www.fl.ru/projects/5532035/napisat-bota-dlya-raspredeleniya-byudjeta.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T06:57:50+00:00",
+      "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "fl.ru-72820eb1fb71b6",
       "title": "На основе исследовательской работы разработать веб-приложение для анализа российского рынка EdTech",
@@ -38,17 +71,6 @@
       "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-584b21487b1e8c",
-      "title": "Платформа для обучения ИИ - 100USD",
-      "url": "https://freelancehunt.com/project/training-platform/1668835.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T20:03:51+00:00",
-      "summary": "Я возглавляю опытную команду разработчиков программного обеспечения с около 10 лет опыта в разработке полного стека. Мы ищем связь с инженером-программистом, базирующимся в США, который заинтересован в создании искреннего, долгосрочного профессионального партнерства. Мы занимаемся веб-разработкой,...",
-      "budget": 100,
-      "currency": "USD",
       "beginnerFriendly": false
     },
     {
@@ -85,34 +107,12 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-858bf1bb6a0f5a",
-      "title": "UI/UX-дизайн EasyGet: мобильное приложение и админсистема для логистики",
-      "url": "https://freelancehunt.com/project/ui-ux-dizayn-easyget-mobilniy-zastosunok-adminsistema/1668804.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T16:15:34+00:00",
-      "summary": "Перед началом сотрудничества необходимо выполнить тестовое задание. Пожалуйста, откликайтесь только если готовы его выполнить.Ищем UI/UX-дизайнера для EasyGet, сервиса доставки посылок из Китая. Нужно обновить визуальный гайдлайн, создать две дизайн-системы в Figma и разработать ключевые экраны для мобильного...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-1776f8e9e6e145",
       "title": "Новогоднее оформление сайта, ДЖУМЛА",
       "url": "https://freelancehunt.com/project/novogodnee-oformlenie-sayta-dzhumla/1668795.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-09T15:10:29+00:00",
       "summary": "Необходимо разработать и установить на действующий сайт stulnaprokat.com.ua временное новогоднее оформление, которое создаст у посетителей праздничное настроение и при этом органично впишется в существующий дизайн сайта. Оформление должно быть современным, аккуратным и ненавязчивым. Важно сохранить фирменный...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-acd02cc4f7eb39",
-      "title": "Доработать сайт",
-      "url": "https://freelancehunt.com/project/doopratsyuvati-sayt/1668779.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T13:26:59+00:00",
-      "summary": "Сайт https://polycarbonate.com.ua Основная задача - правильно настроить для индексации Что нужно сделать: - добавить правильные URL и автоматическую их генерацию - Настроить 301-редирект с: http://polycarbonate.com.ua/ http://www.polycarbonate.com.ua/ https://www.polycarbonate.com.ua/ На: https://polycarbonate.com.ua/...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -146,17 +146,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-09T10:30:15+00:00",
       "summary": "Техническое задание: редизайн сайта TENT.UA Необходимо выполнить редизайн и модернизацию сайта https://tent.ua/ с целью сделать его современным, удобным и презентабельным. Основной акцент нового сайта — тентовые ангары и каркасно-тентовые конструкции под ключ. То есть другие темы (автотенты, мягкие ПВХ...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-49e421293ca36c",
-      "title": "Обзвон базы из 100 лидов: B2B-менеджер по холодным звонкам",
-      "url": "https://freelancehunt.com/project/obdzvin-bazi-100-lidiv-b2b-menedzher/1668756.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T10:14:06+00:00",
-      "summary": "Ищем опытного специалиста по телемаркетингу для разового проекта по обзвону готовой B2B-базы. Нужно уверенно чувствовать себя в телефонных переговорах и уметь заинтересовать бизнес-клиентов услугой разработки сайта «под ключ». Задачи на проект: Осуществить холодные звонки по предоставленной B2B-базе...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -225,17 +214,6 @@
       "summary": "Разработка вебсайта для криптовалютного проекта Ищу опытного веб-разработчика или команду для создания современного, профессионального и безопасного вебсайта для нового криптовалютного проекта на базе блокчейна Ethereum. Проект предполагает 24-месячный период предварительной продажи токенов с последующим...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b8adb0381770ff",
-      "title": "Сайт интернет-магазина - 27000UAH",
-      "url": "https://freelancehunt.com/project/sayt-internet-magazinu/1668661.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T17:21:23+00:00",
-      "summary": "Техническое задание (ТЗ) для программиста 1. Общие требования и платформа  Назначение сайта: интернет-магазин издательства с поддержкой розничных заказов и оптовых/партнерских сценариев.  Адаптивность: корректное отображение на десктопах, планшетах и смартфонах (с акцентом на удобную мобильную навигацию...",
-      "budget": 27000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
