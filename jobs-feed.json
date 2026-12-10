@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:19:00.890802+00:00",
+  "updatedAt": "2026-12-10T14:08:22.224850+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -8,15 +8,48 @@
   "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-da474556458ebe",
-      "title": "Создать сайт на WordPress - 125EUR",
-      "url": "https://freelancehunt.com/project/sozdat-sayt-na-wordpress/1668891.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-9c3d745d1dc3a8",
+      "title": "Переформулировать текст",
+      "url": "https://freelancehunt.com/project/pereformulirovat-tekst/1668911.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T09:52:36+00:00",
-      "summary": "Здравствуйте! Ищу специалиста для создания простого сайта на WordPress. Сайт из 3 страниц. Без интернет-магазина, корзины и онлайн-оплаты. Современный, простой и удобный дизайн. Домен уже есть. Тексты, описания и фотографии предоставлю.",
-      "budget": 125,
-      "currency": "EUR",
-      "beginnerFriendly": true
+      "publishedAt": "2026-12-10T11:34:11+00:00",
+      "summary": "Добрый день! Необходимо переформулировать два файла с текстами для сайтов, каждый по 4300 слов. Один на эстонском, другой на русском. Через ИИ пробовали, получается слабый по уникальности текст. Нужно чтобы гуугл не считывал сайты как дубли",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-cbc38158a92df1",
+      "title": "Необходимо разработать контент-план для соцсетей генераторов",
+      "url": "https://freelancehunt.com/project/potribno-rozrobiti-kontent-plan-dlya-sots/1668908.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T11:25:53+00:00",
+      "summary": "разработка контент-плана для социальных сетей SMART GRID Необходимо разработать контент-план на один месяц для социальных сетей компании SMART GRID, которая занимается продажей генераторов, систем резервного питания, монтажом и сервисным обслуживанием оборудования. Сайт компании: https://smartgrid.org.ua/ Социальные...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-db721def842458",
+      "title": "Телеграм-бот для оплат и статусов заказов - 1000UAH",
+      "url": "https://freelancehunt.com/project/telegram-bot-dlya-oplat-statusiv-zamovlen/1668905.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T11:05:51+00:00",
+      "summary": "Бот в груповом чате Telegram выполняет команды по заказам у поставщика в Google-таблицах, проводит оплату, изменяет статус, показывает состояние заказа. Менеджерам не нужно открывать таблицу, а в чате остается видимый след, кто что провел. Пример работы: Команда в чате: /оплата A5555 12999 Ответ бота:...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-eccc7639fa70db",
+      "title": "Сбор семантического ядра с нуля и кластеризация",
+      "url": "https://freelancehunt.com/project/zbir-semantichnogo-yadra-nulya-ta/1668896.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T10:20:31+00:00",
+      "summary": "Название задания — Сбор семантического ядра с нуля и кластеризация для сайта вебстудии Ищу SEO-специалиста, который с нуля соберет, очистит и кластеризует семантическое ядро для сайта вебстудии. Нужно охватить главную страницу, все согласованные услуги и подуслуги, а также релевантные информационные...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-9aaa9e61630cec",
@@ -184,39 +217,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-b88655563aa839",
-      "title": "Автоматизация сайта и бизнес-процессов: онлайн-бронирование, оплата, CRM и коммуникация с клиентами",
-      "url": "https://freelancehunt.com/project/avtomatizatsiya-sayta-biznes-protsessov-onlayn-bronirovanie-oplata/1668718.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T23:54:28+00:00",
-      "summary": "Ищу специалиста по автоматизации бизнес-процессов и интеграции онлайн-сервисов для небольшой частной практики в сфере holistic wellness в Торонто, Канада. Исходные данные: Действующий англоязычный сайт:https://eemhealingarts.com Платформа: GoDaddy Websites + Marketing. Платёжная система: Square. ...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-ecace27852a048",
-      "title": "Специалист Meta Ads – эффективная реклама и увеличение продаж интернет-магазина с нижним бельем на",
-      "url": "https://freelancehunt.com/project/specjalista-meta-ads-skuteczna-reklama/1668709.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T22:39:32+00:00",
-      "summary": "Ищу специалиста по Meta Ads – интернет-магазин нижнего белья, немецкий рынок Ищу опытного специалиста по интернет-рекламе для бренда WACH – www.wachwaesche.com. Магазин работает на немецком рынке и предлагает женское и мужское нижнее белье, пижамы, халаты и чулочные изделия. Основная цель сотрудничества...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3de8508183b216",
-      "title": "Разработка вебсайта для криптовалютного проекта",
-      "url": "https://freelancehunt.com/project/rozrobka-vebsaytu-dlya-kriptovalyutnogo-proektu/1668697.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T20:45:33+00:00",
-      "summary": "Разработка вебсайта для криптовалютного проекта Ищу опытного веб-разработчика или команду для создания современного, профессионального и безопасного вебсайта для нового криптовалютного проекта на базе блокчейна Ethereum. Проект предполагает 24-месячный период предварительной продажи токенов с последующим...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-1cb462e8174bf1",
       "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
       "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
@@ -312,17 +312,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-11-30T11:24:48+00:00",
       "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b8ca8b56dc67c5",
-      "title": "Python-разработчик (FastAPI): доработать и задеплоить ИИ-бота для Авито",
-      "url": "https://www.fl.ru/projects/5531030/python-razrabotchik-fastapi-dorabotat-i-zadeploit-ii-bota-dlya-avito.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-30T10:33:01+00:00",
-      "summary": "Ищу Python-разработчика (уровень middle) для доработки и запуска ИИ-менеджера продаж для компании по кровельным материалам. Бот должен отвечать клиентам в чате Авито через LLM...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
