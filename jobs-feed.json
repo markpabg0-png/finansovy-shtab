@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:08:22.224850+00:00",
+  "updatedAt": "2026-12-10T17:52:37.456685+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,50 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-b5964c74b1b5d3",
+      "title": "Написать сайт на Claude Code",
+      "url": "https://freelancehunt.com/project/napisat-sayt-na-claude-code/1668956.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T17:24:01+00:00",
+      "summary": "Добрый день, есть задача сделать сайт, который будет фиксировать лиды с Фейсбука и передавать на наш сайт, где каждый менеджер сможет получить свой лид по кнопке. Написали небольшое ТЗ, что нам надо. Возможно, уже есть такое готовое решение или сервис, который может закрыть наш вопрос, что нам надо. ТЗ Необходимо...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-66242454016511",
+      "title": "Оценить, можно ли использовать существующего Telegram-бота для голосового оформления ветеринарного приема",
+      "url": "https://freelancehunt.com/project/otsiniti-chi-mozhna-vikoristati-nayavniy-telegram-bot/1668950.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T16:55:29+00:00",
+      "summary": "У нас есть Telegram-бот, который работает на нашем сервере: задает 18 вопросов, принимает голосовые ответы, преобразует их в текст и передает модели ИИ для анализа. Есть документация, которую предоставим выбранному исполнителю приватно. Хотим понять, можно ли использовать модули приема и распознавания...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-b7ac4d944482ec",
+      "title": "Ищу специалиста по Viber-маркетингу для привлечения новых покупателей",
+      "url": "https://freelancehunt.com/project/shukayu-spetsialista-viber-marketingu-dlya-zaluchennya/1668940.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T15:13:53+00:00",
+      "summary": "У меня интернет-магазин женской одежды, основной направление — женские джинсы. Широкий размерный ряд, в том числе модели больших размеров. Ищу специалиста, который поможет привлечь новых потенциальных покупателей в мою Viber-сообщество. Важно, чтобы это был опыт продвижения именно Viber-сообществ,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-fdd15d30227a9e",
+      "title": "Емайл рассылка по моей базе (США)",
+      "url": "https://freelancehunt.com/project/emayl-rassyilka-po-moey-baze-ssha/1668938.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T15:02:11+00:00",
+      "summary": "Добрый день. Есть база на 10тыс и еще одна база на 30тыс подписчиков с одного сайта (мой), хочу разослать для продажи услуг от лица другого сайта, чтобы про 1-й не знали.. Я хочу разослать около 5 писем каждому, первые прогревочные, а далее с cta. Есть домен (думаю лучше отправлять с почты домена?),...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-9c3d745d1dc3a8",
       "title": "Переформулировать текст",
@@ -173,50 +217,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-55ccccc2e859ec",
-      "title": "Редизайн сайта TENT.UA",
-      "url": "https://freelancehunt.com/project/redizayn-saytu-tent-ua/1668761.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T10:30:15+00:00",
-      "summary": "Техническое задание: редизайн сайта TENT.UA Необходимо выполнить редизайн и модернизацию сайта https://tent.ua/ с целью сделать его современным, удобным и презентабельным. Основной акцент нового сайта — тентовые ангары и каркасно-тентовые конструкции под ключ. То есть другие темы (автотенты, мягкие ПВХ...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8921b0a5104e06",
-      "title": "Линкбилдинг для сети fashion-сайтов в Европе - 20000UAH",
-      "url": "https://freelancehunt.com/project/linkbilding-dlya-merezhi-fashion-saytiv-evropi/1668746.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T09:44:50+00:00",
-      "summary": "Необходимо организовать активное наращивание ссылочной массы для сети fashion-агрегаторов на европейских рынках. Основные задачи: Анализ и отработка ссылочных профилей конкурентов. Поиск нестандартных, бесплатных и бюджетных источников ссылок. Outreach, гостевые посты, крауд, каталоги и другие методы...",
-      "budget": 20000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3592b72b1b18b5",
-      "title": "Создание сайта для компании (полный редизайн)",
-      "url": "https://freelancehunt.com/project/sozdanie-sayta-dlya-kompanii-polnyiy-redizayn/1668733.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T07:43:42+00:00",
-      "summary": "Ищем специалиста для создания нового или редизайна существующего сайта медиакомпании. Необходимо создать современный, стильный, визуально привлекательный сайт, объединяющий три направления компании. С главной страницы пользователь должен иметь возможность перейти в отдельный раздел каждого направления. Пожелания:...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-81b0e547dae56f",
-      "title": "Разработка двуязычного сайта на Wix для визового агентства в США",
-      "url": "https://freelancehunt.com/project/razrabotka-dvuyazyichnogo-sayta-na-wix-dlya/1668724.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T04:45:08+00:00",
-      "summary": "Ищу опытного специалиста из Украины для разработки сайта на платформе Wix для Amera Visa & Immigration Document Services (США). Сфера деятельности — услуги по подготовке визовых и иммиграционных документов. Домен ameravisa.com и аккаунт Wix уже имеются. Основные требования: Разработка современного,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-1cb462e8174bf1",
       "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
       "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
@@ -303,17 +303,6 @@
       "summary": "Разрабатываем демонстрационный проект (сайт, Telegram-бот и Mini App). Нужна разовая консультация по облачной инфраструктуре веб-сервиса: выбор провайдера с учетом его правил,...",
       "budget": 8000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-f5b3957049e43a",
-      "title": "Торговый бот для Санкт-Петербургской биржи",
-      "url": "https://www.fl.ru/projects/5531038/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-11-30T11:24:48+00:00",
-      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
