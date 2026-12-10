@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:01:10.135506+00:00",
+  "updatedAt": "2026-12-10T06:00:12.606745+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-72820eb1fb71b6",
+      "title": "На основе исследовательской работы разработать веб-приложение для анализа российского рынка EdTech",
+      "url": "https://www.fl.ru/projects/5531971/na-osnove-issledovatelskoy-rabotyi-razrabotat-veb-prilojenie-dlya-analiza-rossiyskogo-ryinka-edtech-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T05:55:00+00:00",
+      "summary": "EdTech Market Intelligence Dashboard Задача: разработать интерактивное веб-приложение на основе моей исследовательской работы по российскому рынку EdTech. Функционал: Анализ...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a193ddfa18b1ca",
+      "title": "Вебсайт компании производителя настольных игр",
+      "url": "https://freelancehunt.com/project/vebsayt-kompanii-proizvoditelya-nastolnyih-igr/1668862.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T05:27:35+00:00",
+      "summary": "Ищу профессиональную веб-студию для разработки сайта издателя настольных игр Компания Orange Dragon Games ищет опытную веб-студию, специализирующуюся на создании индивидуального дизайна и разработке сайтов на WordPress. Необходимо создать современный, стильный и визуально привлекательный информационный...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "fl.ru-c8660e3c6103bf",
       "title": "Создание бота или алгоритма для заполнения сайта",
@@ -214,17 +236,6 @@
       "summary": "Техническое задание (ТЗ) для программиста 1. Общие требования и платформа  Назначение сайта: интернет-магазин издательства с поддержкой розничных заказов и оптовых/партнерских сценариев.  Адаптивность: корректное отображение на десктопах, планшетах и смартфонах (с акцентом на удобную мобильную навигацию...",
       "budget": 27000,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-af259d030a4452",
-      "title": "Нужно визуально \"дополнить\" сайт + исправление - 25USD",
-      "url": "https://freelancehunt.com/project/nuzhno-vizualno-dopolnit-sayt-ispravlenie/1668650.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-08T16:02:50+00:00",
-      "summary": "Нужно визуально \"дополнить\" сайт + исправление. 1. Сайт визуально сырой нужно его допилить, нужно чтобы сами предложили варианты визуала. 2. Есть исправление на сайте, список приложу. Напишите, сколько времени займет всё и за сколько возьмёте за всю работу. сайт Vera-dermis.com",
-      "budget": 25,
-      "currency": "USD",
       "beginnerFriendly": false
     },
     {
