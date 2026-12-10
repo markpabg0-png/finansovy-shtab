@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:52:37.456685+00:00",
+  "updatedAt": "2026-12-10T21:37:15.830138+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,39 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-a258d6764147f3",
+      "title": "Поиск технических партнеров для AI и IT-агентства",
+      "url": "https://freelancehunt.com/project/poshuk-tehnichnih-partneriv-dlya-ta/1668982.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T20:49:35+00:00",
+      "summary": "BRIDGE ADVANTAGE AI — агентство в сфере искусственного интеллекта, разработки цифровых решений и автоматизации бизнес-процессов.Приглашаем квалифицированных IT-специалистов к долгосрочному сотрудничеству на проектной основе.Основные направления сотрудничества:– Разработка сайтов и интернет-магазинов. –...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-b8a1f2bb4167db",
+      "title": "Необходимо создать одностраничный адаптивный сайт по предоставленному референсу.",
+      "url": "https://freelancehunt.com/project/potribno-stvoriti-odnostorinkoviy-adaptivniy-sayt-za/1668961.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T18:33:56+00:00",
+      "summary": "Необходимо создать одностраничный адаптивный сайт по предоставленному референсу: светлый фон, минималистичный дизайн, логотип и кнопки с ссылками. Кнопки: WhatsApp, Telegram, основной Telegram-канал, канал со скидками, товары в наличии, комиссионная продажа. Ссылки предоставлю. Укажите в...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-88a90f633112c5",
+      "title": "Разработка вебсайта для онлайн-академии",
+      "url": "https://freelancehunt.com/project/rozrobka-vebsaytu-dlya-onlayn-akademiyi/1668960.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T17:56:25+00:00",
+      "summary": "Ищу опытного веб-разработчика или команду для создания современного профессионального веб-сайта онлайн-академии с интегрированной системой дистанционного обучения (LMS). Основная цель проекта — создать платформу, на которой пользователи смогут регистрироваться, выбирать и оплачивать учебные курсы,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-b5964c74b1b5d3",
       "title": "Написать сайт на Claude Code",
@@ -146,61 +179,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-12-09T23:31:58+00:00",
       "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ce19e987e898e6",
-      "title": "Спарсить данные с сайта",
-      "url": "https://freelancehunt.com/project/sparsit-dannyie-sayta/1668827.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T18:36:42+00:00",
-      "summary": "необходимо спарсить данные с одного сайта, информация на сайте в открытом доступе, необходимо спарсить данные с одного сайта, информация на сайте в открытом доступе, необходимо спарсить данные с одного сайта, информация на сайте в открытом доступе, необходимо спарсить данные с одного сайта, информация...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-5c66140fc14524",
-      "title": "База проверенных дропшиппинг-поставщиков Украины (товарка) — таблица с условиями",
-      "url": "https://freelancehunt.com/project/baza-perevirenih-dropshiping-postachalnikiv-ukrayini-tovarka/1668816.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T17:39:50+00:00",
-      "summary": "Мы — интернет-магазин товаров для дома и подарков. Работаем по дропшиппингу, трафик из Google Ads. Сейчас работаем с одним поставщиком и ищем еще — нужны топовые поставщики товара. ЗАДАЧА Собрать базу из 30+ украинских поставщиков, которые реально работают по дропшиппингу, и оформить ее в Google-таблицу....",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-578d82135314e3",
-      "title": "Настройка и ведение Meta ADS",
-      "url": "https://freelancehunt.com/project/nastroyka-vedenie-meta-ads/1668805.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T16:22:57+00:00",
-      "summary": "Сайт -- Под Турцию Онлайн бизнес-каталог компаний — каждая компания получает SEO-страницу с полным описанием, привилегиями, опциями и тарифами , а так же ссылками на свои соц сети, сайт и прочее. Сайт работает на 4 языках. Нужен маркетолог для продвижения проекта и привлечения платящих клиентов (компаний,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1776f8e9e6e145",
-      "title": "Новогоднее оформление сайта, ДЖУМЛА",
-      "url": "https://freelancehunt.com/project/novogodnee-oformlenie-sayta-dzhumla/1668795.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T15:10:29+00:00",
-      "summary": "Необходимо разработать и установить на действующий сайт stulnaprokat.com.ua временное новогоднее оформление, которое создаст у посетителей праздничное настроение и при этом органично впишется в существующий дизайн сайта. Оформление должно быть современным, аккуратным и ненавязчивым. Важно сохранить фирменный...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-79ebed4a28637f",
-      "title": "# UX/UI\\-дизайнер для международной веб\\-платформы",
-      "url": "https://freelancehunt.com/project/ux-ui-dizayner-dlya-mezhdunarodnoy-veb-platformyi/1668777.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-09T13:06:52+00:00",
-      "summary": "Ищем UX/UI-дизайнера для разработки адаптивного интерфейса международной платформы аквариумной тематики с элементами социальной сети и энциклопедии. Концепция проекта, предварительное техническое задание, визуальная стилистика и референсы экранов уже подготовлены. Предварительный объём — около 79...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
