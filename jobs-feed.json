@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:37:15.830138+00:00",
+  "updatedAt": "2026-12-11T02:00:24.167004+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-8575812a32bd31",
+      "title": "Beauty",
+      "url": "https://freelancehunt.com/project/beauty/1668995.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-10T22:15:39+00:00",
+      "summary": "Продвижение сайта, грамотная и продуктивная настройка рекламы в fb, insta.. Увеличение числа подписчиков, маркетинг, советы о продвижении своих beauty услуг, (обучение), продвижение салона, реклама сдачи арендных мест для парикмахеров..",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-a258d6764147f3",
       "title": "Поиск технических партнеров для AI и IT-агентства",
@@ -162,17 +173,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-a193ddfa18b1ca",
-      "title": "Вебсайт компании производителя настольных игр",
-      "url": "https://freelancehunt.com/project/vebsayt-kompanii-proizvoditelya-nastolnyih-igr/1668862.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T05:27:35+00:00",
-      "summary": "Ищу профессиональную веб-студию для разработки сайта издателя настольных игр Компания Orange Dragon Games ищет опытную веб-студию, специализирующуюся на создании индивидуального дизайна и разработке сайтов на WordPress. Необходимо создать современный, стильный и визуально привлекательный информационный...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
       "id": "fl.ru-c8660e3c6103bf",
       "title": "Создание бота или алгоритма для заполнения сайта",
       "url": "https://www.fl.ru/projects/5532026/sozdanie-bota-ili-algoritma-dlya-zapolneniya-sayta-.html",
@@ -273,14 +273,36 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-b6d542a8a3c2e6",
-      "title": "Консультация Senior DevOps / сетевого инженера (Бюджет: 8 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531094/konsultatsiya-senior-devops---setevogo-injenera.html",
+      "id": "fl.ru-b57921e540f228",
+      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
+      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
       "source": "FL.ru",
-      "publishedAt": "2026-11-30T21:13:55+00:00",
-      "summary": "Разрабатываем демонстрационный проект (сайт, Telegram-бот и Mini App). Нужна разовая консультация по облачной инфраструктуре веб-сервиса: выбор провайдера с учетом его правил,...",
-      "budget": 8000,
-      "currency": "RUB",
+      "publishedAt": "2026-11-22T08:51:16+00:00",
+      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-218d60836599f8",
+      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
+      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-20T06:10:37+00:00",
+      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-dc0c5cc297561f",
+      "title": "Логист-Бот WBLogistics",
+      "url": "https://www.fl.ru/projects/5529812/logist-bot-wblogistics.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-19T07:52:00+00:00",
+      "summary": "Ознакомится можно в прикрепленном файле",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
     }
   ]
