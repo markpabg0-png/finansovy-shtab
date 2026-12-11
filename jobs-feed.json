@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:56:39.248065+00:00",
+  "updatedAt": "2026-12-11T10:02:18.484448+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -10,23 +10,56 @@
   ],
   "jobs": [
     {
+      "id": "freelancehunt-6eb57f5eb7683e",
+      "title": "Разработка интернет-магазина продуктов (Wordpress/Opencart/Ocstore)",
+      "url": "https://freelancehunt.com/project/rozrobka-internet-magazinu-produktiv-wordpress-opencart-ocstore/1669037.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T09:36:08+00:00",
+      "summary": "Ищу исполнителя для разработки интернет-магазина. Пример сайта: https://syrokarpaty.com Задача: – нужно разработать такой же по структуре, но с другим дизайном, и будут другие товары. Структура каталога, товаров, способ заказа будет такой же. Но, на будущее нужно заложить возможность онлайн оплаты,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-d4e26c7ffb69ec",
+      "title": "Дизайн для лендинга (установка телевизоров и другая работа по дому)",
+      "url": "https://freelancehunt.com/project/dizayn-dlya-lendingu-ustanovka-televizoriv-ta/1669034.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T09:10:30+00:00",
+      "summary": "Нужен свежий и современный лендинг на одну страницу на тему установки телевизоров в Нью-Йорке и услуг мастера. Можно использовать ИИ, но делать это качественно. Рассматриваем вариант также готового сайта, сразу с кодом и дизайном. Предпочтение отдаем тем, кто скидывает примеры своих работ. У нас есть...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-2049696b634d01",
+      "title": "Shopify Developer - Клонирование и локализация интернет-магазина для рынка Польши",
+      "url": "https://freelancehunt.com/project/shopify-developer-klonirovanie-lokalizatsiya/1669032.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T09:05:25+00:00",
+      "summary": "Техническое задание: клонирование и адаптация Shopify-магазина под рынок Польши 1. Цель проекта Найти Shopify-разработчика, который сможет создать польскую версию нашего действующего украинского интернет-магазина на платформе Shopify. Важно: создавать новый сайт с нуля НЕ нужно! У нас уже есть полностью...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-72b8ed2d512e5e",
+      "title": "Сайт для квест-комнаты",
+      "url": "https://freelancehunt.com/project/sayt-dlya-kvest-komnatyi/1669020.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T07:20:44+00:00",
+      "summary": "Сделать похожий сайт на ingame.ee Сделать легкий, быстрый сайт для сбора заявок (лист ожидания) на квесты в реальности в Таллинне. • Референс структуры: ingame.ee (сетка, подача карточек квестов, разделы). • Уникальность: Новый логотип, своя цветовая гамма, уникальные тексты и фото (стоки / нейросети)....",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-8575812a32bd31",
       "title": "Beauty",
       "url": "https://freelancehunt.com/project/beauty/1668995.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-10T22:15:39+00:00",
       "summary": "Продвижение сайта, грамотная и продуктивная настройка рекламы в fb, insta.. Увеличение числа подписчиков, маркетинг, советы о продвижении своих beauty услуг, (обучение), продвижение салона, реклама сдачи арендных мест для парикмахеров..",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a258d6764147f3",
-      "title": "Поиск технических партнеров для AI и IT-агентства",
-      "url": "https://freelancehunt.com/project/poshuk-tehnichnih-partneriv-dlya-ta/1668982.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T20:49:35+00:00",
-      "summary": "BRIDGE ADVANTAGE AI — агентство в сфере искусственного интеллекта, разработки цифровых решений и автоматизации бизнес-процессов.Приглашаем квалифицированных IT-специалистов к долгосрочному сотрудничеству на проектной основе.Основные направления сотрудничества:– Разработка сайтов и интернет-магазинов. –...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -128,17 +161,6 @@
       "summary": "Бот в груповом чате Telegram выполняет команды по заказам у поставщика в Google-таблицах, проводит оплату, изменяет статус, показывает состояние заказа. Менеджерам не нужно открывать таблицу, а в чате остается видимый след, кто что провел. Пример работы: Команда в чате: /оплата A5555 12999 Ответ бота:...",
       "budget": 1000,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-eccc7639fa70db",
-      "title": "Сбор семантического ядра с нуля и кластеризация",
-      "url": "https://freelancehunt.com/project/zbir-semantichnogo-yadra-nulya-ta/1668896.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T10:20:31+00:00",
-      "summary": "Название задания — Сбор семантического ядра с нуля и кластеризация для сайта вебстудии Ищу SEO-специалиста, который с нуля соберет, очистит и кластеризует семантическое ядро для сайта вебстудии. Нужно охватить главную страницу, все согласованные услуги и подуслуги, а также релевантные информационные...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     },
     {
