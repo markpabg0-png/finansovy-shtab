@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:02:18.484448+00:00",
+  "updatedAt": "2026-12-11T13:58:53.753664+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -10,15 +10,48 @@
   ],
   "jobs": [
     {
-      "id": "freelancehunt-6eb57f5eb7683e",
-      "title": "Разработка интернет-магазина продуктов (Wordpress/Opencart/Ocstore)",
-      "url": "https://freelancehunt.com/project/rozrobka-internet-magazinu-produktiv-wordpress-opencart-ocstore/1669037.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-2a40cd3d670c1a",
+      "title": "Доработка посадочной страницы (сделать сегодня-завтра) - 1500UAH",
+      "url": "https://freelancehunt.com/project/dorabotka-posadochnoy-stranitsyi-sdelat/1669065.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-11T09:36:08+00:00",
-      "summary": "Ищу исполнителя для разработки интернет-магазина. Пример сайта: https://syrokarpaty.com Задача: – нужно разработать такой же по структуре, но с другим дизайном, и будут другие товары. Структура каталога, товаров, способ заказа будет такой же. Но, на будущее нужно заложить возможность онлайн оплаты,...",
+      "publishedAt": "2026-12-11T12:16:29+00:00",
+      "summary": "Техническое задание на доработку сайта https://www.rokla.shop/ru/ (UA и RU версии) Общее описание задачи Необходимо выполнить комплексную доработку посадочной страницы на украинской (/) и русской (/ru) версиях сайта. Цель правки — привести визуал карточек товаров к единому стандарту, исправить масштаб...",
+      "budget": 1500,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-6bd9d820d2aacc",
+      "title": "Перенос кода с Lovable на WordPress - 300PLN",
+      "url": "https://freelancehunt.com/project/przeniesienie-kodu-lovable-wordpress/1669062.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T11:58:53+00:00",
+      "summary": "Добрый день Ищу специалиста для постоянного сотрудничества на долгий срок для создания приложений и веб-сайтов. В настоящее время я сам создаю на lovable и мне нужно перенести на WordPress. Сайт www.trych.eu - вкладки предложение - публикации - отзывы - контактная форма",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-c8d271432d9262",
+      "title": "Отладить и довести до рабочего состояния Tampermonkey-тренажёр для Hyperliquid - 700UAH",
+      "url": "https://freelancehunt.com/project/otladit-dovesti-do-rabochego-sostoyaniya/1669056.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T11:24:06+00:00",
+      "summary": "Нужен разработчик JavaScript/Tampermonkey, который исправит и проверит скрипт-тренажёр для бумажной торговли на бирже Hyperliquid. Нужны ставки «Вверх/Вниз» по доступным монетам и активам, виртуальный стартовый баланс $62,483, выбор суммы и срока сделки, автоматический расчёт результата и сохранение...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-61d11bb61ccb74",
+      "title": "Ищу фрилансеров-тестировщиков для нового приложения Clientpaw - 1000UAH",
+      "url": "https://freelancehunt.com/project/shukayu-frilanseriv-testuvalnikiv-dlya-novogo-zastosunku-clientpaw/1669044.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-11T10:36:59+00:00",
+      "summary": "Я создал Clientpaw, веб-приложение для фрилансеров, которое показывает на одном экране, кто сколько должен, что в работе и что дальше. В нем можно вести клиентов, статусы проектов, счета, оплаты, расходы и часы. Что решает Clientpaw: Никто не \"забывает\" заплатить. Сразу видно, за какие выполненные...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-d4e26c7ffb69ec",
@@ -96,72 +129,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-66242454016511",
-      "title": "Оценить, можно ли использовать существующего Telegram-бота для голосового оформления ветеринарного приема",
-      "url": "https://freelancehunt.com/project/otsiniti-chi-mozhna-vikoristati-nayavniy-telegram-bot/1668950.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T16:55:29+00:00",
-      "summary": "У нас есть Telegram-бот, который работает на нашем сервере: задает 18 вопросов, принимает голосовые ответы, преобразует их в текст и передает модели ИИ для анализа. Есть документация, которую предоставим выбранному исполнителю приватно. Хотим понять, можно ли использовать модули приема и распознавания...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b7ac4d944482ec",
-      "title": "Ищу специалиста по Viber-маркетингу для привлечения новых покупателей",
-      "url": "https://freelancehunt.com/project/shukayu-spetsialista-viber-marketingu-dlya-zaluchennya/1668940.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T15:13:53+00:00",
-      "summary": "У меня интернет-магазин женской одежды, основной направление — женские джинсы. Широкий размерный ряд, в том числе модели больших размеров. Ищу специалиста, который поможет привлечь новых потенциальных покупателей в мою Viber-сообщество. Важно, чтобы это был опыт продвижения именно Viber-сообществ,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-fdd15d30227a9e",
-      "title": "Емайл рассылка по моей базе (США)",
-      "url": "https://freelancehunt.com/project/emayl-rassyilka-po-moey-baze-ssha/1668938.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T15:02:11+00:00",
-      "summary": "Добрый день. Есть база на 10тыс и еще одна база на 30тыс подписчиков с одного сайта (мой), хочу разослать для продажи услуг от лица другого сайта, чтобы про 1-й не знали.. Я хочу разослать около 5 писем каждому, первые прогревочные, а далее с cta. Есть домен (думаю лучше отправлять с почты домена?),...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-9c3d745d1dc3a8",
-      "title": "Переформулировать текст",
-      "url": "https://freelancehunt.com/project/pereformulirovat-tekst/1668911.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T11:34:11+00:00",
-      "summary": "Добрый день! Необходимо переформулировать два файла с текстами для сайтов, каждый по 4300 слов. Один на эстонском, другой на русском. Через ИИ пробовали, получается слабый по уникальности текст. Нужно чтобы гуугл не считывал сайты как дубли",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-cbc38158a92df1",
-      "title": "Необходимо разработать контент-план для соцсетей генераторов",
-      "url": "https://freelancehunt.com/project/potribno-rozrobiti-kontent-plan-dlya-sots/1668908.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T11:25:53+00:00",
-      "summary": "разработка контент-плана для социальных сетей SMART GRID Необходимо разработать контент-план на один месяц для социальных сетей компании SMART GRID, которая занимается продажей генераторов, систем резервного питания, монтажом и сервисным обслуживанием оборудования. Сайт компании: https://smartgrid.org.ua/ Социальные...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-db721def842458",
-      "title": "Телеграм-бот для оплат и статусов заказов - 1000UAH",
-      "url": "https://freelancehunt.com/project/telegram-bot-dlya-oplat-statusiv-zamovlen/1668905.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-10T11:05:51+00:00",
-      "summary": "Бот в груповом чате Telegram выполняет команды по заказам у поставщика в Google-таблицах, проводит оплату, изменяет статус, показывает состояние заказа. Менеджерам не нужно открывать таблицу, а в чате остается видимый след, кто что провел. Пример работы: Команда в чате: /оплата A5555 12999 Ответ бота:...",
-      "budget": 1000,
-      "currency": "UAH",
-      "beginnerFriendly": false
     },
     {
       "id": "pishem24-41054",
