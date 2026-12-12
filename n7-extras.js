@@ -63,14 +63,21 @@
  let pending=null;
  const aiNote=t=>note('n7AIAnswer',t);
  const fin=()=>read('financeData');
- function summary(){const entries=(fin().entries||[]).filter(e=>e.date===day()),inc=entries.filter(e=>e.type==='income').reduce((a,e)=>a+(Number(e.amount)||0),0),out=entries.filter(e=>['expense','payment'].includes(e.type)).reduce((a,e)=>a+(Number(e.amount)||0),0),shifts=(read('n7.dashboard.v1').shifts||[]).filter(x=>x.date===day());return 'Доходы '+fmt(inc)+' ₽; расходы и выплаты '+fmt(out)+' ₽; денежный итог '+fmt(inc-out)+' ₽; работа '+fmt(shifts.reduce((a,x)=>a+Number(x.meters||0),0))+' м.';}
+ function summary(){
+  const entries=(fin().entries||[]).filter(e=>e.date===day());
+  const sum=items=>items.reduce((a,e)=>a+(Number(e.amount)||0),0);
+  const income=entries.filter(e=>e.type==='income'),inc=sum(income);
+  const out=sum(entries.filter(e=>['expense','payment','aunt'].includes(e.type)));
+  const courier=sum(income.filter(e=>e.source==='courier'));
+  return 'Доходы '+fmt(inc)+' ₽, из них за доставки '+fmt(courier)+' ₽. Расходы и выплаты '+fmt(out)+' ₽. Итог '+fmt(inc-out)+' ₽.';
+ }
  function local(text){pending=null;$('n7AIConfirm').hidden=true;const t=text.toLowerCase();
- const m=t.match(/^(?:сделал|утеплил)\s+(\d+(?:[.,]\d+)?)\s*(?:м|метр[а-яё]*)\s+(?:за\s+)?(\d+(?:[.,]\d+)?)\s*(?:ч|час[а-яё]*)$/u);if(m){const meters=Number(m[1].replace(',','.')),hours=Number(m[2].replace(',','.')),rate=Number(read('n7.dashboard.v1').rate)||100;if(meters<=0||meters>100000||hours<=0||hours>24)return 'Проверь метры и часы.';pending={kind:'shift',meters,hours,rate};$('n7AIConfirm').hidden=false;return 'Смена: '+fmt(meters)+' м × '+fmt(rate)+' ₽ = '+fmt(meters*rate)+' ₽ начислено. Подтверди запись.';}
+ if(/достав|курьер/u.test(t)&&/\d/.test(t))return 'Внеси итог за день на главной в разделе «Доставки». Повторная запись за ту же дату заменит сумму.';
  const f=t.match(/^(получил|заработал|потратил)\s+(\d+(?:[.,]\d+)?)\s*(?:₽|руб(?:лей|ля)?\.?)?\s*(.*)$/u);if(f){const amount=Number(f[2].replace(',','.'));if(amount<=0||amount>1e8)return 'Проверь сумму.';pending={kind:f[1]==='потратил'?'expense':'income',amount,description:f[3]};$('n7AIConfirm').hidden=false;return 'Записать '+(pending.kind==='income'?'полученный доход':'расход')+' '+fmt(amount)+' ₽?';}
  if(/холодильник|продукт|покупк/.test(t))return 'Докупить на выбранный период:\n'+missing().map(([n,u,q])=>n+' — '+fmt(q)+' '+u).join('\n');if(/итог|отч[её]т|баланс|сколько.*заработ/.test(t))return summary();
- return 'Локальный режим понимает команды: «сделал 35 м за 8 ч», «получил 3500», «потратил 500 еда», «итоги дня», «что купить». Для свободного диалога подключи сервер ИИ.';}
+ return 'Локальный режим понимает команды: «получил 3500», «потратил 500 еда», «итоги дня», «что купить». Для свободного диалога подключи сервер ИИ.';}
  $('n7AIForm').onsubmit=e=>{e.preventDefault();aiNote(local($('n7AIInput').value.trim()));};
- $('n7AIConfirm').onclick=()=>{if(!pending)return;const x=pending;pending=null;$('n7AIConfirm').hidden=true;if(x.kind==='shift'){const a=read('n7.dashboard.v1');a.shifts=Array.isArray(a.shifts)?a.shifts:[];a.shifts.push({id:'n7-ai-'+crypto.randomUUID(),date:day(),meters:x.meters,hours:x.hours,rate:x.rate});write('n7.dashboard.v1',a);location.reload();return;}if(typeof data==='undefined'||!Array.isArray(data.entries)){aiNote('Финансовый журнал недоступен.');return;}data.entries.push({id:makeId(),type:x.kind,amount:x.amount,date:day(),note:x.description||'Запись через n7',...(x.kind==='expense'?{category:'Другое'}:{})});save();aiNote('Записано. '+summary());};
+ $('n7AIConfirm').onclick=()=>{if(!pending)return;const x=pending;pending=null;$('n7AIConfirm').hidden=true;if(typeof data==='undefined'||!Array.isArray(data.entries)){aiNote('Финансовый журнал недоступен.');return;}data.entries.push({id:makeId(),type:x.kind,amount:x.amount,date:day(),note:x.description||'Запись через n7',...(x.kind==='expense'?{category:'Другое'}:{})});save();aiNote('Записано. '+summary());};
  const endpointKey='n7.ai.endpoint.v1';
  const productionGateway='https://n7-private-gateway.nierolas.workers.dev';
  $('n7Endpoint').value=localStorage.getItem(endpointKey)||productionGateway;

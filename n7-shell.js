@@ -26,7 +26,7 @@
     displayBalance();
     $('n7CompactDebtValue').textContent = $('total').textContent;
     day = nowInMoscow();
-    // The existing marathon counts received income only, independently of shift accruals.
+    // The existing marathon counts received income only, including each courier day once.
     const received = data.entries.reduce((sum, entry) => {
       if (entry.type !== 'income' || !(entry.date >= start && entry.date <= end && entry.date <= day)) return sum;
       return sum + Math.max(0, Number(entry.amount) || 0);
@@ -34,18 +34,14 @@
     const percent = received / target * 100;
     const progress = Math.min(100, percent);
     const label = Math.round(received).toLocaleString('ru-RU') + ' ₽';
-    $('n7MissionReceived').textContent = label;
-    $('missionPercent').textContent = percent > 999 ? '999%+' : Math.round(percent) + '%';
-    $('n7MissionBar').style.strokeDashoffset = String(100 - progress);
-    $('n7MissionBar').style.visibility = progress ? 'visible' : 'hidden';
     $('marathonProgress').style.width = progress + '%';
     $('marathonValue').textContent = 'Получено ' + label + ' · ' + Math.round(percent) + '%';
     const days = Math.round((Date.parse(birthday) - Date.parse(day)) / 86400000);
     $('n7MissionDays').textContent = days > 0 ? 'До дня рождения ' + days + ' дн.' : days === 0 ? 'Сегодня день рождения!' : '';
-    document.querySelector('.marathon-date').textContent = day > end ? 'Декабрь 2026' : 'До 31 декабря';
+
   }
 
-  // Keep the existing page hooks (timer, diary, prayer, fridge) and provide a local back stack.
+  // Keep the existing page hooks (diary, prayer, fridge) and provide a local back stack.
   const previousShow = window.show;
   const historyStack = [];
   const roots = new Set([...document.querySelectorAll('.bottom-tabs button')].map(button => button.dataset.page));

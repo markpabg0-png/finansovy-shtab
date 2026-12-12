@@ -14,12 +14,20 @@
  function snapshot(){
   const date=today(),start='2026-12-08',end='2026-12-31';
   const within=d=>typeof d==='string'&&d>=start&&d<=end&&d<=date;
-  const dash=read('n7.dashboard.v1'),finance=read('financeData');
-  const shifts=list(dash.shifts),entries=list(finance.entries).filter(x=>within(x.date));
-  const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
-  return {version:1,updatedAt:Date.now(),date,metersToday:sum(shifts.filter(x=>x.date===date),x=>num(x.meters)),earnedToday:sum(shifts.filter(x=>x.date===date),x=>num(x.meters)*num(x.rate)),earned:sum(shifts.filter(x=>within(x.date)),x=>num(x.meters)*num(x.rate)),received:sum(entries.filter(x=>x.type==='income'),x=>num(x.amount)),spent:sum(entries.filter(x=>x.type==='expense'),x=>num(x.amount)),paid:sum(entries.filter(x=>x.type==='payment'),x=>num(x.amount))};
+  const ledger=list(read('financeData').entries);
+  const entries=ledger.filter(x=>within(x.date));
+  const sum=a=>a.reduce((s,x)=>s+num(x.amount),0);
+  const courier=x=>x.type==='income'&&x.source==='courier';
+  // Retain the numeric field required by older Scriptable installations.
+  return {version:1,mode:'courier',updatedAt:Date.now(),date,metersToday:0,
+    earnedToday:sum(ledger.filter(x=>courier(x)&&x.date===date)),
+    earned:sum(entries.filter(courier)),received:sum(entries.filter(x=>x.type==='income')),
+    spent:sum(entries.filter(x=>x.type==='expense')),paid:sum(entries.filter(x=>x.type==='payment'))};
  }
- function render(){const s=snapshot();summary.textContent='Сегодня: '+s.metersToday+' / 75 м · '+rub(s.earnedToday)+'\nНачислено за период: '+rub(s.earned)+'\nПолучено за период: '+rub(s.received)+'\nРасходы: '+rub(s.spent)+' · Погашено долгов: '+rub(s.paid);}
+ function render(){
+  const s=snapshot();
+  summary.textContent='Доставки сегодня · '+rub(s.earnedToday)+'\nДоставки за марафон · '+rub(s.earned)+'\nРасходы · '+rub(s.spent)+'\nПогашено долгов · '+rub(s.paid);
+ }
  btn.onclick=()=>{const url='scriptable:///run?scriptName='+encodeURIComponent('n7 test')+'&snapshot='+encodeURIComponent(JSON.stringify(snapshot()));location.href=url;};
- document.addEventListener('n7-finance-saved',render);document.addEventListener('visibilitychange',render);document.getElementById('n7ShiftForm')?.addEventListener('submit',()=>setTimeout(render,0));setInterval(render,5000);render();
+ document.addEventListener('n7-finance-saved',render);document.addEventListener('visibilitychange',render);window.addEventListener('storage',render);render();
 })();

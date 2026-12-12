@@ -44,7 +44,7 @@ h3 {font-weight:650;letter-spacing:-.025em}
 .n7-kicker,#fitness .fit-kicker {color:#ff8190;font-size:.75rem;letter-spacing:.085em;text-transform:uppercase}
 .n7-metric,#fitness .fit-metric,#fitness .deal-card {background:#170f15;border-color:var(--line)}
 .n7-note,.fit-note {font-size:.875rem}
-.n7-primary,#p2pCommit,#income button[onclick],#expenses button[onclick],#debts button[onclick="addDebt()"],#schedule button[onclick="addPlan()"],#n7TimerStart {
+.n7-primary,#p2pCommit,#income button[onclick],#expenses button[onclick],#debts button[onclick="addDebt()"],#schedule button[onclick="addPlan()"] {
   background:linear-gradient(115deg,#c72b45,#a71936);color:white;border-color:#d33953;
 }
 :is(#income,#expenses,#debts,#schedule)>.section>button[onclick] {width:100%;min-height:50px}
@@ -94,57 +94,76 @@ body[data-screen=more] #openSettings {color:var(--active)}
   border-radius:40px;color:#fff;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
 }
 .money-actions .icon {width:19px;height:19px;stroke-width:2.4}
-#home .money-actions button:first-child {background:#ffffffed;color:#28101a;border-color:transparent}
-#home .money-actions button:last-child {background:#432333a8}
-/* A single large tap target for the marathon and its progress. */
-.marathon {
-  width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;
-  text-align:left;padding:17px 17px 17px 20px;border:1px solid #693142;border-radius:24px;
-  background:radial-gradient(ellipse at 74% -40%,#ae284849,transparent 75%),linear-gradient(115deg,#401623,#2d121e 76%);
+
+/* The home screen has one place for each day's income. */
+.expense-shortcut {
+  display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;
+  padding:0 20px;border-radius:28px;border-color:#ffe6ee52;background:#38162695;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
 }
-.marathon-text {display:grid;min-width:0;gap:6px}
-.marathon-title {display:flex;align-items:center;gap:8px;font-size:1rem;font-weight:600;letter-spacing:-.02em}
-.marathon-title .icon {width:19px;height:19px;color:#ff7686;stroke-width:2}
-.marathon-title .icon:last-child {width:15px;height:15px;color:#de909f;margin-left:-5px}
-.marathon-amount {display:flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline;color:#e3bac6;font-size:.9375rem;font-weight:500}
-.marathon-amount strong {color:#fffbfa;font-size:clamp(1.5rem,6.5vw,2rem);font-weight:700;letter-spacing:-.04em;line-height:1.2}
-.marathon-date {color:#dbacb8;font-size:.8125rem;font-weight:400}
-.dial {position:relative;display:grid;place-items:center;flex:none;width:clamp(74px,22vw,98px);aspect-ratio:1}
-.dial svg {width:100%;height:100%;fill:none;position:absolute;inset:0}
-.dial b {font-weight:650;font-size:clamp(1rem,4.8vw,1.35rem);letter-spacing:-.04em}
-.dial-track {stroke:#743344;stroke-width:7}
-.dial-ticks {stroke:#f99bab80;stroke-width:3;stroke-dasharray:.46 1.54}
-#n7MissionBar {stroke:url(#arc);stroke-width:7;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .45s ease-out}
-/* Today */
-.today-title {display:flex;align-items:center;justify-content:space-between;margin:18px 0 2px}
-.today-title h2 {margin:0;font-size:1.4375rem;letter-spacing:-.035em}
-.today-title button {
-  display:flex;align-items:center;gap:3px;background:none;border:0;
-  color:var(--active);padding:0 0 0 10px;font-size:.875rem;
+.expense-shortcut .icon {width:18px;height:18px}
+.delivery {
+  margin-top:6px;border-radius:26px;padding:14px 20px 20px;
+  background:linear-gradient(122deg,#391520,#22121b 90%);border:1px solid #542331;
 }
-.today-title .icon {width:16px;height:16px;stroke-width:2}
-.daily-row,.row-main,.directory button {
-  display:flex;align-items:center;text-align:left;background:none;border:0;
-  gap:13px;border-radius:0;padding:0;color:var(--ink);font-weight:550;font-size:1.0625rem;letter-spacing:-.02em;
+.delivery-head,.delivery-head h2,.saved-line,.delivery-input,.date-picker,#deliveryRows button {
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
 }
-.daily-row,.directory button {width:100%;min-height:72px;padding:10px 0;border-bottom:1px solid #ffffff12}
-.daily-row:last-child,.directory button:last-child {border-bottom:0}
-.row-main {flex:1}
-.row-icon {flex:none;display:grid;place-items:center;width:42px;height:42px;background:#30171f;border-radius:15px;color:var(--active)}
-.row-icon .icon {width:22px;height:22px;stroke-width:1.8}
-.row-count,.row-main small {color:var(--muted);font-weight:400;letter-spacing:0;font-size:.9375rem}
-.row-count {margin-left:auto;text-align:right}
-.row-main small {display:block;margin-top:3px;font-size:.875rem}
-.daily-row>.icon:last-child,.directory .icon:last-child {width:17px;height:17px;stroke-width:1.8;color:#ad929e;margin-left:-8px}
-#n7HomeTimer {
-  font-size:.875rem;font-weight:600;line-height:1.25;color:white;letter-spacing:-.01em;
-  background:linear-gradient(115deg,#d82d4c,#b51a39);border:1px solid #e23653;
-  padding:9px 16px;min-height:44px;max-width:48%;border-radius:24px;
+.delivery-head h2 {margin:0;font-size:1.32rem;letter-spacing:-.035em;line-height:1.2}
+.delivery-head h2 .icon {width:27px;height:27px;color:var(--active)}
+.date-picker {
+  color:#efd3dd;min-height:44px;position:relative;font-size:.875rem;flex:none;
+  font-weight:500;cursor:pointer;
 }
-#n7HomeTimer::before {
-  display:inline-block;content:"";width:10px;height:12px;margin:0 8px -1px 0;background:currentColor;
-  clip-path:polygon(0 0,100% 50%,0 100%);
+.date-picker .icon {width:17px;height:17px}
+.date-picker input {
+  cursor:pointer;position:absolute;inset:0;opacity:0;height:100%;margin:0;padding:0;
 }
+.date-picker input::-webkit-calendar-picker-indicator {position:absolute;inset:0;height:100%;width:100%;margin:0;cursor:pointer}
+.date-picker:focus-within {outline:1px solid var(--active);outline-offset:3px;border-radius:8px}
+#deliveryForm {margin-top:16px}
+#deliveryForm label,.saved-line .muted {display:block;color:#dbb8c2;font-size:.9375rem}
+.delivery-input {border-bottom:1px solid #774152;margin:2px 0 20px;color:#dfb3bf}
+.delivery-input:focus-within {border-color:var(--active)}
+#deliveryAmount,#deliveryAmount:focus,.saved-line strong {
+  display:block;min-width:0;background:transparent;font-size:clamp(2rem,8vw,2.4rem);font-weight:650;
+  letter-spacing:-.035em;border:none;outline:0;box-shadow:none;padding:4px 0;margin:0;
+  color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.35;
+}
+#deliveryAmount::placeholder {color:#b48d9b}
+.delivery-input span {font-size:1.625rem;font-weight:550}
+#deliverySave {width:100%;min-height:51px;border:0;border-radius:16px;background:linear-gradient(112deg,#dd2b48,#bd1638);font-size:1rem;font-weight:600}
+#deliveryCancel {width:100%;background:none;border:0;color:#e3bac7;padding:8px 0 0}
+#deliverySaved {margin-top:16px}
+.saved-line>div {min-width:0}
+.saved-line button {padding:8px 14px;min-height:44px;border-radius:30px;background:#541f2d;border:1px solid #773145;font-size:.9rem;flex:none}
+#deliveryFeedback {margin:12px 0 0;color:#ffb1c2;font-size:.875rem}
+#deliveryFeedback:empty {display:none}
+.delivery-history-title h3 {margin:26px 0 6px;font-size:1.18rem;letter-spacing:-.025em}
+#deliveryRows button {
+  padding:10px 0;width:100%;min-height:56px;background:none;border:0;border-bottom:1px solid #ffffff14;
+  text-align:left;border-radius:0;font-weight:450;color:#d9c8cf;
+}
+#deliveryRows b {font-weight:600;color:var(--ink);margin-left:auto;text-align:right}
+#deliveryRows button::after {
+  content:"";width:7px;height:7px;transform:rotate(45deg);border-right:1.5px solid #b295a0;
+  border-top:1.5px solid #b295a0;flex:none;margin:0 4px 0 5px;
+}
+#deliveryMore {background:none;border:none;color:var(--active);margin-top:6px;padding:8px 0}
+.directory button {
+  display:flex;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid #ffffff12;
+  gap:13px;border-radius:0;padding:10px 0;color:var(--ink);font-weight:550;font-size:1.0625rem;letter-spacing:-.02em;width:100%;
+}
+.directory button:last-child {border-bottom:0}
+.directory .icon:last-child {width:17px;height:17px;stroke-width:1.8;color:#ad929e;margin-left:-7px}
+.day-links button {min-height:64px}
+.day-links button b {font-weight:500;color:#e7c9d2;font-size:.94rem}
+.day-links small {display:block;color:var(--muted);font-size:.8125rem;font-weight:400;margin-top:3px}
+#n7daily>h3 {font-size:1.22rem;margin:20px 0 3px}
+.day-report {margin:22px 0}
+.day-report summary {cursor:pointer;font-size:1.125rem;font-weight:600;min-height:46px;color:var(--active)}
+#p2p dl {display:grid;grid-template-columns:1fr minmax(0,auto);gap:8px}
+#p2p dd {text-align:right;margin:0}
 /* Tabs and secondary screens */
 .bottom-tabs {
   gap:0;min-height:calc(68px + var(--safe-bottom));border-color:#ffffff12;
@@ -164,7 +183,7 @@ body[data-screen=more] #openSettings {color:var(--active)}
 .directory button span {flex:1}
 .directory button b {max-width:46%;text-align:right}
 #n7modules h3 {margin:24px 0 0;color:var(--muted);font-size:.875rem;letter-spacing:0;font-weight:500}
-.balance-card,.goal-overview,#n7WorkTimer,#fitness .fit-hero,#fitness .life-hero {
+.balance-card,.goal-overview,#fitness .fit-hero,#fitness .life-hero {
   background:radial-gradient(ellipse at 100% -30%,#76233c80,transparent 65%),linear-gradient(145deg,#38141f,#1f141d);
   border-color:#532434;
 }
@@ -174,7 +193,6 @@ body[data-screen=more] #openSettings {color:var(--active)}
 #n7capital .money-actions button {flex:1}
 #n7capital .money-actions button:first-child {background:#ae203c}
 #n7capital h3 {font-size:1.3rem}
-#n7TimerClock {font-variant-numeric:tabular-nums;font-size:clamp(2.5rem,10vw,3.8rem)}
 #fitness .fit-metric strong {font-weight:650}
 #fitness .fit-tabs {display:flex;overflow-x:auto;gap:7px;scrollbar-width:none;padding:3px 1px}
 #fitness .fit-tabs::-webkit-scrollbar {display:none}
@@ -189,37 +207,20 @@ body[data-screen=more] #openSettings {color:var(--active)}
   .app-header {gap:0;min-height:58px;padding-block:6px}
   .app-header .wordmark {width:39px}
   .app-header #openCalendar {font-size:.8125rem;padding:0 2px}
-  .daily-row,.row-main,.directory button {gap:9px;font-size:1rem}
-  .daily-row {min-height:65px}
-  .row-icon {width:38px;height:38px;border-radius:13px}
-  .row-main small {font-size:.8125rem}
-  #n7HomeTimer {padding:8px 11px;font-size:.8125rem}
-  .marathon {padding:15px}
-  .marathon-amount {font-size:.875rem}
-  .marathon-title {gap:6px}
-  .marathon-text {gap:4px}
+  .directory button {gap:9px;font-size:1rem}
+  .delivery {padding:10px 14px 16px}
+  .delivery-head h2 {font-size:1.17rem}
+  .date-picker {font-size:.8125rem;gap:5px}
+  .delivery-head h2 .icon {width:22px;height:22px}
+  .saved-line strong {font-size:1.65rem}
 }
 @media(max-height:730px) {
   .overview {padding-top:2px;padding-bottom:19px}
   .amount {margin-bottom:18px}
-  .today-title {margin:10px 0 0}
-  .daily-row {min-height:60px;padding-block:6px}
-  .marathon {padding-block:12px}
+  #deliveryForm {margin-top:7px}
+  .delivery-input {margin-bottom:15px}
 }
-#n7HomeTimer[data-timing] {
-  white-space:pre-line;min-width:108px;padding:6px 12px;border-radius:17px;
-  color:#ffb5c2;border-color:#723043;background:#3a1422;line-height:1.28;
-}
-#n7HomeTimer[data-timing]::before {display:none}
-#n7CompactEarned {display:inline-block}
 #fitness .fit-tabs {position:relative;overscroll-behavior-x:contain}
-@media(max-width:370px) {
-  #n7HomeTimer::before {display:none}
-  #n7HomeTimer {padding-inline:10px}
-  .row-main small {letter-spacing:-.02em}
-}
 @media(max-width:345px) {
-  .row-main small {display:grid;gap:2px;font-size:0}
-  .row-main small span {font-size:.8125rem}
   .app-header #n7Back:not([hidden]) + .wordmark {display:none}
 }
