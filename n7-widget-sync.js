@@ -5,12 +5,12 @@
  const today=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'});
  const rub=x=>Math.round(x).toLocaleString('ru-RU')+' ₽';
  const card=document.createElement('div');card.className='section';
- const title=document.createElement('h3');title.textContent='N7 LIFE · Марафон';
+ const title=document.createElement('h3');title.textContent='Сводка для виджета';
  const summary=document.createElement('p');summary.style.whiteSpace='pre-line';
  const btn=document.createElement('button');btn.type='button';btn.className='n7-full';btn.textContent='Обновить виджет iPhone';
  const hint=document.createElement('small');hint.className='muted';hint.textContent='Передача сводки в Scriptable на этом устройстве. Сервер не нужен.';
  card.append(title,summary,btn,hint);
- const anchor=document.getElementById('n7TodayEarned')?.closest('.section');if(!anchor)return;anchor.after(card);
+ document.getElementById('n7marathon').append(card);
  function snapshot(){
   const date=today(),start='2026-12-08',end='2026-12-31';
   const within=d=>typeof d==='string'&&d>=start&&d<=end&&d<=date;

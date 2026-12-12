@@ -26,7 +26,12 @@
  const active=()=>get().timer||null;
  function elapsed(t,now=Date.now()){if(!t)return 0;return Math.max(0,n(t.elapsed)+(t.running?Math.max(0,now-n(t.since)):0));}
  function time(ms){let v=Math.floor(ms/1000);return [Math.floor(v/3600),Math.floor(v/60)%60,v%60].map(x=>String(x).padStart(2,'0')).join(':');}
- function timerUI(){const t=active(),ms=elapsed(t);$('n7TimerClock').textContent=time(ms);$('n7TimerState').textContent=t?(t.running?'Смена идёт':'Перерыв / пауза'):'Смена не запущена';$('n7TimerStart').disabled=!!t;$('n7TimerPause').disabled=!t||!t.running;$('n7TimerResume').disabled=!t||t.running;$('n7TimerFinish').disabled=!t;$('n7TimerCancel').disabled=!t;$('n7TimerMeters').disabled=!t;$('n7TimerRate').disabled=!!t;$('n7TimerEarn').textContent=rub((t?n(t.meters)*n(t.rate):0));$('n7HomeTimer').textContent=t?(t.running?'Смена · ':'Перерыв · ')+time(ms):'Начать смену';}
+ function timerUI(){const t=active(),ms=elapsed(t);$('n7TimerClock').textContent=time(ms);$('n7TimerState').textContent=t?(t.running?'Смена идёт':'Перерыв / пауза'):'Смена не запущена';$('n7TimerStart').disabled=!!t;$('n7TimerPause').disabled=!t||!t.running;$('n7TimerResume').disabled=!t||t.running;$('n7TimerFinish').disabled=!t;$('n7TimerCancel').disabled=!t;$('n7TimerMeters').disabled=!t;$('n7TimerRate').disabled=!!t;$('n7TimerEarn').textContent=rub((t?n(t.meters)*n(t.rate):0));
+  const timer=$('n7HomeTimer');
+  const label=t?(t.running?'Смена':'Перерыв')+'\n'+time(ms):'Начать смену';
+  if(timer.textContent!==label) timer.textContent=label;
+  timer.toggleAttribute('data-timing',Boolean(t));
+ }
  function timerInputs(){const t=active();$('n7TimerMeters').value=t?.meters??0;$('n7TimerRate').value=t?.rate??(n(read('n7.dashboard.v1').rate)||100);timerUI();}
  $('n7TimerStart').onclick=()=>{const rate=Number($('n7TimerRate').value);if(!positive(rate)||!$('n7TimerRate').checkValidity())return;const s=get();if(s.timer)return;s.timer={id:id(),date:date(),since:Date.now(),elapsed:0,running:true,meters:0,rate};if(set(s))timerInputs();};
  $('n7HomeTimer').onclick = () => {

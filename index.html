@@ -4,12 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>n7</title>
+<title>N7 · Личный штаб</title>
+<link rel="preload" href="./n7-ridge.webp" as="image">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="stylesheet" href="./interface.css?v=graphite-red-1">
-<meta name="theme-color" content="#18191c">
+<meta name="theme-color" content="#180b13">
 <style id="mass70-style">
-.bottom-tabs button{flex-basis:calc(var(--measure) / 5)}
 #fitness .fit-hero{background:linear-gradient(145deg,#39232a,#242529 75%);border-color:#65333e}
 #fitness .fit-kicker{color:var(--active);font-size:.77rem;letter-spacing:2px;font-weight:800}
 #fitness .fit-title{font-size:clamp(34px,10vw,50px);font-weight:800;letter-spacing:-2px;margin:5px 0}
@@ -163,9 +163,9 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 #fitness .life-summary b{text-align:right}
 #fitness .deal-actions{display:flex;gap:8px;flex-wrap:wrap}
 #fitness .deal-actions button{flex:1 1 115px;font-size:.84rem}
-#home .life-home{width:100%;text-align:left;background:linear-gradient(125deg,#38232b,#242529);border-color:#65333e;display:flex;align-items:center;gap:12px;padding:14px;margin-bottom:18px}
-#home .life-home span{flex:1;min-width:0}
-#home .life-home small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+#n7daily .life-home{width:100%;text-align:left;display:flex;align-items:center;gap:12px;padding:14px;margin-bottom:18px}
+#n7daily .life-home span{flex:1;min-width:0}
+#n7daily .life-home small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
 @media(min-width:650px){#fitness .fit-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:350px){#fitness .fit-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#fitness .life-grid{gap:7px}}
 </style>
@@ -182,14 +182,10 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 #fitness .shop-row[hidden]{display:none!important}
 </style>
 <style id="n7-dashboard-v1">
-.n7-brand{font-weight:900;font-size:26px;letter-spacing:-2px;font-style:italic;line-height:1}.n7-brand em{color:var(--active);font-style:inherit}
 .n7-kicker{font-size:.72rem;letter-spacing:1.6px;font-weight:800;color:var(--active)}
-.n7-hero{background:linear-gradient(145deg,#32232a,#242529 68%);border-color:#54343e}
 .n7-title{font-size:clamp(28px,8vw,42px);letter-spacing:-1.6px;font-weight:800;line-height:1.12;margin:6px 0}
 .n7-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .n7-grid>*{min-width:0}
-.n7-quick-actions{margin-bottom:12px}
-.n7-quick-actions button{min-height:48px}
 #n7HomeTimer{font-variant-numeric:tabular-nums}
 #n7PayStatus:empty{display:none}
 .n7-metric{display:block;text-align:left;background:#1b1c20;border:1px solid #3c3d42;border-radius:12px;padding:12px;min-width:0;max-width:100%;overflow-wrap:anywhere}
@@ -222,7 +218,6 @@ input[type=date]::-webkit-date-and-time-value,input[type=month]::-webkit-date-an
 :root{--bg:#111012;--surface:#20191d;--line:#46333c;--ink:#f4efeb;--muted:#b9aab1;--red:#78253d;--active:#e28ca2}
 .app-header,.bottom-tabs{background:#171216;border-color:#38262e}
 .section,.balance-card,.debt-chart,.debt-progress-card{border-color:#392830;border-radius:16px}
-.n7-hero{background:transparent;border:0;padding:12px 0}
 .n7-title{font-size:clamp(34px,9vw,48px);letter-spacing:-1.9px}
 .n7-kicker{color:#d991a4;letter-spacing:1.9px}
 .n7-metric,button{background:#271d23;border-color:#49333d}
@@ -234,48 +229,58 @@ button{transition:transform .14s ease,filter .14s ease}
 button:active:not(:disabled){transform:scale(.97)}
 body>section:not(.hidden){animation:n7-enter .24s ease-out}
 @keyframes n7-enter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-#home .n7-mission{background:linear-gradient(145deg,#60192d,#351923);border-color:#79334a;padding:20px}
-.n7-mission h3{font-size:30px;margin:6px 0 12px}.n7-mission strong{font-size:32px;font-variant-numeric:tabular-nums}
-.n7-mission .n7-track{background:#854456}.n7-mission .n7-track i{background:#f4c5d0}
-.n7-system{display:grid;gap:0}.n7-system button{display:flex;align-items:center;text-align:left;gap:12px;background:transparent;border:0;border-bottom:1px solid #392830;border-radius:0;padding:13px 4px;min-height:60px}
-.n7-system button:last-child{border:0}.n7-system small{display:block;color:var(--muted);font-weight:400}.n7-system b{letter-spacing:.7px}.n7-system .num{color:#d991a4;font-size:12px}.n7-system .arr{margin-left:auto;color:#d991a4}
-.n7-fold{margin:12px 0;border:1px solid #392830;border-radius:14px;padding:12px;background:#1a1519}.n7-fold>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#e3bac7;font-weight:650}.n7-fold>summary::after{content:'＋';margin-left:auto}.n7-fold[open]>summary::after{content:'−'}
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<style id="n7-compact-v2">
-#home{padding-top:12px}#home .n7-hero{margin:0 0 9px;padding:0}#home .n7-title{font-size:30px;margin:2px 0}#home .n7-hero .n7-kicker{font-size:10px}
-#home .n7-mission{padding:14px;margin-bottom:10px}#home .n7-mission h3{font-size:clamp(28px,8vw,38px);margin:7px 0}#home .n7-mission .n7-track{height:5px;margin:8px 0}
-#home .n7-mission small{font-size:12px;color:#e3bac7}
-.n7-compact-stats,.n7-compact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
-.n7-stat{text-align:left;padding:12px;min-width:0}.n7-stat b{display:block;font-size:clamp(16px,5vw,24px);margin:5px 0;overflow-wrap:anywhere}.n7-stat small{display:block;color:var(--muted);font-size:11px}
-.n7-compact-actions{grid-template-columns:2fr 1fr}.n7-module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:8px 0}
-.n7-module-grid button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:66px;padding:7px 3px;font-size:12px;font-weight:600;overflow-wrap:anywhere}.n7-module-grid button span{font-size:23px;color:#d991a4;line-height:1}
-.bottom-tabs button{flex-basis:calc(var(--measure) / 3);min-height:58px}.bottom-tabs [aria-current=page]{color:#e28ca2}
-</style>
-<style id="n7-refine-v3">
-body>section h2,body>section>h3{font-size:clamp(24px,6.6vw,32px);font-weight:650;letter-spacing:-.7px}
-h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spacing:1.2px}
-#home .n7-title{font-size:28px;font-weight:800}#home .n7-mission h3{font-weight:700;font-variant-numeric:tabular-nums}
-.n7-module-grid button{gap:7px;min-height:68px;background:#20191d;border-color:#392830}
-.n7-module-grid button .icon{width:24px;height:24px;color:#d991a4;stroke-width:1.6}
-.n7-module-grid button .n7-module-name{font-size:12px;line-height:1.2;color:var(--ink);font-weight:550}
-.n7-stat b{font-weight:650}.n7-fast-finance{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}
-.n7-fast-finance button{min-height:44px;background:transparent;font-size:13px;font-weight:550;color:#e3bac7}
-.bottom-tabs button{font-weight:500}.n7-metric strong{font-weight:650}
-#n7capital .actions button{font-size:16px;min-height:48px}
-</style>
+
 <style id="n7-recipes-css">.n7-recipes h3{margin:8px 0}.recipe-filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}.recipe-filters button{white-space:nowrap;flex:none;font-size:12px;padding:8px 12px}.recipe-filters [aria-pressed=true]{background:#78253d;color:white}.recipe-list{display:grid;gap:10px}.recipe-card{border:1px solid #49333d;border-radius:12px;overflow:hidden;background:#171216}.recipe-card summary{cursor:pointer;list-style:none}.recipe-card summary::-webkit-details-marker{display:none}.recipe-card img{width:100%;height:140px;object-fit:cover;display:block}.recipe-card img[hidden]{display:none!important}.recipe-card summary div{padding:12px}.recipe-card summary b{display:block;font-size:17px}.recipe-card summary small{color:var(--muted);display:block;margin-top:4px}.recipe-body{padding:0 12px 12px;line-height:1.55}.recipe-body h4{margin:10px 0 4px;color:#e3bac7}.recipe-body ul,.recipe-body ol{margin:4px 0;padding-left:22px}</style>
 <style id="n7-recipe-expand">.recipe-group>h4{font-size:15px;margin:18px 0 9px;color:#e3bac7}.recipe-card[hidden],.recipe-group[hidden]{display:none!important}.recipe-card summary{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;min-height:84px}.recipe-card img{height:92px;width:100%;object-fit:cover}.recipe-card summary div{padding:9px}.recipe-card summary b{font-size:15px}.recipe-card summary small{font-size:11px;line-height:1.45}</style>
 <style>.recipe-category{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}.recipe-category button{font-size:12px;padding:8px 3px;min-height:44px}.recipe-eat{padding:10px 12px;border-top:1px solid var(--line)}.recipe-eat label{display:flex;align-items:center;gap:12px;min-height:44px;color:var(--ink)}#fitness .recipe-eat input[type=checkbox]{width:24px!important;height:24px;min-width:24px;margin:0;accent-color:var(--active)}.n7-eaten-row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:8px 0}.n7-eaten-row button{font-size:12px}.recipe-card:not([open]) .recipe-eat{display:none}</style>
 <style>.recipe-eat select{width:auto;margin:0 0 0 auto;min-width:80px}.recipe-portion-kcal{display:block;color:var(--muted)}#n7WeekResult{display:grid;gap:8px;margin-top:12px}#n7StockResults p{margin:5px 0;font-size:13px}</style>
+<link rel="stylesheet" href="./n7-shell.css?v=1">
 </head>
-<body>
-<svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol></svg>
-<header class="app-header"><h1 class="n7-brand" aria-label="n7">n<em>7</em></h1><button id="closeApp" type="button" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></header>
-<nav class="bottom-tabs" aria-label="Разделы"><button data-page="home" onclick="show('home')" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Главная</span></button><button data-page="schedule" onclick="show('schedule')" ><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span>Платежи</span></button><button data-page="work" onclick="show('work')" ><svg class="icon" aria-hidden="true"><use href="#i-work"/></svg><span>Работа</span></button><button data-page="fitness" onclick="show('fitness')" ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5v14M3 8v8M18 5v14M21 8v8M6 12h12"/></svg><span>Спорт</span></button><button data-page="more" onclick="show('more')" ><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg><span>Ещё</span></button></nav>
+<body data-screen="home">
+<svg id="icon-set" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5 M5 10v11h5v-6h4v6h5V10"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><path d="M4 5h16q1 0 1 1v12q0 1-1 1H4q-1 0-1-1V6q0-1 1-1z M3 10h18"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2 M4 7h16q1 0 1 2v10q0 2-2 2H5q-2 0-2-2V9q0-2 1-2z M3 12q9 5 18 0"/></symbol><symbol id="i-more" viewBox="0 0 24 24"><path stroke-width="4" d="M4 12h.2m7.7 0h.2m7.7 0h.2"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 5h16v16H4z M8 3v4m8-4v4M4 10h16"/></symbol><symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17h18l1 3H2z M5 16V4h14v12"/></symbol><symbol id="i-expense" viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l3-10H6 M8 20h1m8 0h1"/></symbol><symbol id="i-reply" viewBox="0 0 24 24"><path d="M2 10 22 2l-5 20-6-7-4 4v-6z M7 13 22 2"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h16l-4-4 M21 17H5l4 4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="ui-home" viewBox="0 0 24 24"><path d="M3 10 10.7 3.6Q12 2.5 13.3 3.6L21 10v9a2 2 0 0 1-2 2h-4V15a3 3 0 0 0-6 0v6H5a2 2 0 0 1-2-2Z"/></symbol>
+<symbol id="ui-wallet" viewBox="0 0 24 24"><path d="M20 9V7H5a2 2 0 1 1 0-4h13v4M3 5v13a2 2 0 0 0 2 2h15v-4M21 11h-5a2 2 0 0 0 0 5h5z M16.5 13.5h.02"/></symbol>
+<symbol id="ui-work" viewBox="0 0 24 24"><path d="M5 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2 M3 11q9 5 18 0 M12 13v2"/></symbol>
+<symbol id="ui-grid" viewBox="0 0 24 24"><path d="M5 3h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M16 3h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M5 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Z M14 17.5h7m-3.5-3.5v7"/></symbol>
+<symbol id="ui-more" viewBox="0 0 24 24"><path d="M9.6 3.5 10 2h4l.5 2 2.5 1.5 2-.5 2 3.5-1.6 1.7v3.6l1.6 1.7-2 3.5-2-.5-2.5 1.5-.5 2h-4l-.5-2L7 18.5l-2 .5-2-3.5 1.6-1.7v-3.6L3 8.5 5 5l2 .5L9.5 4z M15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0"/></symbol>
+<symbol id="ui-eye" viewBox="0 0 24 24"><path d="M2 12Q6 5 12 5t10 7q-4 7-10 7T2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></symbol>
+<symbol id="ui-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="ui-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="ui-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="ui-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="ui-flag" viewBox="0 0 24 24"><path d="M5 21V4 M5 5c5-5 9 4 15-1v10c-6 5-10-4-15 1"/></symbol>
+<symbol id="ui-goal" viewBox="0 0 24 24"><path d="M21 11a9 9 0 1 1-8-8 M17 12a5 5 0 1 1-5-5 M12 12l8-8 M16 4h4v4"/></symbol>
+<symbol id="ui-prayer" viewBox="0 0 24 24"><path d="M20.9 14.6A9.2 9.2 0 0 1 9.4 3.1a9.2 9.2 0 1 0 11.5 11.5Z M17 3v5m-2.5-2.5h5"/></symbol>
+<symbol id="ui-food" viewBox="0 0 24 24"><path d="M4 3v5c0 4 6 4 6 0V3M7 3v18 M19 21V3c-3 2-4 6-4 10h4"/></symbol>
+<symbol id="ui-fitness" viewBox="0 0 24 24"><path d="M3 9v6 M6 6v12 M18 6v12 M21 9v6 M6 12h12"/></symbol>
+<symbol id="ui-chart" viewBox="0 0 24 24"><path d="M4 20V4 M4 20h17 M8 16v-4 M13 16V8 M18 16V5"/></symbol>
+<symbol id="ui-assistant" viewBox="0 0 24 24"><path d="m10 4 2.5 7L19 13.5 12.5 16 10 22l-2.5-6L1 13.5 7.5 11zM19 2v6m-3-3h6"/></symbol>
+<symbol id="ui-pantry" viewBox="0 0 24 24"><path d="M4 7h16v13H4z M3 3h18v4H3z M9 11h6"/></symbol>
+<symbol id="ui-rest" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 9 9 0 1 0-9-9 M12 7v5l3 2"/></symbol>
+<symbol id="ui-daily" viewBox="0 0 24 24"><path d="M8 5H5v16h14V5h-3 M8 3h8v4H8z M8 14l3 3 5-6"/></symbol>
+<symbol id="ui-scan" viewBox="0 0 24 24"><path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3m0 8v3q0 2-2 2h-3m-8 0H5q-2 0-2-2v-3m0-4h18M8 8h8M8 16h6"/></symbol>
+<symbol id="ui-credit" viewBox="0 0 24 24"><path d="M3 7q0-2 2-2h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2zM3 10h18M7 15h3"/></symbol>
+<symbol id="ui-qibla" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-2 6-6 2 2-6z"/></symbol>
+</svg>
+<header class="app-header">
+  <button type="button" id="n7Back" aria-label="Назад" hidden><svg class="icon" aria-hidden="true"><use href="#ui-back"/></svg></button>
+  <h1 class="wordmark" aria-label="N7"><svg viewBox="0 0 58 26" aria-hidden="true"><path fill="currentColor" d="M0 26 6 0h8l8 14L25 0h8l-6 26h-8l-8-14-3 14z"/><path fill="#ff495e" d="M35 0h23l-1.5 6L40 26H30L47 7H33Z"/></svg></h1>
+  <button type="button" id="openCalendar" onclick="show('n7calendar')" aria-label="Открыть планы"><time id="n7Date"></time></button>
+  <button type="button" id="openSettings" aria-label="Настройки" onclick="show('more')"><svg class="icon" aria-hidden="true"><use href="#ui-more"/></svg></button>
+  <button type="button" id="closeApp" aria-label="Закрыть" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+</header>
+<nav class="bottom-tabs" aria-label="Разделы">
+  <button type="button" data-page="home" onclick="show('home')"><svg class="icon" aria-hidden="true"><use href="#ui-home"/></svg><span>Главная</span></button>
+  <button type="button" data-page="n7capital" onclick="show('n7capital')"><svg class="icon" aria-hidden="true"><use href="#ui-wallet"/></svg><span>Финансы</span></button>
+  <button type="button" data-page="work" onclick="show('work')"><svg class="icon" aria-hidden="true"><use href="#ui-work"/></svg><span>Работа</span></button>
+  <button type="button" data-page="n7modules" onclick="show('n7modules')"><svg class="icon" aria-hidden="true"><use href="#ui-grid"/></svg><span>Модули</span></button>
+</nav>
 
 <section id="more" class="hidden">
-<h2>Ещё</h2><div class="section"><div class="n7-grid"><button onclick="show('n7assistant')">n7 AI</button><button onclick="show('pantry')">Холодильник</button><button onclick="show('n7receipt')">Сканер чеков</button><button onclick="show('qibla')">Кибла</button></div></div><div class="section" id="n7CloudPanel"><div class="n7-kicker">n7 CLOUD</div><h3>Облако Telegram</h3><p class="n7-note">Копии финансов, спорта, работы, холодильника, задач и календаря намазов. Согласие обязательно; это не сквозное шифрование.</p><p id="n7CloudInfo" class="muted"></p><label class="n7-check"><input id="n7CloudConsent" type="checkbox"><span>Разрешаю хранить мои записи в Telegram</span></label><div class="n7-grid"><button id="n7CloudCheck" type="button">Проверить</button><button id="n7CloudSave" type="button">Сохранить копию</button><button id="n7CloudLoad" type="button">Восстановить</button><button id="n7CloudPrev" type="button">Предыдущая копия</button></div><label class="n7-check"><input id="n7CloudAuto" type="checkbox"><span>Автосохранение при открытом n7</span></label><p class="n7-note" id="n7CloudStatus" role="status">На новом устройстве сначала восстанови копию. При конфликте выбери версию вручную.</p><button id="n7CloudUndo" type="button" class="n7-full">Отменить восстановление</button><button id="n7CloudExport" type="button" class="n7-full">Экспорт JSON</button><button id="n7CloudDelete" type="button" class="n7-full danger">Удалить облачные копии</button></div><div class="section"><div class="n7-kicker">n7 REMINDERS</div><h3>Уведомления</h3><label class="n7-check"><input type="checkbox" id="n7ReminderEnable"><span>Напоминать о намазе внутри открытого n7</span></label><button id="n7WriteAccess" type="button" class="n7-full">Разрешить сообщения от бота</button><button id="n7TestMessage" type="button" class="n7-full">Тест сообщения в чат</button><p class="n7-note" id="n7ReminderStatus" role="status">Для теста сообщения подключи сервер в n7 AI. Расписание сообщений настраивается в разделе «Намаз».</p></div><div class="tool-links"><button onclick="show('food')">Перекус</button></div><h3>P2P-калькулятор · RUB / USDT</h3>
+<h2>Настройки</h2><div class="section"><div class="n7-grid"><button onclick="show('n7assistant')">n7 AI</button><button onclick="show('pantry')">Холодильник</button><button onclick="show('n7receipt')">Сканер чеков</button><button onclick="show('qibla')">Кибла</button></div></div><div class="section" id="n7CloudPanel"><div class="n7-kicker">n7 CLOUD</div><h3>Облако Telegram</h3><p class="n7-note">Копии финансов, спорта, работы, холодильника, задач и календаря намазов. Согласие обязательно; это не сквозное шифрование.</p><p id="n7CloudInfo" class="muted"></p><label class="n7-check"><input id="n7CloudConsent" type="checkbox"><span>Разрешаю хранить мои записи в Telegram</span></label><div class="n7-grid"><button id="n7CloudCheck" type="button">Проверить</button><button id="n7CloudSave" type="button">Сохранить копию</button><button id="n7CloudLoad" type="button">Восстановить</button><button id="n7CloudPrev" type="button">Предыдущая копия</button></div><label class="n7-check"><input id="n7CloudAuto" type="checkbox"><span>Автосохранение при открытом n7</span></label><p class="n7-note" id="n7CloudStatus" role="status">На новом устройстве сначала восстанови копию. При конфликте выбери версию вручную.</p><button id="n7CloudUndo" type="button" class="n7-full">Отменить восстановление</button><button id="n7CloudExport" type="button" class="n7-full">Экспорт JSON</button><button id="n7CloudDelete" type="button" class="n7-full danger">Удалить облачные копии</button></div><div class="section"><div class="n7-kicker">n7 REMINDERS</div><h3>Уведомления</h3><label class="n7-check"><input type="checkbox" id="n7ReminderEnable"><span>Напоминать о намазе внутри открытого n7</span></label><button id="n7WriteAccess" type="button" class="n7-full">Разрешить сообщения от бота</button><button id="n7TestMessage" type="button" class="n7-full">Тест сообщения в чат</button><p class="n7-note" id="n7ReminderStatus" role="status">Для теста сообщения подключи сервер в n7 AI. Расписание сообщений настраивается в разделе «Намаз».</p></div><div class="tool-links"><button onclick="show('food')">Перекус</button></div><h3>P2P-калькулятор · RUB / USDT</h3>
 <form id="p2pForm" class="section">
 <label for="p2pCapital">Сумма покупки, ₽</label>
 <input id="p2pCapital" type="number" step="0.01" min="0.01" inputmode="decimal" placeholder="10 000" required>
@@ -313,24 +318,112 @@ h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spaci
 <button id="recordReplyFee" type="button">Записать расход 80 ₽</button>
 </div>
 </section>
-<section id="home">
-<div class="section n7-hero"><div class="n7-line"><div><div class="n7-kicker">n7 / ЛИЧНЫЙ ШТАБ</div><div class="n7-title">Мой день</div></div><small class="muted" id="n7Date"></small></div><p class="muted" style="margin:0">Вера · дисциплина · развитие</p></div>
-<div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-line" style="margin-top:8px"><h3 style="margin:0">Намаз</h3><b class="n7-gold" id="n7HomePrayerCount">0 / 5</b></div><div class="n7-track"><i id="n7HomePrayerBar"></i></div><p id="n7HomeNext" class="muted" style="margin:5px 0 0">Настрой расписание молитв</p><button class="n7-full" type="button" onclick="show('prayer')">Открыть намаз</button></div>
-<div class="n7-grid n7-quick-actions" aria-label="Быстрые действия">
-<button type="button" class="n7-primary" onclick="show('expenses');document.getElementById('expenseAmount').focus()">Записать расход</button>
-<button type="button" id="n7HomeTimer">Начать смену</button>
+<section id="home" aria-label="Главная">
+  <div class="overview">
+    <button id="balanceVisibility" type="button" aria-label="Скрыть баланс" aria-pressed="false">Баланс <svg class="icon" aria-hidden="true"><use href="#ui-eye"/></svg></button>
+    <div id="homeBalance" class="amount">0 ₽</div>
+    <div class="money-actions">
+    <button type="button" onclick="show('income');document.getElementById('incomeAmount').focus()"><svg class="icon" aria-hidden="true"><use href="#ui-plus"/></svg>Доход</button>
+    <button type="button" onclick="show('expenses');document.getElementById('expenseAmount').focus()"><svg class="icon" aria-hidden="true"><use href="#ui-minus"/></svg>Расход</button>
+  </div>
+  </div>
+  <button type="button" class="marathon" onclick="show('n7marathon')">
+    <span class="marathon-text">
+      <span class="marathon-title"><svg class="icon" aria-hidden="true"><use href="#ui-flag"/></svg>Марафон <svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></span>
+      <span class="marathon-amount"><strong id="n7MissionReceived">0 ₽</strong> <span>из 275 000 ₽</span></span>
+      <span class="marathon-date">До 31 декабря</span>
+    </span>
+    <span class="dial">
+      <svg viewBox="0 0 96 96" aria-hidden="true">
+        <defs><linearGradient id="arc" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ff8988"/><stop offset="1" stop-color="#fa254d"/></linearGradient></defs>
+        <circle cx="48" cy="48" r="44" class="dial-ticks" pathLength="120"/>
+        <circle cx="48" cy="48" r="36" class="dial-track"/>
+        <circle cx="48" cy="48" r="36" id="n7MissionBar" pathLength="100" transform="rotate(-90 48 48)"/>
+      </svg>
+      <b id="missionPercent">0%</b>
+    </span>
+  </button>
+  <div class="today-title"><h2>Сегодня</h2><button type="button" onclick="show('n7daily')">Мой день <svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button></div>
+  <div class="daily-row">
+    <button type="button" class="row-main" onclick="show('work')">
+      <span class="row-icon"><svg class="icon" aria-hidden="true"><use href="#ui-work"/></svg></span>
+      <span>Смена<small><span id="n7CompactMeters"></span> · <span id="n7CompactEarned"></span></small></span>
+    </button>
+    <button type="button" id="n7HomeTimer">Начать смену</button>
+  </div>
+  <button type="button" class="daily-row" onclick="show('prayer')">
+    <span class="row-icon"><svg class="icon" aria-hidden="true"><use href="#ui-prayer"/></svg></span>
+    <span>Намаз</span><span class="row-count" id="todayPrayers"></span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg>
+  </button>
+  <button type="button" class="daily-row" onclick="show('fitness');document.querySelector('[data-fit-tab=food]').click()">
+    <span class="row-icon"><svg class="icon" aria-hidden="true"><use href="#ui-food"/></svg></span>
+    <span>Питание</span><span class="row-count" id="todayFood"></span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg>
+  </button>
+</section>
+<section id="n7modules" class="hidden">
+<h2>Модули</h2>
+<h3>Деньги и работа</h3>
+<div class="directory">
+  <button type="button" onclick="show('n7capital')"><svg class="icon" aria-hidden="true"><use href="#ui-wallet"/></svg><span>Финансы</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('work')"><svg class="icon" aria-hidden="true"><use href="#ui-work"/></svg><span>Работа</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7marathon')"><svg class="icon" aria-hidden="true"><use href="#ui-flag"/></svg><span>Марафон</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7goals')"><svg class="icon" aria-hidden="true"><use href="#ui-goal"/></svg><span>Цели</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7analytics')"><svg class="icon" aria-hidden="true"><use href="#ui-chart"/></svg><span>Аналитика</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7receipt')"><svg class="icon" aria-hidden="true"><use href="#ui-scan"/></svg><span>Сканер чеков</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
 </div>
-<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7assistant')"><small>n7 AI</small><strong>Помощник</strong></button><button type="button" class="n7-metric" onclick="show('pantry')"><small>n7 MASS</small><strong>Запасы</strong></button></div><div class="section"><div class="n7-kicker">n7 WORK</div><div class="n7-line"><h3 style="margin:8px 0">Рабочая цель</h3><button type="button" class="n7-compact" onclick="show('work');document.getElementById('n7Shift').scrollIntoView({block:'start'})">Записать смену</button></div><div class="n7-grid"><div class="n7-metric"><small>Начислено сегодня</small><strong id="n7TodayEarned">0 ₽</strong></div><div class="n7-metric"><small>Выполнено</small><strong id="n7TodayMeters">0 м</strong></div></div><div class="n7-track"><i id="n7WorkBar"></i></div><small class="muted" id="n7WorkGoal"></small></div>
-<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=food]').click()"><small>n7 MASS · Питание</small><strong id="n7Food">0 ккал</strong><small id="n7FoodGoal">Цель 3100 ккал</small></button><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=weight]').click()"><small>n7 MASS · Вес</small><strong id="n7Weight">—</strong><small>Дневник веса</small></button><button type="button" class="n7-metric" onclick="show('income')"><small>Получено сегодня</small><strong id="n7CashIn">0 ₽</strong></button><button type="button" class="n7-metric" onclick="show('expenses')"><small>Расходы сегодня</small><strong id="n7CashOut">0 ₽</strong></button></div>
-<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7goals')"><small>n7 GOALS</small><strong>Цели</strong></button><button type="button" class="n7-metric" onclick="show('n7calendar')"><small>n7 CALENDAR</small><strong>Планы</strong></button><button type="button" class="n7-metric" onclick="show('n7recovery')"><small>n7 RECOVERY</small><strong>Отдых</strong></button><button type="button" class="n7-metric" onclick="show('n7analytics')"><small>n7 ANALYTICS</small><strong>Итоги</strong></button></div><div class="section"><h3>Задачи дня</h3><div id="n7Tasks"></div><small class="muted" id="n7TaskCount"></small></div>
-<div class="section"><h3>Итоги дня</h3><div id="n7Report"></div><button type="button" class="n7-full" id="n7CopyReport">Скопировать отчёт</button><p class="n7-note" id="n7ReportStatus" role="status">Отчёт формируется из локальных записей; в Telegram автоматически не отправляется.</p></div>
+<h3>На каждый день</h3>
+<div class="directory">
+  <button type="button" onclick="show('n7daily')"><svg class="icon" aria-hidden="true"><use href="#ui-daily"/></svg><span>Мой день</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7calendar')"><svg class="icon" aria-hidden="true"><use href="#ui-calendar"/></svg><span>Планы</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('prayer')"><svg class="icon" aria-hidden="true"><use href="#ui-prayer"/></svg><span>Намаз</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('qibla')"><svg class="icon" aria-hidden="true"><use href="#ui-qibla"/></svg><span>Кибла</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('fitness')"><svg class="icon" aria-hidden="true"><use href="#ui-fitness"/></svg><span>Здоровье и питание</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('pantry')"><svg class="icon" aria-hidden="true"><use href="#ui-pantry"/></svg><span>Запасы</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7recovery')"><svg class="icon" aria-hidden="true"><use href="#ui-rest"/></svg><span>Отдых</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+</div>
+<h3>Сервисы</h3>
+<div class="directory">
+  <button type="button" onclick="show('n7assistant')"><svg class="icon" aria-hidden="true"><use href="#ui-assistant"/></svg><span>N7 AI</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('more')"><svg class="icon" aria-hidden="true"><use href="#ui-more"/></svg><span>Настройки</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+</div>
+</section>
+<section id="n7marathon" class="hidden">
+<h2>Марафон</h2>
+<div class="section goal-overview">
+  <span class="muted">Цель с 8 по 31 декабря 2026</span>
+  <div class="total">275 000 ₽</div>
+  <div class="n7-track"><i id="marathonProgress"></i></div>
+  <strong id="marathonValue"></strong>
+  <p class="n7-note" id="n7MissionDays"></p>
+</div>
+</section>
+<section id="n7capital" class="hidden">
+<h2>Финансы</h2>
 <div class="balance-card">
 <div class="balance-label">Баланс по записям</div>
 <strong id="cashBalance">0 ₽</strong>
 <button class="next-payment" onclick="show('schedule')"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span>Ближайший платёж</span><span class="next-value"><b id="nextAmount"></b><small id="nextDate">Запланировать</small></span></button>
 </div>
-<div class="actions"><button onclick="show('income')">+ Доход</button><button onclick="show('expenses')">− Расход</button></div><button type="button" class="n7-full" onclick="show('n7receipt')">📷 Сканировать чек</button>
-<button type="button" class="section life-home" onclick="show('fitness');document.querySelector('[data-fit-tab=today]').click()"><span><b>⚡ MASS 70 — мой день</b><small>Питание, тренировки, покупки и акции</small></span>›</button><h3>Последние операции</h3><div class="activity" id="recent"></div>
+
+<div class="money-actions">
+    <button type="button" onclick="show('income')"><svg class="icon" aria-hidden="true"><use href="#ui-plus"/></svg>Доход</button>
+    <button type="button" onclick="show('expenses')"><svg class="icon" aria-hidden="true"><use href="#ui-minus"/></svg>Расход</button>
+  </div>
+<div class="directory">
+  <button type="button" onclick="show('debts')"><svg class="icon" aria-hidden="true"><use href="#ui-credit"/></svg><span>Остаток долгов</span><b id="n7CompactDebtValue"></b><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('schedule')"><svg class="icon" aria-hidden="true"><use href="#ui-calendar"/></svg><span>Платежи</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+  <button type="button" onclick="show('n7receipt')"><svg class="icon" aria-hidden="true"><use href="#ui-scan"/></svg><span>Сканировать чек</span><svg class="icon" aria-hidden="true"><use href="#ui-chev"/></svg></button>
+</div>
+<h3>Последние операции</h3><div class="activity" id="recent"></div>
+</section>
+<section id="n7daily" class="hidden">
+<h2>Мой день</h2>
+<div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-line" style="margin-top:8px"><h3 style="margin:0">Намаз</h3><b class="n7-gold" id="n7HomePrayerCount">0 / 5</b></div><div class="n7-track"><i id="n7HomePrayerBar"></i></div><p id="n7HomeNext" class="muted" style="margin:5px 0 0">Настрой расписание молитв</p><button class="n7-full" type="button" onclick="show('prayer')">Открыть намаз</button></div>
+<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7assistant')"><small>n7 AI</small><strong>Помощник</strong></button><button type="button" class="n7-metric" onclick="show('pantry')"><small>n7 MASS</small><strong>Запасы</strong></button></div><div class="section"><div class="n7-kicker">n7 WORK</div><div class="n7-line"><h3 style="margin:8px 0">Рабочая цель</h3><button type="button" class="n7-compact" onclick="show('work');document.getElementById('n7Shift').scrollIntoView({block:'start'})">Записать смену</button></div><div class="n7-grid"><div class="n7-metric"><small>Начислено сегодня</small><strong id="n7TodayEarned">0 ₽</strong></div><div class="n7-metric"><small>Выполнено</small><strong id="n7TodayMeters">0 м</strong></div></div><div class="n7-track"><i id="n7WorkBar"></i></div><small class="muted" id="n7WorkGoal"></small></div>
+<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=food]').click()"><small>n7 MASS · Питание</small><strong id="n7Food">0 ккал</strong><small id="n7FoodGoal">Цель 3100 ккал</small></button><button type="button" class="n7-metric" onclick="show('fitness');document.querySelector('[data-fit-tab=weight]').click()"><small>n7 MASS · Вес</small><strong id="n7Weight">—</strong><small>Дневник веса</small></button><button type="button" class="n7-metric" onclick="show('income')"><small>Получено сегодня</small><strong id="n7CashIn">0 ₽</strong></button><button type="button" class="n7-metric" onclick="show('expenses')"><small>Расходы сегодня</small><strong id="n7CashOut">0 ₽</strong></button></div>
+<div class="n7-grid" style="margin-bottom:12px"><button type="button" class="n7-metric" onclick="show('n7goals')"><small>n7 GOALS</small><strong>Цели</strong></button><button type="button" class="n7-metric" onclick="show('n7calendar')"><small>n7 CALENDAR</small><strong>Планы</strong></button><button type="button" class="n7-metric" onclick="show('n7recovery')"><small>n7 RECOVERY</small><strong>Отдых</strong></button><button type="button" class="n7-metric" onclick="show('n7analytics')"><small>n7 ANALYTICS</small><strong>Итоги</strong></button></div><div class="section"><h3>Задачи дня</h3><div id="n7Tasks"></div><small class="muted" id="n7TaskCount"></small></div>
+<div class="section"><h3>Итоги дня</h3><div id="n7Report"></div><button type="button" class="n7-full" id="n7CopyReport">Скопировать отчёт</button><p class="n7-note" id="n7ReportStatus" role="status">Отчёт формируется из локальных записей; в Telegram автоматически не отправляется.</p></div>
+<button type="button" class="section life-home" onclick="show('fitness');document.querySelector('[data-fit-tab=today]').click()"><span><b>MASS 70 · Мой день</b><small>Питание, тренировки, покупки и акции</small></span>›</button>
 </section>
 
 <section id="pantry" class="hidden"><div class="section"><div class="n7-kicker">n7 MASS / PANTRY</div><h3>Умный холодильник</h3><p class="n7-note">Введи фактическое количество каждого продукта. Отмеченные порции в MASS автоматически меняют остатки; снятие отметки возвращает порцию. Списание приблизительное, по плановому рецепту. Исторические отметки тоже влияют на остатки, поэтому после их исправления проверь фактический запас.</p><div id="n7PantryRows"></div></div><div class="section"><h3>Что докупить</h3><label>На сколько дней<select id="n7PantryDays"><option value="1">1 день</option><option value="3" selected>3 дня</option><option value="7">7 дней</option></select></label><label class="n7-check"><input type="checkbox" id="n7PantryShake"><span>Включить половину гейнера</span></label><div id="n7PantryMissing"></div><button type="button" id="n7PantryCopy" class="n7-full">Скопировать список</button><p class="n7-note" id="n7PantryStatus" role="status"></p><button type="button" class="n7-full" onclick="show('fitness');document.querySelector('[data-fit-tab=shopping]').click()">Открыть покупки с товарами</button></div></section><section id="qibla" class="hidden"><div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><h3>Кибла · Санкт-Петербург</h3><div class="n7-compass" aria-hidden="true"><span class="n7-north">С</span><span class="n7-east">В</span><span class="n7-south">Ю</span><span class="n7-west">З</span><div id="n7QiblaArrow"><svg viewBox="0 0 40 170" width="40" height="170"><path d="M20 2L38 85L20 65L2 85Z" fill="#dec18b"/><path d="M20 168L2 85L20 105L38 85Z" fill="#64605a"/></svg></div></div><div class="n7-title" id="n7QiblaValue"></div><p class="n7-note" id="n7QiblaStatus"></p><button class="n7-full" type="button" id="n7Compass">Включить датчик компаса</button><p class="n7-note">Расчёт от центра Санкт-Петербурга до Каабы, по кратчайшей дуге. Датчики телефона могут ошибаться; статическая схема показывает направление относительно истинного севера.</p><button type="button" class="n7-full" onclick="show('prayer')">К намазу</button></div></section><section id="n7goals" class="hidden"><div class="section"><div class="n7-kicker">n7 GOALS</div><h3>Мои цели</h3><div id="n7GoalList"></div><label>Цель веса, кг<input id="n7WeightTarget" type="number" min="30" max="200" step=".1" inputmode="decimal"></label></div><form class="section" id="n7GoalForm"><h3>Новая финансовая цель</h3><label>Название<input id="n7GoalName" maxlength="80" placeholder="Например, ноутбук" required></label><label>Целевая сумма, ₽<input id="n7GoalTarget" type="number" min="1" max="1000000000" step=".01" required></label><button type="submit" class="n7-full">Добавить цель</button><p class="n7-note">Отложенную сумму отмечай вручную. Цели не списывают деньги с баланса; не учитывай одни и те же накопления дважды.</p></form><div class="section"><div class="n7-kicker">n7 FORECAST</div><h3>Симулятор будущего</h3><label>Доход за рабочий день, ₽<input id="n7ForecastDaily" type="number" min="0" max="1000000" value="4000" step="100"></label><label>Рабочих дней в месяц<input id="n7ForecastDays" type="number" min="0" max="31" value="22"></label><label>Расходы за месяц, ₽<input id="n7ForecastCosts" type="number" min="0" max="10000000" value="25000" step="100"></label><small class="muted">Условный остаток за месяц</small><div class="n7-title" id="n7ForecastResult"></div><p id="n7ForecastLong"></p><small class="muted">Примерный сценарий, не гарантия заработка.</small></div></section><section id="n7calendar" class="hidden"><div class="section"><div class="n7-kicker">n7 CALENDAR</div><h3>Единый календарь</h3><label>Дата<input id="n7CalendarDate" type="date" required></label><div id="n7CalendarRows"></div></div><form id="n7CalendarForm" class="section"><h3>Добавить событие</h3><label>Название<input id="n7EventTitle" maxlength="100" required></label><label>Время (необязательно)<input id="n7EventTime" type="time"></label><label>Категория<select id="n7EventType"><option>Работа</option><option>Спорт</option><option>Покупки</option><option>Платёж</option><option>Личное</option></select></label><button type="submit" class="n7-full">Добавить</button><p class="n7-note">События хранятся локально и в облачной копии при включении. Автоматические уведомления о событиях пока не подключены.</p></form></section><section id="n7recovery" class="hidden"><form class="section" id="n7RecoveryForm"><div class="n7-kicker">n7 RECOVERY</div><h3>Восстановление</h3><label>Дата<input id="n7RecoveryDate" type="date" required></label><label>Сон, часов<input id="n7Sleep" type="number" min="0" max="24" step=".1" required></label><label>Самочувствие<select id="n7Energy"><option value="high">Полон сил</option><option value="medium">Нормально</option><option value="low">Сильно устал</option><option value="verylow">Совсем нет сил</option></select></label><label>Мышечная боль<select id="n7Soreness"><option value="none">Нет</option><option value="mild">Умеренная</option><option value="strong">Сильная</option></select></label><p class="n7-note" id="n7RecoveryHint"></p><button class="n7-full" type="submit">Сохранить</button><p id="n7RecoveryStatus" role="status" class="n7-note"></p><p class="n7-note">Дневник самочувствия, не медицинская диагностика. Тренировочный план автоматически не меняется.</p></form></section><section id="n7analytics" class="hidden"><div class="section"><div class="n7-kicker">n7 ANALYTICS</div><h3>Итоги месяца</h3><label>Месяц<input type="month" id="n7AnalyticsMonth"></label><div id="n7AnalyticsRows"></div><p class="n7-note">Начисления за работу и поступившие деньги показаны раздельно. Смена без связанной отметки оплаты не обязательно является долгом работодателя: проверь ручные записи. Средние калории считаются только по отмеченной еде.</p></div></section><section id="n7receipt" class="hidden"><div class="section"><div class="n7-kicker">n7 SCAN</div><h3>Сканер чеков</h3><p class="n7-note">Сфотографируй чек. OCR пытается распознать текст в изолированном окне; для загрузки библиотеки и языковых файлов нужен интернет. Фото не отправляется на сервер n7. При несовместимости устройства введи данные вручную.</p><label>Фото чека<input id="n7ReceiptFile" type="file" accept="image/*" capture="environment"></label><img id="n7ReceiptPreview" alt="Фото выбранного чека" hidden style="width:100%;max-height:300px;object-fit:contain"><button type="button" class="n7-full n7-primary" id="n7OCRStart">Распознать чек</button><label>Распознанный текст<textarea id="n7ReceiptText" rows="5" maxlength="20000" placeholder="Можно вставить текст вручную" style="width:100%;box-sizing:border-box"></textarea></label><button type="button" class="n7-full" id="n7ReceiptParse">Найти итог в тексте</button></div><form id="n7ReceiptForm" class="section"><h3>Проверка покупки</h3><label>Магазин<input id="n7ReceiptStore" maxlength="100" placeholder="Лента, Пятёрочка…"></label><div class="n7-grid"><label>Дата<input id="n7ReceiptDate" type="date" required></label><label>Итого, ₽<input id="n7ReceiptAmount" type="number" min=".01" max="10000000" step=".01" inputmode="decimal" required></label></div><h3>Добавить в холодильник</h3><p class="n7-note">Выбери фактически купленные товары и количество. OCR не определяет автоматически единицы измерения и соответствие продуктам.</p><label>Продукт<select id="n7ReceiptProduct"><option value="">Выбери товар</option></select></label><label>Количество в указанных единицах<input id="n7ReceiptQty" type="number" min=".001" max="10000" step=".001" inputmode="decimal"></label><button type="button" class="n7-full" id="n7ReceiptAddProduct">Добавить продукт</button><div id="n7ReceiptAdditions"></div><label class="n7-check"><input type="checkbox" id="n7ReceiptChecked" required><span>Проверил дату, итоговую сумму и количества</span></label><button type="submit" class="n7-full n7-primary">Записать расход и продукты</button><p class="n7-note" id="n7ReceiptStatus" role="status">Фото не включается в финансовую запись и облачную копию.</p></form></section><section id="n7assistant" class="hidden"><div class="section"><div class="n7-kicker">n7 AI</div><h3>Личный помощник</h3><p class="n7-note">Локальные команды работают без ключа и интернета. Свободный диалог требует подключения сервера.</p><form id="n7AIForm"><label for="n7AIInput">Сообщение</label><textarea id="n7AIInput" maxlength="2000" rows="3" placeholder="Например: сделал 35 м за 8 ч" required></textarea><button type="submit" class="n7-full n7-primary">Выполнить локально</button></form><label class="n7-check"><input id="n7AIContext" type="checkbox"><span>Добавить к запросу сводку дня (финансы, работа, питание)</span></label><button type="button" id="n7AIAsk" class="n7-full">Спросить ИИ через сервер</button><div class="item" id="n7AIAnswer" role="status" style="white-space:pre-wrap;overflow-wrap:anywhere">Напиши «итоги дня», «что купить», «получил 3500» или «потратил 500 еда».</div><button type="button" id="n7AIConfirm" class="n7-full" hidden>Подтвердить запись</button></div><div class="section"><div class="n7-kicker">n7 VOICE</div><h3>Голосовой ввод</h3><div class="n7-grid"><button type="button" id="n7VoiceStart">🎙 Диктовать</button><button type="button" id="n7VoiceStop" disabled>Остановить</button></div><p class="n7-note">Если встроенное распознавание не работает, используй микрофон клавиатуры iPhone. Для серверного распознавания подключи бесплатный Workers AI и адрес сервера ниже.</p><div class="n7-grid"><button type="button" id="n7RecordStart">Записать аудио</button><button type="button" id="n7RecordStop" disabled>Завершить запись</button></div><button type="button" class="n7-full" id="n7RecordSend" disabled>Распознать запись через сервер</button><p class="n7-note" id="n7VoiceStatus" role="status">Запись до 30 секунд. Отправляется только после подтверждения. Текст можно проверить и отредактировать перед выполнением команды.</p></div><div class="section"><h3>Подключение сервера</h3><label>HTTPS-адрес своего сервера<input id="n7Endpoint" type="url" placeholder="https://..." autocomplete="off"></label><button type="button" class="n7-full" id="n7EndpointSave">Сохранить адрес</button><p class="n7-note">Для бесплатного Workers AI отдельный API-ключ модели не нужен. Не вводи секреты в приложение. Запрос, Telegram initData и необязательная сводка дня передаются только после подтверждения на указанный тобой сервер. Используй только доверенный сервер n7.</p></div></section><section id="prayer" class="hidden"><div class="section"><button type="button" class="n7-full" onclick="show('qibla')">Кибла · Санкт-Петербург</button></div><div class="section n7-faith"><div class="n7-kicker">n7 FAITH</div><div class="n7-title" lang="ar">بِسْمِ اللَّهِ</div><h3>Намаз</h3><p class="muted" id="n7PrayerNext">Выбери расписание</p><div class="n7-track"><i id="n7PrayerBar"></i></div><p id="n7PrayerCount" class="n7-gold">0 из 5</p><label for="n7PrayerDate">День</label><input id="n7PrayerDate" type="date"><div id="n7PrayerRows"></div><p class="n7-note">Время и отметки сохраняются отдельно для каждого дня. Поля времени можно исправлять вручную.</p></div>
@@ -363,9 +456,9 @@ h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spaci
 <h3>Доходы и выплаты</h3><div class="section"><span class="muted">Доход сегодня</span><div class="total" id="today"></div></div>
 <div class="section">
 <label>Сумма, ₽</label>
-<input id="incomeAmount" type="number" placeholder="3000">
+<input id="incomeAmount" aria-label="Сумма дохода, ₽" inputmode="decimal" type="number" placeholder="3000">
 <label>Комментарий</label>
-<input id="incomeNote" placeholder="Работа курьером">
+<input id="incomeNote" aria-label="Комментарий к доходу" placeholder="Работа курьером">
 <button onclick="addIncome()">Записать доход</button>
 </div>
 <div class="section">
@@ -384,11 +477,11 @@ h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spaci
 <h3>Мои расходы</h3>
 <div class="section">
 <label>Категория</label>
-<select id="expenseCategory"><option>Еда</option><option>Транспорт</option><option>Жильё</option><option>Связь</option><option>Здоровье</option><option>Другое</option></select>
+<select id="expenseCategory" aria-label="Категория расхода"><option>Еда</option><option>Транспорт</option><option>Жильё</option><option>Связь</option><option>Здоровье</option><option>Другое</option></select>
 <label>Сумма, ₽</label>
-<input id="expenseAmount" type="number" min="0.01" step="0.01" placeholder="500">
+<input id="expenseAmount" aria-label="Сумма расхода, ₽" inputmode="decimal" type="number" min="0.01" step="0.01" placeholder="500">
 <label>Комментарий (необязательно)</label>
-<input id="expenseNote" placeholder="Например, продукты">
+<input id="expenseNote" aria-label="Комментарий к расходу" placeholder="Например, продукты">
 <button onclick="addExpense()">Записать расход</button>
 </div>
 <div class="section"><b>Всего расходов</b><div class="total" id="expensesTotal">0 ₽</div></div>
@@ -446,8 +539,9 @@ h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spaci
 </section>
 
 <section id="work" class="hidden">
-<div class="section" id="n7WorkTimer"><div class="n7-kicker">n7 WORK / LIVE</div><div class="n7-title" id="n7TimerClock">00:00:00</div><p class="muted" id="n7TimerState"></p><div class="n7-grid"><label>Ставка, ₽/м<input id="n7TimerRate" type="number" min=".01" max="100000" step=".01" inputmode="decimal"></label><label>Выполнено, м<input id="n7TimerMeters" type="number" min="0" max="100000" step=".01" inputmode="decimal"></label></div><div class="n7-metric"><small>Начислено за текущую смену</small><strong id="n7TimerEarn">0 ₽</strong></div><div class="n7-grid" style="margin-top:10px"><button type="button" class="n7-primary" id="n7TimerStart">Начать</button><button type="button" id="n7TimerPause">Перерыв</button><button type="button" id="n7TimerResume">Продолжить</button><button type="button" id="n7TimerFinish">Завершить</button></div><button type="button" class="n7-full danger" id="n7TimerCancel">Отменить таймер</button><p class="n7-note" id="n7TimerNote">Время считается по часам устройства даже после закрытия приложения. На перерыве нажимай «Перерыв». Смена учитывается по дате начала; более суток — введи вручную.</p></div>
-<div id="n7Shift" class="section"><div class="n7-kicker">n7 WORK / СДЕЛЬНАЯ РАБОТА</div><h3 style="margin-top:8px">Калькулятор смены</h3><form id="n7ShiftForm"><label>Дата<input type="date" id="n7ShiftDate" required></label><div class="n7-grid"><label>Метры<input type="number" id="n7Meters" min="0.01" max="100000" step="0.01" inputmode="decimal" required></label><label>Ставка, ₽/м<input type="number" id="n7Rate" min="0.01" max="100000" step="0.01" value="100" inputmode="decimal" required></label><label>Часов<input type="number" id="n7Hours" min="0.1" max="24" step="0.1" inputmode="decimal" required></label><label>Цель, ₽/день<input type="number" id="n7Goal" min="1" max="1000000" step="1" value="5000" inputmode="numeric" required></label></div><div class="n7-grid"><div class="n7-metric"><small>Начислено</small><strong id="n7ShiftTotal">—</strong></div><div class="n7-metric"><small>За час</small><strong id="n7Hourly">—</strong></div></div><button class="n7-full n7-primary" type="submit">Сохранить смену</button></form><p class="n7-note" id="n7ShiftStatus" role="status">Начисление не равно полученным деньгам. Запись в доходы — отдельно, когда заплатят.</p><h3 style="margin-top:18px">К оплате за смены</h3>
+<h2>Работа</h2>
+<div class="section" id="n7WorkTimer"><div class="n7-kicker">Таймер смены</div><div class="n7-title" id="n7TimerClock">00:00:00</div><p class="muted" id="n7TimerState"></p><div class="n7-grid"><label>Ставка, ₽/м<input id="n7TimerRate" type="number" min=".01" max="100000" step=".01" inputmode="decimal"></label><label>Выполнено, м<input id="n7TimerMeters" type="number" min="0" max="100000" step=".01" inputmode="decimal"></label></div><div class="n7-metric"><small>Начислено за текущую смену</small><strong id="n7TimerEarn">0 ₽</strong></div><div class="n7-grid" style="margin-top:10px"><button type="button" class="n7-primary" id="n7TimerStart">Начать</button><button type="button" id="n7TimerPause">Перерыв</button><button type="button" id="n7TimerResume">Продолжить</button><button type="button" id="n7TimerFinish">Завершить</button></div><button type="button" class="n7-full danger" id="n7TimerCancel">Отменить таймер</button><p class="n7-note" id="n7TimerNote">Время считается по часам устройства даже после закрытия приложения. На перерыве нажимай «Перерыв». Смена учитывается по дате начала; более суток — введи вручную.</p></div>
+<div id="n7Shift" class="section"><div class="n7-kicker">Сдельная работа</div><h3 style="margin-top:8px">Калькулятор смены</h3><form id="n7ShiftForm"><label>Дата<input type="date" id="n7ShiftDate" required></label><div class="n7-grid"><label>Метры<input type="number" id="n7Meters" min="0.01" max="100000" step="0.01" inputmode="decimal" required></label><label>Ставка, ₽/м<input type="number" id="n7Rate" min="0.01" max="100000" step="0.01" value="100" inputmode="decimal" required></label><label>Часов<input type="number" id="n7Hours" min="0.1" max="24" step="0.1" inputmode="decimal" required></label><label>Цель, ₽/день<input type="number" id="n7Goal" min="1" max="1000000" step="1" value="5000" inputmode="numeric" required></label></div><div class="n7-grid"><div class="n7-metric"><small>Начислено</small><strong id="n7ShiftTotal">—</strong></div><div class="n7-metric"><small>За час</small><strong id="n7Hourly">—</strong></div></div><button class="n7-full n7-primary" type="submit">Сохранить смену</button></form><p class="n7-note" id="n7ShiftStatus" role="status">Начисление не равно полученным деньгам. Запись в доходы — отдельно, когда заплатят.</p><h3 style="margin-top:18px">К оплате за смены</h3>
 <strong class="total" id="n7ShiftDue"></strong>
 <form id="n7PayForm" hidden>
 <label for="n7PayTarget">За какие смены</label>
@@ -459,7 +553,7 @@ h3{font-weight:650;letter-spacing:-.35px}.n7-kicker{font-weight:650;letter-spaci
 </form>
 <p class="n7-note" id="n7PayStatus" role="status"></p>
 <h3 style="margin-top:18px">История смен</h3><div id="n7ShiftHistory"></div></div>
-<h3>Работа</h3><div class="tool-links"><button onclick="showProposal()">Подготовить отклик</button></div>
+<h3>Фриланс</h3><div class="tool-links"><button onclick="showProposal()">Подготовить отклик</button></div>
 <div class="section">
 <b>Задание на сегодня</b>
 <div id="dailyTask" style="margin:10px 0;line-height:1.6"></div>
@@ -540,9 +634,11 @@ function save(){
 }
 function show(id){
  document.querySelectorAll('body > section').forEach(section=>section.classList.toggle('hidden',section.id!==id));
- const parent={debts:'schedule',income:'home',expenses:'home',replyExpense:'work',food:'more',prayer:'home',qibla:'home',pantry:'fitness',n7assistant:'more',n7goals:'home',n7calendar:'home',n7recovery:'fitness',n7analytics:'home',n7receipt:'more'};
+ document.body.dataset.screen=id;
+ const financial=['n7capital','income','expenses','schedule','debts','n7receipt'];
+ const selected=id==='home'?'home':financial.includes(id)?'n7capital':['work','replyExpense'].includes(id)?'work':'n7modules';
  document.querySelectorAll('.bottom-tabs button').forEach(button=>{
-  if(button.dataset.page===(parent[id]||id))button.setAttribute('aria-current','page');
+  if(button.dataset.page===selected)button.setAttribute('aria-current','page');
   else button.removeAttribute('aria-current');
  });
  window.scrollTo(0,0);
@@ -897,7 +993,7 @@ if(tg){
   const closeButton=document.getElementById('closeApp');
   closeButton.hidden=false;
   closeButton.onclick=()=>tg.close();
-  if(tg.isVersionAtLeast?.('6.9')){tg.setHeaderColor('#151619');tg.setBackgroundColor('#18191c');}
+  if(tg.isVersionAtLeast?.('6.9')){tg.setHeaderColor('#180b13');tg.setBackgroundColor('#100c11');}
  }
 }
 </script>
@@ -956,7 +1052,10 @@ function renderWeek(){const out=$('n7WeekResult');out.replaceChildren();const pl
 $('n7WeekMake').onclick=generateWeek;renderWeek();filterRecipes();
  function renderDay(){renderWorkout();renderFood();renderRecipeDay();renderCreatine();renderWeight();$('fitWeight').value=state.weights[selected]??'';}
  $('fitDate').value=selected;$('fitDate').max=dateKey();$('fitDate').onchange=e=>{if(e.target.value&&e.target.value<=dateKey()){selected=e.target.value;renderDay();}};
- root.querySelectorAll('[data-fit-tab]').forEach(b=>b.onclick=()=>{root.querySelectorAll('[data-fit-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelectorAll('[data-fit-panel]').forEach(x=>x.hidden=x.dataset.fitPanel!==b.dataset.fitTab);});
+ root.querySelectorAll('[data-fit-tab]').forEach(b=>b.onclick=()=>{root.querySelectorAll('[data-fit-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelectorAll('[data-fit-panel]').forEach(x=>x.hidden=x.dataset.fitPanel!==b.dataset.fitTab);
+  const tabs=b.parentElement;
+  tabs.scrollLeft=b.offsetLeft-tabs.offsetLeft-(tabs.clientWidth-b.offsetWidth)/2;
+ });
  root.querySelectorAll('[data-fit-plan]').forEach(b=>b.onclick=()=>{plan=b.dataset.fitPlan;renderWorkout();});
  $('fitExercises').addEventListener('change',e=>{const t=e.target;if(!t.matches('[data-ex]'))return;const w=workout(),rec=w[t.dataset.ex]||(w[t.dataset.ex]={});const f=t.dataset.field;if(f==='done')rec.done=t.checked;else if(t.value==='')delete rec[f];else if(t.checkValidity())rec[f]=Number(t.value);else return;save();workoutStats();});
  $('fitMeals').addEventListener('change',e=>{const t=e.target;if(!t.matches('[data-meal]'))return;const d=day();d.meals=d.meals||{};d.meals[t.dataset.meal]=t.checked;save();foodStats();});
@@ -1117,7 +1216,13 @@ $('n7WeekMake').onclick=generateWeek;renderWeek();filterRecipes();
  const shifts=state.shifts.filter(x=>x.date===d),earned=shifts.reduce((a,x)=>a+Number(x.meters)*Number(x.rate),0),meters=shifts.reduce((a,x)=>a+Number(x.meters),0);
  return {d,p,cals,target:Number(fit.target)||3100,weight:w.length?w[w.length-1][1]:null,cashIn,cashOut,earned,meters,prayers:doneCount(p),creatine:!!day.creatine};
  }
- function renderHome(){const m=metrics();$('n7Date').textContent=m.d.split('-').reverse().join('.');$('n7HomePrayerCount').textContent=m.prayers+' / 5';bar('n7HomePrayerBar',m.prayers*20);$('n7HomeNext').textContent=nextPrayer();$('n7TodayEarned').textContent=rub(m.earned);$('n7TodayMeters').textContent=fmt(m.meters)+' м';bar('n7WorkBar',percentage(m.earned,state.goal));$('n7WorkGoal').textContent=rub(m.earned)+' из '+rub(state.goal)+' · начисления, не баланс';$('n7Food').textContent=fmt(m.cals)+' ккал';$('n7FoodGoal').textContent='Цель '+fmt(m.target)+' ккал';$('n7Weight').textContent=m.weight===null?'Нет замера':fmt(m.weight)+' кг';$('n7CashIn').textContent=rub(m.cashIn);$('n7CashOut').textContent=rub(m.cashOut);
+ function renderHome(){const m=metrics();$('n7Date').dateTime=m.d;
+ $('n7Date').textContent=new Date(m.d+'T12:00:00').toLocaleDateString('ru-RU',{weekday:'short',day:'numeric',month:'long'});
+ $('n7CompactMeters').textContent=fmt(m.meters)+' / 75 м';
+ $('n7CompactEarned').textContent=rub(m.earned).replace(' ₽',' ₽');
+ $('todayPrayers').textContent=m.prayers+' из 5';
+ $('todayFood').textContent=fmt(m.cals)+' ккал';
+ $('n7HomePrayerCount').textContent=m.prayers+' / 5';bar('n7HomePrayerBar',m.prayers*20);$('n7HomeNext').textContent=nextPrayer();$('n7TodayEarned').textContent=rub(m.earned);$('n7TodayMeters').textContent=fmt(m.meters)+' м';bar('n7WorkBar',percentage(m.earned,state.goal));$('n7WorkGoal').textContent=rub(m.earned)+' из '+rub(state.goal)+' · начисления, не баланс';$('n7Food').textContent=fmt(m.cals)+' ккал';$('n7FoodGoal').textContent='Цель '+fmt(m.target)+' ккал';$('n7Weight').textContent=m.weight===null?'Нет замера':fmt(m.weight)+' кг';$('n7CashIn').textContent=rub(m.cashIn);$('n7CashOut').textContent=rub(m.cashOut);
  const log=obj(state.days[m.d]);$('n7Tasks').replaceChildren();tasks.forEach(([k,n])=>{const l=document.createElement('label');l.className='n7-check';const c=document.createElement('input');c.type='checkbox';c.checked=!!log[k];c.onchange=()=>{state.days[m.d]=obj(state.days[m.d]);state.days[m.d][k]=c.checked;persist('n7ReportStatus');renderHome();};const t=document.createElement('span');t.textContent=n;l.append(c,t);$('n7Tasks').append(l);});$('n7TaskCount').textContent=tasks.filter(([k])=>log[k]).length+' / '+tasks.length+' задач';
  $('n7Report').replaceChildren();report(m).forEach(([a,b])=>{const row=document.createElement('div');row.className='n7-line item';const t=document.createElement('small');t.className='muted';t.textContent=a;const v=document.createElement('b');v.textContent=b;row.append(t,v);$('n7Report').append(row);});}
  function report(m){return [['Намаз',m.prayers+' / 5'],['Начислено за смены',rub(m.earned)],['Получено по записям',rub(m.cashIn)],['Расходы и выплаты',rub(m.cashOut)],['Денежный итог',rub(m.cashIn-m.cashOut)],['Объём работ',fmt(m.meters)+' м'],['Питание',fmt(m.cals)+' / '+fmt(m.target)+' ккал'],['Креатин',m.creatine?'Отмечен':'Нет отметки']];}
@@ -1264,44 +1369,17 @@ $('n7WeekMake').onclick=generateWeek;renderWeek();filterRecipes();
   renderHome();
  });
  // Refresh read-only dashboard after navigation or another section saves its data.
- const originalShow=show;window.show=function(id){originalShow(id);if(id==='home')renderHome();if(id==='work')renderShifts();if(id==='prayer')renderPrayer();};
+ const originalShow=show;window.show=function(id){originalShow(id);if(id==='home'||id==='n7daily')renderHome();if(id==='work')renderShifts();if(id==='prayer')renderPrayer();};
  document.addEventListener('n7-recipe-saved',renderHome);document.addEventListener('visibilitychange',()=>{if(!document.hidden){renderHome();updatePrayerCounts();}});
  setInterval(()=>{if(!document.hidden){$('n7HomeNext').textContent=nextPrayer();if($('n7PrayerDate').value===prayerToday())$('n7PrayerNext').textContent=nextPrayer();}},30000);
  renderPrayer();renderShifts();calc();renderHome();
 })();
 </script>
 <div id="n7Foreground" role="status" hidden onclick="this.hidden=true"></div><script src="./n7-extras.js?v=4"></script>
-<script src="./n7-life.js?v=2"></script>
+<script src="./n7-life.js?v=3"></script>
 <script src="./n7-media.js?v=3"></script>
-<script src="./n7-widget-sync.js?v=1"></script>
-<script>
-(function(){
-const home=document.getElementById('home'),nav=document.querySelector('.bottom-tabs');if(!home||!nav)return;
-const hero=home.querySelector('.n7-hero'),work=document.getElementById('n7TodayEarned')?.closest('.section'),sync=[...home.children].find(x=>x.querySelector('h3')?.textContent==='N7 LIFE · Марафон'),timer=document.getElementById('n7HomeTimer');if(!hero||!work||!sync||!timer)return;
-function page(id,title){const el=document.createElement('section');el.id=id;el.className='hidden';const h=document.createElement('h2');h.textContent=title;el.append(h);document.body.append(el);return el;}
-const marathon=page('n7marathon','Марафон'),capital=page('n7capital','Финансы'),modules=page('n7modules','Модули'),daily=page('n7daily','Мой день');
-marathon.append(sync);
-const mission=document.createElement('div');mission.className='section n7-mission';mission.innerHTML='<div class="n7-line"><div class="n7-kicker">МИССИЯ 001</div><small id="n7MissionDays" class="muted"></small></div><h3>275 000 ₽</h3><div class="n7-track"><i id="n7MissionBar"></i></div><small id="n7MissionReceived"></small>';hero.querySelector('.n7-title').textContent='N7.';hero.querySelector('.n7-kicker').textContent='ЛИЧНЫЙ ШТАБ';hero.querySelector('p')?.remove();
-const grid=document.createElement('div');grid.className='n7-module-grid';
-const shortcuts=[['Финансы','₽','n7capital'],['Работа','↗','work'],['Марафон','◎','n7marathon'],['Намаз','☾','prayer'],['Здоровье','＋','fitness'],['Цели','◇','n7goals'],['Планы','▦','n7calendar'],['Аналитика','▥','n7analytics'],['N7 AI','✳','n7assistant'],['Запасы','□','pantry'],['Отдых','◷','n7recovery'],['Мой день','✓','n7daily']];
-const moduleIcons={"n7capital":"M3 6h18v14H3z M3 10h18 M15 15h3","work":"M3 8h18v12H3z M8 8V4h8v4 M3 12h18 M10 12v3h4v-3","n7marathon":"M12 3a9 9 0 1 0 9 9 M12 7a5 5 0 1 0 5 5 M12 12l8-8 M16 4h4v4","prayer":"M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11","fitness":"M3 9v6 M6 6v12 M18 6v12 M21 9v6 M6 12h12","n7goals":"M5 21V4 M5 5h14l-3 5 3 5H5","n7calendar":"M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M7 14h2 M12 14h2 M7 17h2","n7analytics":"M4 20V4 M4 20h17 M8 16v-4 M13 16V8 M18 16V5","n7assistant":"M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z","pantry":"M4 7h16v14H4z M3 3h18v4H3z M9 11h6","n7recovery":"M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9 M12 7v5l3 2","n7daily":"M5 4h14v17H5z M8 9l2 2 4-4 M8 16h8"};
-function tiles(target,items){for(const [name,icon,id] of items){const b=document.createElement('button');b.type='button';b.innerHTML='<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+moduleIcons[id]+'"/></svg><span class="n7-module-name">'+name+'</span>';b.onclick=()=>window.show(id);target.append(b);}}
-tiles(grid,shortcuts.slice(0,9));const all=document.createElement('div');all.className='n7-module-grid';tiles(all,shortcuts);modules.append(all);
-const stats=document.createElement('div');stats.className='n7-compact-stats';stats.innerHTML='<button type="button" class="n7-stat" id="n7CompactWork"><small>Работа сегодня</small><b id="n7CompactMeters">0 / 75 м</b><small id="n7CompactEarned"></small></button><button type="button" class="n7-stat" id="n7CompactDebt"><small>Остаток долгов</small><b id="n7CompactDebtValue">—</b><small>Мои кредиторы</small></button>';
-const actions=document.createElement('div');actions.className='n7-compact-actions';actions.append(timer);timer.classList.add('n7-primary');const details=document.createElement('button');details.type='button';details.textContent='Подробнее';details.onclick=()=>window.show('n7daily');actions.append(details);const quick=document.createElement('div');quick.className='n7-fast-finance';for(const [title,id] of [['+ Доход','income'],['− Расход','expenses']]){const b=document.createElement('button');b.type='button';b.textContent=title;b.onclick=()=>window.show(id);quick.append(b);}
-for(const el of [...home.children]){if(el===hero)continue;if(el.matches('.balance-card,.actions,.activity')||el.tagName==='H3'||el.getAttribute('onclick')?.includes('n7receipt'))capital.append(el);else daily.append(el);}
-const heading=document.createElement('div');heading.className='n7-kicker';heading.textContent='МОДУЛИ';home.append(mission,stats,actions,quick,heading,grid);
-const fnav=document.createElement('div');fnav.className='n7-grid';for(const [name,id] of [['Платежи','schedule'],['Кредиторы','debts']]){const b=document.createElement('button');b.textContent=name;b.onclick=()=>window.show(id);fnav.append(b);}capital.insertBefore(fnav,capital.children[1]);
-document.getElementById('n7CompactWork').onclick=()=>window.show('work');document.getElementById('n7CompactDebt').onclick=()=>window.show('debts');
-nav.replaceChildren();for(const [id,name,icon] of [['home','Штаб','i-home'],['n7modules','Модули','i-more'],['more','Настройки','i-more']]){const b=document.createElement('button');b.dataset.page=id;b.innerHTML='<svg class="icon" aria-hidden="true"><use href="#'+icon+'"/></svg><span>'+name+'</span>';b.onclick=()=>window.show(id);nav.append(b);}
-const original=window.show;window.show=function(id){original(id);const active=id==='home'?'home':id==='more'?'more':'n7modules';nav.querySelectorAll('button').forEach(b=>{if(b.dataset.page===active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});update();};
-function refresh(){const date=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'});const days=Math.max(0,Math.round((Date.parse('2027-01-06')-Date.parse(date))/86400000));let entries=[];try{entries=JSON.parse(localStorage.getItem('financeData')||'{}').entries||[];}catch{}const received=Array.isArray(entries)?entries.filter(x=>x.type==='income'&&x.date>='2026-12-08'&&x.date<='2026-12-31'&&x.date<=date).reduce((a,x)=>a+Math.max(0,Number(x.amount)||0),0):0;document.getElementById('n7MissionDays').textContent=days+' дн. до дня рождения';document.getElementById('n7MissionReceived').textContent='Получено '+Math.round(received).toLocaleString('ru-RU')+' ₽ / '+Math.round(received/275000*100)+'%';document.getElementById('n7MissionBar').style.width=Math.min(100,received/275000*100)+'%';}
-
-function update(){refresh();document.getElementById('n7CompactMeters').textContent=(document.getElementById('n7TodayMeters').textContent.replace(/\s*м\s*$/,'')||'0')+' / 75 м';document.getElementById('n7CompactEarned').textContent=document.getElementById('n7TodayEarned').textContent+' начислено';document.getElementById('n7CompactDebtValue').textContent=document.getElementById('total').textContent||'—';}
-update();setInterval(update,3000);document.addEventListener('visibilitychange',update);document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){try{window.Telegram?.WebApp?.HapticFeedback?.impactOccurred('light');}catch{}}});
-const visible=document.querySelector('body > section:not(.hidden)');if(visible)nav.querySelector('[data-page="'+(visible.id==='home'?'home':visible.id==='more'?'more':'n7modules')+'"]')?.setAttribute('aria-current','page');
-})();
-</script>
+<script src="./n7-widget-sync.js?v=2"></script>
+<script src="./n7-shell.js?v=1"></script>
 
 
 </body>
