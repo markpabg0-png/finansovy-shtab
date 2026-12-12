@@ -1,23 +1,32 @@
 {
-  "updatedAt": "2026-12-12T09:41:52.695932+00:00",
+  "updatedAt": "2026-12-12T13:41:15.705164+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-3b5dd6c735f650",
-      "title": "Бот Viber/Telegram/WhatsApp + Kommo: заказ, исполнители, сплит-оплата - 19000UAH",
-      "url": "https://freelancehunt.com/project/bot-viber-telegram-whatsapp-kommo-zakaz-ispolniteli/1669163.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-9a0caa47cf5a7e",
+      "title": "Помочь настроить рекламу в фейсбуке - 1000UAH",
+      "url": "https://freelancehunt.com/project/dopomogti-nalashtuvati-reklamu-feysbuk/1669179.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-12T07:44:36+00:00",
-      "summary": "Сервис ухода за могилами по всей Украине. Заказы приходят от клиентов (сами или через менеджера), выполняют местные исполнители (ФОП). Много клиентов — за рубежом. Нужен бот + формы: приём заказов, автоматическая раздача исполнителям, фотоотчёты, уведомления клиентам, оплата, учёт денег, партнёры. CRM...",
-      "budget": 19000,
+      "publishedAt": "2026-12-12T13:19:12+00:00",
+      "summary": "Добрый день. Попробовал сам настроить рекламу в Фейсбук на продаж хромбука. Сначала цель выбрал Вовлеченность на сообщения. Заказы были, но многие нажимают на автоматическое сообщение и исчезают. Потом создал еще одну рекламу на лендинг, цель лиды. То тут вообще заявок нет. Ищу специалиста, который поможет...",
+      "budget": 1000,
       "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-9e0fb7979c9086",
+      "title": "Приложение Crypto (Бюджет: 999 999 ₽)",
+      "url": "https://www.fl.ru/projects/5532250/prilojenie-crypto.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-12T08:41:00+00:00",
+      "summary": "Создание децентрализованного веб-приложения, позволяющего пользователям подключать криптокошельки, блокировать (стейкать) токены стандарта ERC-20 для получения пассивного...",
+      "budget": 999999,
+      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -51,28 +60,6 @@
       "summary": "Здравствуйте! Ищу специалиста по Shopify для долгосрочного сотрудничества с украинским брендом купальников, нижнего белья и одежды В настоящее время планируем выход на европейский рынок, в первую очередь — Испанию. У нас есть собственное производство в Украине, действующий украинский сайт и склад в...",
       "budget": 15000,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-a9402ca61554af",
-      "title": "Привести до ладу ШІ илюстрацию (баннер в hero-секции сайта) - 3000UAH",
-      "url": "https://freelancehunt.com/project/privesti-do-ladu-shi-ilyustratsiyu-baner/1669145.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-11T22:08:37+00:00",
-      "summary": "Мы с ChatGPT за довольно большое количество итераций сделали картинку для верхней секции страницы о членстве в профессиональной организации. Меня полностью устраивает сюжет. Желтый дядька — это типа \"ты\", и другие члены организации тебя поддерживают перед тем, как ты заходишь. Меня в целом устраивает...",
-      "budget": 3000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-0c760e023a03a3",
-      "title": "Маленькие интро на английском для Youtube канала - 100USD",
-      "url": "https://freelancehunt.com/project/malenkie-intro-na-angliyskom-dlya-youtube/1669123.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-11T18:05:47+00:00",
-      "summary": "Добрый день! Необходимо 30 маленьких видео интро на английском языке (30-60 сек, без монтажа) + 4 разговорных видео 1.5-2 минуты (например ответы на вопросы/дальнейшие планы канала). Для видео достаточно веб-камеры или телефона. Оплата указана за всё. Вы самостоятельно подготавливаете скриншоты комментариев...",
-      "budget": 100,
-      "currency": "USD",
       "beginnerFriendly": false
     },
     {
@@ -131,6 +118,28 @@
       "beginnerFriendly": false
     },
     {
+      "id": "fl.ru-c3d0bf0cdb0faa",
+      "title": "Кросс-платформенное мобильное и web-приложение",
+      "url": "https://www.fl.ru/projects/5532169/kross-platformennoe-mobilnoe-i-web-prilojenie.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-11T10:31:48+00:00",
+      "summary": "Нужна разработка сервиса для российского рынка: люди размещают просьбы о помощи на карте, другие пользователи на них откликаются. В проекте мобильные приложения для iOS и...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-fd6ebb9b65e9b6",
+      "title": "Доработка CRM-системы на PHP, интеграция MAX и ИИ (Бюджет: 3 000 ₽)",
+      "url": "https://www.fl.ru/projects/5532162/dorabotka-crm-sistemyi-na-php-integratsiya-max-i-ii.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-11T09:45:39+00:00",
+      "summary": "Необходимо доработать существующий функционал сайта, написанного на чистом PHP. Необходимо доработать существующий сайт и внутреннюю CRM-систему, написанную на чистом PHP....",
+      "budget": 3000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-d4e26c7ffb69ec",
       "title": "Дизайн для лендинга (установка телевизоров и другая работа по дому)",
       "url": "https://freelancehunt.com/project/dizayn-dlya-lendingu-ustanovka-televizoriv-ta/1669034.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -164,6 +173,72 @@
       "beginnerFriendly": false
     },
     {
+      "id": "fl.ru-a20ffa1cfcf02c",
+      "title": "Написать бота для распределения бюджета",
+      "url": "https://www.fl.ru/projects/5532035/napisat-bota-dlya-raspredeleniya-byudjeta.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T06:57:50+00:00",
+      "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-72820eb1fb71b6",
+      "title": "На основе исследовательской работы разработать веб-приложение для анализа российского рынка EdTech",
+      "url": "https://www.fl.ru/projects/5531971/na-osnove-issledovatelskoy-rabotyi-razrabotat-veb-prilojenie-dlya-analiza-rossiyskogo-ryinka-edtech-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T05:55:00+00:00",
+      "summary": "EdTech Market Intelligence Dashboard Задача: разработать интерактивное веб-приложение на основе моей исследовательской работы по российскому рынку EdTech. Функционал: Анализ...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-c8660e3c6103bf",
+      "title": "Создание бота или алгоритма для заполнения сайта",
+      "url": "https://www.fl.ru/projects/5532026/sozdanie-bota-ili-algoritma-dlya-zapolneniya-sayta-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-09T23:31:58+00:00",
+      "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-2d22e09fe38da5",
+      "title": "Front-end разработчик для автомобильного сайта - фронт (HTML5, CSS3, JS, jQuery, Angular, Vue, PHP7) (Бюджет: 30 000 ₽, для всех)",
+      "url": "https://www.fl.ru/projects/5384118/front-end-razrabotchik-dlya-avtomobilnogo-sayta---front-html5-css3-js-jquery-angular-vue-php7.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-09T10:41:57+00:00",
+      "summary": "Требуется взять автомобильный сайт каталог на доработку (front-end). Нужен веб-разработчик фронт (HTML5, CSS3, JS, свой шаблонизатор, jQuery 1.11, иногда AngularJS 1.7, иногда Vue 2.5). Блок на 30 часов. Сам сайт PHP 7.0, свой движок, MySQL. Нужен человек с опытом, кому будет интересно заниматься такими вопросами как - верстка frontend. В ответе пишите цену часа для ориентира. А так же ориентир по времени по фронт-за",
+      "budget": 30000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-1cb462e8174bf1",
+      "title": "Торговый бот для Санкт-Петербургской биржи (Бюджет: 900 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531865/torgovyiy-bot-dlya-sankt-peterburgskoy-birji.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T14:44:40+00:00",
+      "summary": "Необходимо написать робота для автоматической покупки биржевых товаров. 1. Программное обеспечение должно быть встроено в терминал 2. Выбор алгоритмов покупки 3. Выставления...",
+      "budget": 900000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-67a70ac86e1134",
+      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
+      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-08T05:17:56+00:00",
+      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
       "id": "pishem24-41054",
       "source": "Пишем24",
       "url": "https://pishem24.ru/projects/doshkolnoe-obrazovanie/kontrolnaja-rabota/41054",
@@ -173,6 +248,50 @@
       "deadline": "2026-12-14",
       "budget": 5000,
       "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-f2d9fca998f914",
+      "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T06:08:41+00:00",
+      "summary": "Разработка Telegram-бота с AI-поиском автомобилей и запчастей Ищем разработчика для создания Telegram-бота с интегрированным искусственным интеллектом, предназначенного для...",
+      "budget": 10000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-52f5ca528c6d0a",
+      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
+      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T04:26:38+00:00",
+      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
+      "budget": 70000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-22738cf4d2a80b",
+      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-04T09:52:41+00:00",
+      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
+      "budget": 30000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-cf475442c82d51",
+      "title": "Сбор контактов",
+      "url": "https://www.fl.ru/projects/5531329/sbor-kontaktov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-03T08:30:45+00:00",
+      "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
     }
   ]
