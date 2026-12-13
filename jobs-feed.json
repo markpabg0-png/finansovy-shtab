@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:26:54.976309+00:00",
+  "updatedAt": "2026-12-13T21:18:41.044138+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,39 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-c93f8c22045e1c",
+      "title": "Специалист по продвижению в чате GPT(ИИ) - 10000UAH",
+      "url": "https://freelancehunt.com/project/spetsialist-po-prosuvannyu-chati-gpt-ii/1669330.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-13T20:10:54+00:00",
+      "summary": "нужно вывести два сайта, чтобы их рекомендовал ИИ, для этого нужно сделать комплекс работ: гео метки + статьи + вести блог SEO специалист будет отдельно готов работать и платить за результат (исключительно за результат) если нет сдвига в первый месяц, то прощаемся и режу рейтинг",
+      "budget": 10000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-08cdcd1732277f",
+      "title": "Запуск трафика на товарку - 20000UAH",
+      "url": "https://freelancehunt.com/project/zapusk-trafiku-na-tovarku/1669326.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-13T19:39:37+00:00",
+      "summary": "Ищу практикующего веб-мастера или арбитражника трафика с опытом работы именно в товарной нише. Нужен специалист, который умеет самостоятельно делать конверсионные креативы, запускать трафик из разных источников и поддерживать плановую экономику — цена целевого лида до $2-3 Что нужно делать • Создавать...",
+      "budget": 20000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-948ad60d4da13c",
+      "title": "Веб-мастер, фронтенд-разработчик - 2000UAH",
+      "url": "https://freelancehunt.com/project/veb-mayster-frontend-rozrobnik/1669312.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-13T17:43:11+00:00",
+      "summary": "Запустить html файл на хостинг и полностью сделать так, чтобы сайт работал. И научить меня это делать. Очень нужна помощь, народ.",
+      "budget": 2000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-05d703af08e225",
       "title": "Доработать готовый сайт кейсов Rust: баги и мелочи дизайна (TypeScript)",
@@ -82,28 +115,6 @@
       "summary": "Создание децентрализованного веб-приложения, позволяющего пользователям подключать криптокошельки, блокировать (стейкать) токены стандарта ERC-20 для получения пассивного...",
       "budget": 999999,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-c5215f5944ebfb",
-      "title": "Сделать сайт на OpenCart",
-      "url": "https://freelancehunt.com/project/sdelat-sayt-na-opencart/1669153.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-12T00:11:10+00:00",
-      "summary": "Подключить и настроить шаблон на Opencart. Внести все изменения, которые потребуются для полного функционирования сайта с 0. Только для фрилансеров из Украины с положительными отзывами.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-0ee30ce614b27f",
-      "title": "Сайт Shopify для европейского рынка - 15000UAH",
-      "url": "https://freelancehunt.com/project/sayt-shopify-dlya-evropeyskogo-rinku/1669146.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-11T22:15:07+00:00",
-      "summary": "Здравствуйте! Ищу специалиста по Shopify для долгосрочного сотрудничества с украинским брендом купальников, нижнего белья и одежды В настоящее время планируем выход на европейский рынок, в первую очередь — Испанию. У нас есть собственное производство в Украине, действующий украинский сайт и склад в...",
-      "budget": 15000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
