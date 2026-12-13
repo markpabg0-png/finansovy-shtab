@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:45:12.684583+00:00",
+  "updatedAt": "2026-12-13T17:26:54.976309+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,17 +7,6 @@
   ],
   "errors": [],
   "jobs": [
-    {
-      "id": "freelancehunt-e4b7fbea76b5f7",
-      "title": "Настройка мультиязычности сайта WordPress (RU / UA / EN) - 5000UAH",
-      "url": "https://freelancehunt.com/project/nastroyka-multiyazyichnosti-sayta-wordpress-ru/1669288.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T13:41:57+00:00",
-      "summary": "Сайт: https://astromiloslava.com/ Ищу специалиста по WordPress для добавления двух языковых версий сайта: украинской и английской. Сейчас сайт работает на русском языке. Что необходимо сделать: Установить и настроить плагин мультиязычности Polylang (либо предложить аналогичный бесплатный вариант). ...",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": true
-    },
     {
       "id": "freelancehunt-05d703af08e225",
       "title": "Доработать готовый сайт кейсов Rust: баги и мелочи дизайна (TypeScript)",
@@ -58,17 +47,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-13T07:59:59+00:00",
       "summary": "Ищем хорошего таргетолога, который хорошо настроит рекламу с креативом для привлечения клиентов на наш сайт sell-vix.com по выкупу электроники. Бизнес новый, поэтому бюджет минимальный!",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-676283522543be",
-      "title": "Профессиональная проработка UI/UX-дизайна SaaS-платформы в Figma",
-      "url": "https://freelancehunt.com/project/profesiyne-opratsyuvannya-ui-ux-dizaynu-saas-platformi-figma/1669246.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T02:55:32+00:00",
-      "summary": "Ищем UI/UX-дизайнера для профессиональной проработки дизайна веб-интерфейса SaaS-платформы. Общая визуальная концепция, структура интерфейса и функциональное наполнение уже определены. Макеты всех необходимых экранов предоставляем. Основные задачи: Профессиональная проработка предоставленных макетов...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
