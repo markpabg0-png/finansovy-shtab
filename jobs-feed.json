@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:56:59.709752+00:00",
+  "updatedAt": "2026-12-13T13:45:12.684583+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-e4b7fbea76b5f7",
+      "title": "Настройка мультиязычности сайта WordPress (RU / UA / EN) - 5000UAH",
+      "url": "https://freelancehunt.com/project/nastroyka-multiyazyichnosti-sayta-wordpress-ru/1669288.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-13T13:41:57+00:00",
+      "summary": "Сайт: https://astromiloslava.com/ Ищу специалиста по WordPress для добавления двух языковых версий сайта: украинской и английской. Сейчас сайт работает на русском языке. Что необходимо сделать: Установить и настроить плагин мультиязычности Polylang (либо предложить аналогичный бесплатный вариант). ...",
+      "budget": 5000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-05d703af08e225",
+      "title": "Доработать готовый сайт кейсов Rust: баги и мелочи дизайна (TypeScript)",
+      "url": "https://freelancehunt.com/project/dorabotat-gotovyiy-sayt-keysov-rust-bagi/1669266.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-13T10:25:53+00:00",
+      "summary": "Привет. Ищу разработчика, чтобы довести до запуска мой сайт с открытием кейсов со скинами Rust. Что за проект. Игрок заходит через Steam, пополняет баланс криптой или скинами и играет: кейсы, батлы, апгрейдер, краш, колесо, мины. Есть уровни и награды, рейкбек, VIP, ежедневные бесплатные кейсы, партнёрка,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-5ba552179aa1df",
       "title": "Продвижение сайта/компании",
@@ -61,17 +83,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-18671c59f6e287",
-      "title": "Доработка мобильного веб-приложения (HTML, CSS, JavaScript) - 3000UAH",
-      "url": "https://freelancehunt.com/project/doopratsyuvannya-mobilnogo-vebzastosunku-html-css-javascript/1669216.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-12T18:49:47+00:00",
-      "summary": "Ищу программиста для долгосрочного сотрудничества по развитию уже существующего веб-приложения. Технологии: HTML, CSS, JavaScript, GitHub, Vercel. Первое задание: Обновить дизайн интерфейса по готовому образцу. Реализовать возможность изменения фоновых изображений. Добавить режим зеркала через фронтальную...",
-      "budget": 3000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-1282373ced80cc",
