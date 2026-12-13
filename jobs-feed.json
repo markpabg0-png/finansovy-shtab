@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:26:40.133208+00:00",
+  "updatedAt": "2026-12-13T01:59:57.151567+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-dd1d008bd69d2a",
+      "title": "Перефразируйте текст - 500USD",
+      "url": "https://freelancehunt.com/project/rephrase-the-text/1669235.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-12T23:07:36+00:00",
+      "summary": "Здравствуйте! Необходимо перефразировать два файла с текстами для сайтов, каждый из которых содержит 4300 слов. Один на эстонском, другой на русском. Мы пытались использовать ИИ, но полученный текст имеет низкую уникальность. Нам нужно убедиться, что Google не распознает сайты как дубликаты.",
+      "budget": 500,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-7d1555766fabd7",
       "title": "Шопифай-разработчик для доработки интернет-магазина (кастомная тема)",
@@ -94,17 +105,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-c8d271432d9262",
-      "title": "Отладить и довести до рабочего состояния Tampermonkey-тренажёр для Hyperliquid - 700UAH",
-      "url": "https://freelancehunt.com/project/otladit-dovesti-do-rabochego-sostoyaniya/1669056.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-11T11:24:06+00:00",
-      "summary": "Нужен разработчик JavaScript/Tampermonkey, который исправит и проверит скрипт-тренажёр для бумажной торговли на бирже Hyperliquid. Нужны ставки «Вверх/Вниз» по доступным монетам и активам, виртуальный стартовый баланс $62,483, выбор суммы и срока сделки, автоматический расчёт результата и сохранение...",
-      "budget": 700,
-      "currency": "UAH",
-      "beginnerFriendly": false
     },
     {
       "id": "fl.ru-c3d0bf0cdb0faa",
@@ -246,6 +246,28 @@
       "source": "FL.ru",
       "publishedAt": "2026-12-03T08:30:45+00:00",
       "summary": "Здравствуйте. Нам нужны контакты 2000 дилеров удобрений (email, телефон, сайт). Нужно в этой же категории. С исключением общих пост info, office.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-b57921e540f228",
+      "title": "Комплексное восстановление сайта, удаление вирусов и устранение технических ошибок",
+      "url": "https://www.fl.ru/projects/5530103/kompleksnoe-vosstanovlenie-sayta-udalenie-virusov-i-ustranenie-tehnicheskih-oshibok.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-22T08:51:16+00:00",
+      "summary": "Необходимо провести комплексную техническую проверку существующего сайта, устранить обнаруженные проблемы и привести его в стабильное рабочее состояние. Список необходимых...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-218d60836599f8",
+      "title": "Нужен консольный торговый бот на Python (без графического интерфейса)",
+      "url": "https://www.fl.ru/projects/5529898/nujen-konsolnyiy-torgovyiy-bot-na-python-bez-graficheskogo-interfeysa-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-11-20T06:10:37+00:00",
+      "summary": "Здравствуйте! Краткое описание. Нужен консольный торговый бот на Python (без графического интерфейса). Суть задачи: • Бот опрашивает бесплатный внешний API по заданному...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
