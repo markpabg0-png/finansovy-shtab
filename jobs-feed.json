@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:11:35.779622+00:00",
+  "updatedAt": "2026-12-14T17:51:23.626473+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,61 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-ed15992fa8b660",
+      "title": "Создание лендинга для клуба по стрельбе из лука",
+      "url": "https://freelancehunt.com/project/stvorennya-lendingu-dlya-klubu-zi-strilbi/1669487.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T17:13:47+00:00",
+      "summary": "Необходимо создать лендинг для клуба традиционной стрельбы из лука. Хочется получить современный, атмосферный сайт с элементами лесной и кельтской эстетики. Основные блоки: Главный экран. Информация о клубе. Расписание и стоимость тренировок. Фотогалерея. Контакты, Google Maps. Кнопки записи на...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-3baaef5a13faae",
+      "title": "Ребрендинг HaHaBerry — обновление айдентики и визуального стиля бренда - 25000UAH",
+      "url": "https://freelancehunt.com/project/rebrending-hahaberry-onovlennya-aydentiki-ta/1669477.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T16:36:38+00:00",
+      "summary": "Ищем опытного бренд-дизайнера для обновления визуальной айдентики HaHaBerry — бренда женского функционального белья. У нас есть готовый брендбук, логотип, дизайн упаковки, маркетинговые материалы и разработанный дизайн сайта в Figma. Задача: переосмыслить существующий стиль, сделать его более универсальным,...",
+      "budget": 25000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d5d6e36b8e44ee",
+      "title": "Консультация таргетолога/контекстолога - 700UAH",
+      "url": "https://freelancehunt.com/project/konsultatsiya-targetolog-kontekstolog/1669459.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T15:55:56+00:00",
+      "summary": "Я занимаюсь разработкой сайтов для клиентов и хочу продавать сайт + трафик на него. Хочу узнать о методах создания и направления трафика из Instagram на веб-сайт клиента (реклама Meta, бюджеты, цена заявки) Ниша: мастера, локальные услуги, товарка. Желательно с кейсами. Формат: онлайн-звонок на 1...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-322d2bb1c0d01e",
+      "title": "Необходимо переделать действующий интернет-магазин компании «Еврокамин» на Prom.ua под ключ. - 5000UAH",
+      "url": "https://freelancehunt.com/project/potribno-pererobiti-diyuchiy-internet-magazin-kompaniyi-evrokamin/1669453.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T15:14:29+00:00",
+      "summary": "Необходимо переделать действующий интернет-магазин компании «Еврокамин» на Prom.ua под ключ. Интересует современный дизайн, баннеры, оформление каталога, категории, новинки и хиты продаж. В качестве примера оформления взять Kaminix и Kachel Plus. Бюджет — 5 000–6 000 грн. Также интересует дальнейшее...",
+      "budget": 5000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a7c134ef83aee4",
+      "title": "AI-видеокреатор / монтажер для YouTube, соцсетей и сайта (оплачиваемое Тестовое Задание)",
+      "url": "https://freelancehunt.com/project/ai-videokreator-montazher-dlya-youtube-sotsmerezh/1669446.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T14:33:15+00:00",
+      "summary": "Ищем AI-видеокреатора / монтажера для запуска и развития видеоконтента сервиса дистанционных документальных услуг. На старте работаем без живой видеосъемки — весь контент создается на базе AI-генерации с нуля. Ваша задача — помочь выстроить единый визуальный стиль бренда и наладить производство коротких...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "pishem24-41064",
       "source": "Пишем24",
@@ -30,17 +85,6 @@
       "budget": 1500,
       "currency": "RUB",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d671fff8b57155",
-      "title": "Создание лендинга для клуба по стрельбе из лука",
-      "url": "https://freelancehunt.com/project/stvorennya-lendingu-dlya-klubu-zi-strilbi/1669415.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-14T12:10:04+00:00",
-      "summary": "Необходимо создать лендинг для клуба традиционной стрельбы из лука. Хотелось бы получить современный, атмосферный сайт с элементами лесной и кельтской эстетики. Основные блоки: Главный экран. Информация о клубе. Расписание и стоимость тренировок. Фотогалерея. Контакты, Google Maps. Кнопки записи...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-7257332788194c",
@@ -249,6 +293,17 @@
       "publishedAt": "2026-12-06T04:26:38+00:00",
       "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
       "budget": 70000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-22738cf4d2a80b",
+      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
+      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-04T09:52:41+00:00",
+      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
+      "budget": 30000,
       "currency": "RUB",
       "beginnerFriendly": false
     }
