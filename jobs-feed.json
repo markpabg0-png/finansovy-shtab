@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:31:39.455768+00:00",
+  "updatedAt": "2026-12-14T14:11:35.779622+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,52 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "pishem24-41064",
+      "source": "Пишем24",
+      "url": "https://pishem24.ru/projects/life_safety/other/41064",
+      "title": "Медицинское обеспечение военнослужащих в мирное и военное время:Базовые профессиональные навыки медицинской сестры / медицинского брата (в том числе: а) бесконфликтное общение и саморегуляция в повседневной деятельности ",
+      "summary": "Другое · Сдать до 16.12.2026\nТип работы - практическая работа в которой важно привести авторское видение, в которой необходимо раскрыть элементы под буквами( а), б),..), где каждый элемент является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соот",
+      "publishedAt": "2026-12-14T12:43:00+00:00",
+      "deadline": "2026-12-16",
+      "budget": 1500,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "pishem24-41063",
+      "source": "Пишем24",
+      "url": "https://pishem24.ru/projects/life_safety/other/41063",
+      "title": "Символы воинской части. Боевые традиции Вооружённых Сил России:Анализ, систематизация и оценка состава воинских званий Вооружённых Сил Российской Федерации",
+      "summary": "Другое · Сдать до 16.12.2026\nТип работы - практическая работа в которой важно привести авторское видение на что указывают слова \"анализ\" и \"оценка\" в теме, работа должна быть разбита на несколько пунктов , где должно быть не менее 1-2 подпунктов. Работа должна содержать авторскую оценку в соответствии с названием темы. Требован",
+      "publishedAt": "2026-12-14T12:40:00+00:00",
+      "deadline": "2026-12-16",
+      "budget": 1500,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d671fff8b57155",
+      "title": "Создание лендинга для клуба по стрельбе из лука",
+      "url": "https://freelancehunt.com/project/stvorennya-lendingu-dlya-klubu-zi-strilbi/1669415.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T12:10:04+00:00",
+      "summary": "Необходимо создать лендинг для клуба традиционной стрельбы из лука. Хотелось бы получить современный, атмосферный сайт с элементами лесной и кельтской эстетики. Основные блоки: Главный экран. Информация о клубе. Расписание и стоимость тренировок. Фотогалерея. Контакты, Google Maps. Кнопки записи...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-7257332788194c",
+      "title": "Разработка веб-приложений. React / TypeScript.",
+      "url": "https://freelancehunt.com/project/web-application-development-react/1669395.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T10:35:32+00:00",
+      "summary": "### Необходимые компетенции - React / JavaScript / TypeScript - HTML5 / CSS3 / Адаптивный дизайн - Интеграция сторонних JavaScript SDK - Интеграция REST API - Google Tag Manager / GA4 / Трекинг - Оптимизация веб-производительности - Git / Развертывание ### Описание проекта Ищем опытного Frontend-разработчика...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-f2644da6ad9824",
       "title": "Документация по облачной инфраструктуре AWS для небольшого приложения электронной коммерции - 25USD",
@@ -63,45 +109,12 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-05d703af08e225",
-      "title": "Доработать готовый сайт кейсов Rust: баги и мелочи дизайна (TypeScript)",
-      "url": "https://freelancehunt.com/project/dorabotat-gotovyiy-sayt-keysov-rust-bagi/1669266.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T10:25:53+00:00",
-      "summary": "Привет. Ищу разработчика, чтобы довести до запуска мой сайт с открытием кейсов со скинами Rust. Что за проект. Игрок заходит через Steam, пополняет баланс криптой или скинами и играет: кейсы, батлы, апгрейдер, краш, колесо, мины. Есть уровни и награды, рейкбек, VIP, ежедневные бесплатные кейсы, партнёрка,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-5ba552179aa1df",
-      "title": "Продвижение сайта/компании",
-      "url": "https://freelancehunt.com/project/prosuvannya-saytu-firmi/1669264.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T09:53:28+00:00",
-      "summary": "В поисках партнера-специалиста по SMM и продвижению сайта (сфера услуг, а именно, клининговая компания). Начало работы - ориентировочно с конца января. До этого - обсуждение деталей и подготовка материалов. Разрешается разумное использование AI приложений. При успешном запуске и привлечении клиентов...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-0fdf8262d93ede",
       "title": "Telegram-бот: Аукцион автомобилей",
       "url": "https://www.fl.ru/projects/5532311/telegram-bot-auktsion-avtomobiley-.html",
       "source": "FL.ru",
       "publishedAt": "2026-12-13T08:08:53+00:00",
       "summary": "Нужен разработчик Telegram-бота для аукциона автомобилей Есть Telegram-канал, требуется запустить в нём онлайн-аукцион автомобилей. Каждый лот публикуется постом (видео, фото,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-30aa57e4446468",
-      "title": "Настройка таргетированной рекламы",
-      "url": "https://freelancehunt.com/project/nalashtuvannya-targetovanoyi-reklami/1669254.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T07:59:59+00:00",
-      "summary": "Ищем хорошего таргетолога, который хорошо настроит рекламу с креативом для привлечения клиентов на наш сайт sell-vix.com по выкупу электроники. Бизнес новый, поэтому бюджет минимальный!",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -236,17 +249,6 @@
       "publishedAt": "2026-12-06T04:26:38+00:00",
       "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
       "budget": 70000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-22738cf4d2a80b",
-      "title": "Настройка системы сокращения ссылок и резервного копирования (Бюджет: 30 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531443/nastroyka-sistemyi-sokrascheniya-ssyilok-i-rezervnogo-kopirovaniya.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-04T09:52:41+00:00",
-      "summary": "Планируем генерировать UTM-метки и короткие ссылки для отслеживания переходов на сайт, тг канал, в личные чаты и тд. На первоначальном этапе — более 500 ссылок с дальнейшим...",
-      "budget": 30000,
       "currency": "RUB",
       "beginnerFriendly": false
     }
