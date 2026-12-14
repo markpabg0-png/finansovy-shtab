@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:09:45.524131+00:00",
+  "updatedAt": "2026-12-14T10:31:39.455768+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-f2644da6ad9824",
+      "title": "Документация по облачной инфраструктуре AWS для небольшого приложения электронной коммерции - 25USD",
+      "url": "https://freelancehunt.com/project/aws-cloud-infrastructure-documentation-for/1669361.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-14T07:15:42+00:00",
+      "summary": "Мне нужна четкая техническая документация на английском языке для инфраструктуры AWS небольшого веб-приложения электронной коммерции (регион: eu-central-1, две зоны доступности). Среда: VPC с публичными, частными приложениями и частными подсетями баз данных, балансировщик нагрузки приложений, группа...",
+      "budget": 25,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-c1aa2e523530aa",
+      "title": "iOS-приложение: клиент сервиса по подписке (для всех)",
+      "url": "https://www.fl.ru/projects/5532370/ios-prilojenie-klient-servisa-po-podpiske.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-14T06:15:05+00:00",
+      "summary": "> Нужен iOS-разработчик на приложение-клиент для сервиса по подписке. > > Что делает приложение: > > - подключается к сервису по готовому сетевому ядру > - показывает статус подписки и срок действия > - кнопка продления: открывает сайт или Telegram-бота (покупок внутри приложения нет) > - простой личный кабинет: данные аккаунта, устройства, инструкция > > Что важно: > > - Swift / SwiftUI, минимальная поддержка iOS 15",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
     {
       "id": "fl.ru-69320625576df8",
       "title": "Администрирование сервера (для всех)",
@@ -30,17 +52,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-c93f8c22045e1c",
-      "title": "Специалист по продвижению в чате GPT(ИИ) - 10000UAH",
-      "url": "https://freelancehunt.com/project/spetsialist-po-prosuvannyu-chati-gpt-ii/1669330.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T20:10:54+00:00",
-      "summary": "нужно вывести два сайта, чтобы их рекомендовал ИИ, для этого нужно сделать комплекс работ: гео метки + статьи + вести блог SEO специалист будет отдельно готов работать и платить за результат (исключительно за результат) если нет сдвига в первый месяц, то прощаемся и режу рейтинг",
-      "budget": 10000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-08cdcd1732277f",
       "title": "Запуск трафика на товарку - 20000UAH",
       "url": "https://freelancehunt.com/project/zapusk-trafiku-na-tovarku/1669326.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -50,17 +61,6 @@
       "budget": 20000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-948ad60d4da13c",
-      "title": "Веб-мастер, фронтенд-разработчик - 2000UAH",
-      "url": "https://freelancehunt.com/project/veb-mayster-frontend-rozrobnik/1669312.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-13T17:43:11+00:00",
-      "summary": "Запустить html файл на хостинг и полностью сделать так, чтобы сайт работал. И научить меня это делать. Очень нужна помощь, народ.",
-      "budget": 2000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-05d703af08e225",
@@ -102,17 +102,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-13T07:59:59+00:00",
       "summary": "Ищем хорошего таргетолога, который хорошо настроит рекламу с креативом для привлечения клиентов на наш сайт sell-vix.com по выкупу электроники. Бизнес новый, поэтому бюджет минимальный!",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-7d1555766fabd7",
-      "title": "Шопифай-разработчик для доработки интернет-магазина (кастомная тема)",
-      "url": "https://freelancehunt.com/project/shopify-rozrobnik-dlya-doopratsyuvannya-internet-magazinu-kastomna-tema/1669217.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-12T19:09:07+00:00",
-      "summary": "Здравствуйте! Ищем опытного разработчика Shopify для обновления сайта британской B2B-компании, специализирующейся на поставках профессиональной гигиенической продукции. Наш сайт: https://tishahygiene.co.uk/ В связи с обновлением позиционирования компании планируем доработать интернет-магазин. Все изменения...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
