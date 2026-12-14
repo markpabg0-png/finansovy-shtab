@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:00:41.276691+00:00",
+  "updatedAt": "2026-12-14T06:09:45.524131+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-69320625576df8",
+      "title": "Администрирование сервера (для всех)",
+      "url": "https://www.fl.ru/projects/5532389/administrirovanie-servera.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-14T05:44:06+00:00",
+      "summary": "Сервер компорметирован, похоже на Web shell найти причину взлома Стоимость договорная",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-d979acef6b0859",
       "title": "Парсер - 1000UAH",
@@ -102,17 +113,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-12T19:09:07+00:00",
       "summary": "Здравствуйте! Ищем опытного разработчика Shopify для обновления сайта британской B2B-компании, специализирующейся на поставках профессиональной гигиенической продукции. Наш сайт: https://tishahygiene.co.uk/ В связи с обновлением позиционирования компании планируем доработать интернет-магазин. Все изменения...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-1282373ced80cc",
-      "title": "Школа Таро",
-      "url": "https://freelancehunt.com/project/shkola-taro/1669208.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-12T17:43:10+00:00",
-      "summary": "Ищу специалиста для создания сайта авторской онлайн-школы Таро под ключ. Необходимый функционал: • Индивидуальный премиальный дизайн в черно-золотых цветах. • Продающая страница курса. • Два учебных модуля: БАЗА и PRO. • Личный кабинет ученицы. • Видеоуроки с поэтапным открытием доступа. • Домашние задания...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
