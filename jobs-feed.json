@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:59:34.855461+00:00",
+  "updatedAt": "2026-12-15T17:44:08.176520+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,72 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-3a829da0f8db34",
+      "title": "Парсер или API AUTORIA - 2000UAH",
+      "url": "https://freelancehunt.com/project/parser-ili-api-autoria/1669685.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T16:42:22+00:00",
+      "summary": "нужен устойчевый стабильно работающий парсер для сайта авториа или куплю АПИ если уже есть готовый проект",
+      "budget": 2000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-aa0f42af9c7fde",
+      "title": "ИИ-ассистент для ландшафтного дизайнера",
+      "url": "https://freelancehunt.com/project/ii-assistent-dlya-landshaftnogo-dizaynera/1669678.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T16:12:32+00:00",
+      "summary": ". Автоматизация ответов в Фейсбуке и Телеграме (ИИ-боты и омниканальность)Чтобы бот общался на традиционном языке, применяя следующие запросы о стоимости газона, автополива или проекта и собирая контакты, используйте эту платформу:ManyChat (с интеграцией ChatGPT/OpenAI API)Для этого: Идеально подходит...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-46ccaab676b535",
+      "title": "Заполнить таблицу Exel по данным с сайта статистики банков",
+      "url": "https://www.fl.ru/projects/5532583/zapolnit-tablitsu-exel-po-dannyim-s-sayta-statistiki-bankov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-15T15:56:54+00:00",
+      "summary": "Нужно на странице рейтингов банков Banki.ru выбирать эти 10 строк и заполнить данные за 2021-2026 года (какая-то часть уже заполнена): 1. Основные показатели: • Активы нетто...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-94de0d9cbbdb3c",
+      "title": "UX/UI-дизайн Shopify-магазина и создание графического контента - 650USD",
+      "url": "https://freelancehunt.com/project/ux-ui-dizayn-shopify-magazina-sozdanie-graficheskogo-kontenta/1669668.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T15:13:05+00:00",
+      "summary": "Планируем перенос старого сайта gerchway.com на Shopify с использованием готовой премиальной темы. Ищем дизайнера для разработки визуальной концепции и UX/UI-дизайна Shopify-магазина на основе готовой темы с учетом существующей визуальной идентичности бренда. Открыты к новым дизайнерским решениям, улучшению...",
+      "budget": 650,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-8659d130f27917",
+      "title": "Оптимизация скрипта",
+      "url": "https://freelancehunt.com/project/optimizatsiya-skripta/1669665.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T15:02:20+00:00",
+      "summary": "Есть готовый скрипт для Tampermonkey на JavaScript. Нужно его оптимизировать: повысить скорость и стабильность работы и исправить несколько ошибок в логике.Детали обсудим лично.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ef464bbdbd6133",
+      "title": "Веб-приложение для поиска лидов",
+      "url": "https://freelancehunt.com/project/veb-zastosunok-dlya-poshuku-lidiv/1669662.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T14:53:28+00:00",
+      "summary": "Мне нужен телеграм-бот или веб-приложение, которое будет извлекать номера телефонов профессиональных продавцов из авториа А также номера телефонов из гугла, олх, инсты, фейсбука, тредса, тик тока, людей, занимающихся автопригоном из США и Канады",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-84272247d224ec",
       "title": "Смена системы управления бизнесом. Внедрение систематизации. - 10000UAH",
@@ -74,17 +140,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-8055696e89f2e9",
-      "title": "Прогнать сайт по базе ссылок и оставить комментарии на сайтах",
-      "url": "https://freelancehunt.com/project/prognati-sayt-po-bazi-linkiv/1669572.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T08:09:24+00:00",
-      "summary": "Нужно прогнать сайт по базе ссылок (это комментарии) и оставить комментарии на сайтах в базе 2000+ ссылок нужно оставить комментарии на этих сайтах с ссылкой на сайт",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-62c313d68ad9e5",
       "title": "Сайт-визитка для музыкальной школы - 150USD",
       "url": "https://freelancehunt.com/project/sayt-vizitka-dlya-muzyikalnoy-shkolyi/1669546.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -107,17 +162,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-20a160778f139c",
-      "title": "Art Mirrors таргет фб - 50USD",
-      "url": "https://freelancehunt.com/project/art-mirrors-target-fb/1669514.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-14T19:31:07+00:00",
-      "summary": "Необходимо настроить и запустить рекламу дизайнерских зеркал ручной работы из натурального дерева (Live Edge Mirrors) на американский рынок. Цель: получение заявок от потенциальных покупателей непосредственно через рекламную форму Facebook и Instagram, без перехода на сайт. Что нужно сделать: Настроить...",
-      "budget": 50,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-7be4b2abdab416",
       "title": "Создать интернет-магазин под ключ с личным кабинетом и отчётами",
       "url": "https://www.fl.ru/projects/5532472/sozdat-internet-magazin-pod-klyuch-s-lichnyim-kabinetom-i-otchtami.html",
@@ -126,52 +170,6 @@
       "summary": "Нужен интернет-магазин офисных товаров для компаний. Покупатель должен найти товар в каталоге, добавить его в корзину и оформить заказ. В личном кабинете он видит историю и...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3baaef5a13faae",
-      "title": "Ребрендинг HaHaBerry — обновление айдентики и визуального стиля бренда - 25000UAH",
-      "url": "https://freelancehunt.com/project/rebrending-hahaberry-onovlennya-aydentiki-ta/1669477.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-14T16:36:38+00:00",
-      "summary": "Ищем опытного бренд-дизайнера для обновления визуальной айдентики HaHaBerry — бренда женского функционального белья. У нас есть готовый брендбук, логотип, дизайн упаковки, маркетинговые материалы и разработанный дизайн сайта в Figma. Задача: переосмыслить существующий стиль, сделать его более универсальным,...",
-      "budget": 25000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-322d2bb1c0d01e",
-      "title": "Необходимо переделать действующий интернет-магазин компании «Еврокамин» на Prom.ua под ключ. - 5000UAH",
-      "url": "https://freelancehunt.com/project/potribno-pererobiti-diyuchiy-internet-magazin-kompaniyi-evrokamin/1669453.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-14T15:14:29+00:00",
-      "summary": "Необходимо переделать действующий интернет-магазин компании «Еврокамин» на Prom.ua под ключ. Интересует современный дизайн, баннеры, оформление каталога, категории, новинки и хиты продаж. В качестве примера оформления взять Kaminix и Kachel Plus. Бюджет — 5 000–6 000 грн. Также интересует дальнейшее...",
-      "budget": 5000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "pishem24-41064",
-      "source": "Пишем24",
-      "url": "https://pishem24.ru/projects/life_safety/other/41064",
-      "title": "Медицинское обеспечение военнослужащих в мирное и военное время:Базовые профессиональные навыки медицинской сестры / медицинского брата (в том числе: а) бесконфликтное общение и саморегуляция в повседневной деятельности ",
-      "summary": "Другое · Сдать до 16.12.2026\nТип работы - практическая работа в которой важно привести авторское видение, в которой необходимо раскрыть элементы под буквами( а), б),..), где каждый элемент является отдельным пунктом в работе, внутри которого также должно быть не менее 1 подпункта. Работа должна содержать авторскую оценку в соот",
-      "publishedAt": "2026-12-14T12:43:00+00:00",
-      "deadline": "2026-12-16",
-      "budget": 1500,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "pishem24-41063",
-      "source": "Пишем24",
-      "url": "https://pishem24.ru/projects/life_safety/other/41063",
-      "title": "Символы воинской части. Боевые традиции Вооружённых Сил России:Анализ, систематизация и оценка состава воинских званий Вооружённых Сил Российской Федерации",
-      "summary": "Другое · Сдать до 16.12.2026\nТип работы - практическая работа в которой важно привести авторское видение на что указывают слова \"анализ\" и \"оценка\" в теме, работа должна быть разбита на несколько пунктов , где должно быть не менее 1-2 подпунктов. Работа должна содержать авторскую оценку в соответствии с названием темы. Требован",
-      "publishedAt": "2026-12-14T12:40:00+00:00",
-      "deadline": "2026-12-16",
-      "budget": 1500,
-      "currency": "RUB",
       "beginnerFriendly": false
     },
     {
@@ -305,17 +303,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "fl.ru-f2d9fca998f914",
-      "title": "TG Бот с искусственным интеллектом для поиска товаров (Бюджет: 10 000 ₽)",
-      "url": "https://www.fl.ru/projects/5531597/tg-bot-s-iskusstvennyim-intellektom-dlya-poiska-tovarov.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-06T06:08:41+00:00",
-      "summary": "Разработка Telegram-бота с AI-поиском автомобилей и запчастей Ищем разработчика для создания Telegram-бота с интегрированным искусственным интеллектом, предназначенного для...",
-      "budget": 10000,
-      "currency": "RUB",
-      "beginnerFriendly": false
     }
   ]
 }
