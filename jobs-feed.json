@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:24:56.092185+00:00",
+  "updatedAt": "2026-12-15T01:59:01.503048+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -9,6 +9,17 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-62c313d68ad9e5",
+      "title": "Сайт-визитка для музыкальной школы - 150USD",
+      "url": "https://freelancehunt.com/project/sayt-vizitka-dlya-muzyikalnoy-shkolyi/1669546.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T00:17:42+00:00",
+      "summary": "Нужен простой сайт-визитка для музыкальной школы на несколько страниц. Есть старый сайт, всю информацию для заполнения нужно взять оттуда. Приоритет на дизайн. Тоесть задача обновить внешний вид сайта с упором на красивый дизайн, простоту и удобство использования. Сайт должен быть адаптирован для всех...",
+      "budget": 150,
+      "currency": "USD",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-1c08b2149d666a",
       "title": "Техническое задание: разработка сайта стоматологической клиники - 12000UAH",
@@ -27,17 +38,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-14T19:31:07+00:00",
       "summary": "Необходимо настроить и запустить рекламу дизайнерских зеркал ручной работы из натурального дерева (Live Edge Mirrors) на американский рынок. Цель: получение заявок от потенциальных покупателей непосредственно через рекламную форму Facebook и Instagram, без перехода на сайт. Что нужно сделать: Настроить...",
-      "budget": 50,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-2f59d23ee629b9",
-      "title": "Сайт на Wix для индивидуальных зеркал с живым краем - 50USD",
-      "url": "https://freelancehunt.com/project/sayt-na-wix-dlya-custom-live/1669499.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-14T18:21:32+00:00",
-      "summary": "Создание сайта на Wix — Fedenko Mirrors Необходимо оформить стильный сайт-магазин для мастера, который изготавливает дизайнерские зеркала ручной работы из натурального дерева (Live Edge Mirrors). Платформа: Wix, платная подписка уже оплачена. Рынок: США. Язык сайта: английский. Цель: продажа готовых...",
       "budget": 50,
       "currency": "USD",
       "beginnerFriendly": false
