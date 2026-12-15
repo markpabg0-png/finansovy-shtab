@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:44:08.176520+00:00",
+  "updatedAt": "2026-12-15T21:27:40.831845+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-ac1bbbc17948a4",
+      "title": "Настройка инфраструктуры двух проектов: GitHub, Vercel, PostgreSQL и CI/CD - 300USD",
+      "url": "https://freelancehunt.com/project/nastroyka-infrastrukturyi-dvuh-proektov-github-vercel/1669720.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T21:09:57+00:00",
+      "summary": "Next.js, TypeScript, Node.js— понимание технологии нашего сайта. GitHub и GitHub Actions— управление репозиториями и автоматические проверки. Vercel— настройка развёртывания и тестовых окружений. PostgreSQL, Supabase или Neon— работа с базами данных. CI/CD— автоматизация тестирования и публикации кода. Cybersecurity—...",
+      "budget": 300,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-21328907da9894",
+      "title": "Продвижение бренда в Facebook-группах (владельцы кошек и собак, NL/BE)",
+      "url": "https://freelancehunt.com/project/prodvizhenie-brenda-facebook-gruppah-vladeltsyi-koshek/1669711.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T19:31:11+00:00",
+      "summary": "Zoospot (zoospot.nl) — интернет-магазин товаров для путешествий с животными в Нидерландах: переноски, рюкзаки, автокресла. Задача: быть полезным участником в 10–15 Facebook-группах о кошках, собаках и поездках с ними. Отвечать на вопросы и давать советы. Первые 2 недели — без упоминаний бренда. Дальше...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-3a829da0f8db34",
       "title": "Парсер или API AUTORIA - 2000UAH",
@@ -27,6 +49,17 @@
       "summary": ". Автоматизация ответов в Фейсбуке и Телеграме (ИИ-боты и омниканальность)Чтобы бот общался на традиционном языке, применяя следующие запросы о стоимости газона, автополива или проекта и собирая контакты, используйте эту платформу:ManyChat (с интеграцией ChatGPT/OpenAI API)Для этого: Идеально подходит...",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-c25e3506338039",
+      "title": "Привлечение трафика из TikTok, Instagram и Threads в Telegram Mini App - 3000UAH",
+      "url": "https://freelancehunt.com/project/zaluchennya-trafiku-tiktok-instagram-ta/1669677.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-15T16:02:13+00:00",
+      "summary": "Ищем специалиста для привлечения трафика в Telegram Mini App PoDrop — игрового проекта с коллекционными Telegram-подарками. Задачи: Привлечение органического трафика из TikTok, Instagram Reels и Threads. Создание и публикация вирусного контента. Тестирование различных форматов видео и рекламных креативов....",
+      "budget": 3000,
+      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
