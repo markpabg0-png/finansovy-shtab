@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:57:20.335233+00:00",
+  "updatedAt": "2026-12-16T20:56:12.577559+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-f85fa7143a03f0",
+      "title": "Сайт на Wix для индивидуальных зеркал с живым краем - 101USD",
+      "url": "https://freelancehunt.com/project/sayt-na-wix-dlya-custom-live/1669878.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T19:44:17+00:00",
+      "summary": "Создание сайта на Wix — Fedenko Mirrors Необходимо быстро оформить стильный сайт-магазин для мастера, который изготавливает дизайнерские зеркала ручной работы из натурального дерева (Live Edge Mirrors). Платформа: исключительно Wix, платная подписка уже оплачена. Рынок: США. Язык сайта: английский. Цель:...",
+      "budget": 101,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-78369f12fae732",
+      "title": "Специалист по CRO для платформы спортивных прогнозов (лендинг + оформление заказа) - 600EUR",
+      "url": "https://freelancehunt.com/project/cro-specialist-for-sports-prediction-challenge/1669852.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T17:02:22+00:00",
+      "summary": "Мы управляем онлайн-платформой, где пользователи покупают платный спортивный прогнозный челлендж (единовременная покупка, от 40 до 900 долларов). Трафик в основном поступает из рекламы в Meta и TikTok, в основном мобильной, на 6 языках (АНГ, ФР, ИСП, ПТ, ИТ, ПЛ).Что нам нужно: Полный аудит CRO нашей...",
+      "budget": 600,
+      "currency": "EUR",
+      "beginnerFriendly": true
+    },
     {
       "id": "fl.ru-6c6f1639cf126d",
       "title": "Разработка мобильного приложения для клиента и технического веб-кабинета для команды PHD",
@@ -85,17 +107,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-5b4dbbad172196",
-      "title": "Консультация PPC специалиста по переносу сайта с Прома на Хорошоп в Google Shopping - 700UAH",
-      "url": "https://freelancehunt.com/project/google-shopping-konsultatsiya-ppc-spetsialista-po/1669753.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-16T08:59:39+00:00",
-      "summary": "У нас есть магазин на проме, к которому подключен Гугл шопинг. Хотим создать сайт на Хорошопе под тем же брендом, чтобы не платить промо по 10 грн с каждой заявки. Нужен консалт, как правильно запустить в гугл адс новый магазин. Делать полностью новый кабинет или переносить домен и запускаться на том...",
-      "budget": 700,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-08d55eb34db081",
       "title": "Крауд-посилання для інтернет-магазину",
       "url": "https://freelancehunt.com/project/kraud-posilannya-dlya-internet-magazinu/1669741.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -126,50 +137,6 @@
       "summary": "Ищу одного частного Fullstack-разработчика (Python/FastAPI + React/Vue, PostgreSQL, Docker) для сборки MVP веб-сервиса оценки кандидатов (HR / профайлинг). Агентства и команды...",
       "budget": 150000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ac1bbbc17948a4",
-      "title": "Настройка инфраструктуры двух проектов: GitHub, Vercel, PostgreSQL и CI/CD - 300USD",
-      "url": "https://freelancehunt.com/project/nastroyka-infrastrukturyi-dvuh-proektov-github-vercel/1669720.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T21:09:57+00:00",
-      "summary": "Next.js, TypeScript, Node.js— понимание технологии нашего сайта. GitHub и GitHub Actions— управление репозиториями и автоматические проверки. Vercel— настройка развёртывания и тестовых окружений. PostgreSQL, Supabase или Neon— работа с базами данных. CI/CD— автоматизация тестирования и публикации кода. Cybersecurity—...",
-      "budget": 300,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-21328907da9894",
-      "title": "Продвижение бренда в Facebook-группах (владельцы кошек и собак, NL/BE)",
-      "url": "https://freelancehunt.com/project/prodvizhenie-brenda-facebook-gruppah-vladeltsyi-koshek/1669711.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T19:31:11+00:00",
-      "summary": "Zoospot (zoospot.nl) — интернет-магазин товаров для путешествий с животными в Нидерландах: переноски, рюкзаки, автокресла. Задача: быть полезным участником в 10–15 Facebook-группах о кошках, собаках и поездках с ними. Отвечать на вопросы и давать советы. Первые 2 недели — без упоминаний бренда. Дальше...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-3a829da0f8db34",
-      "title": "Парсер или API AUTORIA - 2000UAH",
-      "url": "https://freelancehunt.com/project/parser-ili-api-autoria/1669685.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T16:42:22+00:00",
-      "summary": "нужен устойчевый стабильно работающий парсер для сайта авториа или куплю АПИ если уже есть готовый проект",
-      "budget": 2000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-aa0f42af9c7fde",
-      "title": "ИИ-ассистент для ландшафтного дизайнера",
-      "url": "https://freelancehunt.com/project/ii-assistent-dlya-landshaftnogo-dizaynera/1669678.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T16:12:32+00:00",
-      "summary": ". Автоматизация ответов в Фейсбуке и Телеграме (ИИ-боты и омниканальность)Чтобы бот общался на традиционном языке, применяя следующие запросы о стоимости газона, автополива или проекта и собирая контакты, используйте эту платформу:ManyChat (с интеграцией ChatGPT/OpenAI API)Для этого: Идеально подходит...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     },
     {
@@ -325,17 +292,6 @@
       "budget": 900000,
       "currency": "RUB",
       "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-67a70ac86e1134",
-      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
-      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-08T05:17:56+00:00",
-      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     }
   ]
 }
