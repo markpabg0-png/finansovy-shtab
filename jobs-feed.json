@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:15:06.357792+00:00",
+  "updatedAt": "2026-12-16T16:57:20.335233+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,72 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-6c6f1639cf126d",
+      "title": "Разработка мобильного приложения для клиента и технического веб-кабинета для команды PHD",
+      "url": "https://www.fl.ru/projects/5532692/razrabotka-mobilnogo-prilojeniya-dlya-klienta-i-tehnicheskogo-veb-kabineta-dlya-komandyi-phd.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-16T15:58:32+00:00",
+      "summary": "На первом этапе BIM-проектировщик собирает исполнительную модель дома (As-Built) и выгружает структурированные данные: плоскую базу в Excel/CSV со сквозными ID и флагами...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f9a6dc12c09805",
+      "title": "Chat Bot воронка - 330EUR",
+      "url": "https://freelancehunt.com/project/chat-bot-voronka/1669844.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T15:32:50+00:00",
+      "summary": "Ищем фрилансера, который сам придумает и соберёт чат-бот и автоворонку «под ключ», а затем будет её сопровождать и докручивать. Старт — 300 €, продолжение работ — по договорённости, общий бюджет не более 800 €. Все сервисы должны быть европейскими (компания и серверы в ЕС, соответствие GDPR/DSGVO). Что...",
+      "budget": 330,
+      "currency": "EUR",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-be5d7739804b57",
+      "title": "Новый дизайн из Figma + интернет-магазин на WordPress/WooCommerce с онлайн-оплатой - 50000UAH",
+      "url": "https://freelancehunt.com/project/novyiy-dizayn-iz-figma-internet-magazin/1669841.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T15:22:36+00:00",
+      "summary": "Работа описана в одном техническом задании (прикреплено к проекту) и состоит из двух частей, Приоритет 1 и Приоритет 2. Сейчас это один общий проект. После выбора исполнителя он будет разделён на два отдельных проекта, каждый со своей оплатой и приёмкой. Первым выполняется Приоритет 1 - цена 25000 грн,...",
+      "budget": 50000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-de05dfe7bfdbd0",
+      "title": "N8N - Оптимизация генерации контента и постинга на сайты",
+      "url": "https://freelancehunt.com/project/n8n-optimizatsiya-generatsiyi-kontentu/1669835.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T15:08:55+00:00",
+      "summary": "Ищем специалиста по n8n для автоматизации контент-процессов (WordPress) Необходимо настроить автоматизированный процесс через n8n, который будет включать: Генерацию контента по заданным темам и требованиям. Добавление изображений в контент: через скриншоты или AI-генерацию. Автоматическое форматирование...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-c6e44bfca6c7ac",
+      "title": "Ищем специалиста для полного наполнения интернет-магазина (OpenCart + Торгсофт)",
+      "url": "https://freelancehunt.com/project/shukaemo-spetsialista-dlya-povnogo-napovnennya-internet-magazinu/1669831.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T15:01:48+00:00",
+      "summary": "У нас есть готовый сайт интернет-магазина, но он пока пустой. Ищем опытного специалиста, который сможет полностью подготовить его к работе и продажам — от оформления до загрузки всего нашего ассортимента.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-82e68137d5212e",
+      "title": "Тикток консультация",
+      "url": "https://freelancehunt.com/project/tiktok-konsultatsiya/1669803.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-16T13:44:44+00:00",
+      "summary": "Я хотел рекламировать сайт авто из США, где можно ставить ставки. И мне пришел бан с текстом Запрещенная индустрия - Азартные игры Вы можете подать апелляцию в течение 180 дней. Мы рекомендуем вам ознакомиться с нашими Правила апелляции, чтобы убедиться, что процесс апелляции справедливый и последовательный,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-9a96ac5caf0715",
       "title": "Добавить на сайт мастер настройки",
@@ -107,56 +173,12 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-c25e3506338039",
-      "title": "Привлечение трафика из TikTok, Instagram и Threads в Telegram Mini App - 3000UAH",
-      "url": "https://freelancehunt.com/project/zaluchennya-trafiku-tiktok-instagram-ta/1669677.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T16:02:13+00:00",
-      "summary": "Ищем специалиста для привлечения трафика в Telegram Mini App PoDrop — игрового проекта с коллекционными Telegram-подарками. Задачи: Привлечение органического трафика из TikTok, Instagram Reels и Threads. Создание и публикация вирусного контента. Тестирование различных форматов видео и рекламных креативов....",
-      "budget": 3000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-46ccaab676b535",
       "title": "Заполнить таблицу Exel по данным с сайта статистики банков",
       "url": "https://www.fl.ru/projects/5532583/zapolnit-tablitsu-exel-po-dannyim-s-sayta-statistiki-bankov.html",
       "source": "FL.ru",
       "publishedAt": "2026-12-15T15:56:54+00:00",
       "summary": "Нужно на странице рейтингов банков Banki.ru выбирать эти 10 строк и заполнить данные за 2021-2026 года (какая-то часть уже заполнена): 1. Основные показатели: • Активы нетто...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-94de0d9cbbdb3c",
-      "title": "UX/UI-дизайн Shopify-магазина и создание графического контента - 650USD",
-      "url": "https://freelancehunt.com/project/ux-ui-dizayn-shopify-magazina-sozdanie-graficheskogo-kontenta/1669668.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T15:13:05+00:00",
-      "summary": "Планируем перенос старого сайта gerchway.com на Shopify с использованием готовой премиальной темы. Ищем дизайнера для разработки визуальной концепции и UX/UI-дизайна Shopify-магазина на основе готовой темы с учетом существующей визуальной идентичности бренда. Открыты к новым дизайнерским решениям, улучшению...",
-      "budget": 650,
-      "currency": "USD",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8659d130f27917",
-      "title": "Оптимизация скрипта",
-      "url": "https://freelancehunt.com/project/optimizatsiya-skripta/1669665.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T15:02:20+00:00",
-      "summary": "Есть готовый скрипт для Tampermonkey на JavaScript. Нужно его оптимизировать: повысить скорость и стабильность работы и исправить несколько ошибок в логике.Детали обсудим лично.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-ef464bbdbd6133",
-      "title": "Веб-приложение для поиска лидов",
-      "url": "https://freelancehunt.com/project/veb-zastosunok-dlya-poshuku-lidiv/1669662.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T14:53:28+00:00",
-      "summary": "Мне нужен телеграм-бот или веб-приложение, которое будет извлекать номера телефонов профессиональных продавцов из авториа А также номера телефонов из гугла, олх, инсты, фейсбука, тредса, тик тока, людей, занимающихся автопригоном из США и Канады",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -169,17 +191,6 @@
       "publishedAt": "2026-12-15T09:30:40+00:00",
       "summary": "Привет! Ищу надёжного технического специалиста. Срок на сборку демо-бота: 2–3 дня",
       "budget": 5000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-e041d072eb2ddb",
-      "title": "Разработка AI-SaaS (RAG) «под ключ»: (Dify + Claude API + Web + Stripe/ЮKassa) (Бюджет: 100 000 ₽)",
-      "url": "https://www.fl.ru/projects/5532486/razrabotka-ai-saas-rag-pod-klyuch-dify--claude-api--web--stripe-yukassa.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-14T21:17:27+00:00",
-      "summary": "Бюджет проекта: 1 000 € (оплата в рублях по курсу через Безопасную сделку FL.ru или в валюте / крипте по договоренности). Срок реализации: 2–3 недели. О проекте: Создаем...",
-      "budget": 100000,
       "currency": "RUB",
       "beginnerFriendly": false
     },
