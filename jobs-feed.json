@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:27:40.831845+00:00",
+  "updatedAt": "2026-12-16T01:28:26.377498+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "fl.ru-d451f3a2869ac3",
+      "title": "Fullstack-разработчик (Python/FastAPI + React/Vue) на MVP веб-сервиса (Бюджет: 150 000 ₽)",
+      "url": "https://www.fl.ru/projects/5532607/fullstack-razrabotchik-python-fastapi--react-vue-na-mvp-veb-servisa.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-15T21:54:44+00:00",
+      "summary": "Ищу одного частного Fullstack-разработчика (Python/FastAPI + React/Vue, PostgreSQL, Docker) для сборки MVP веб-сервиса оценки кандидатов (HR / профайлинг). Агентства и команды...",
+      "budget": 150000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-ac1bbbc17948a4",
       "title": "Настройка инфраструктуры двух проектов: GitHub, Vercel, PostgreSQL и CI/CD - 300USD",
@@ -171,17 +182,6 @@
       "budget": 1500,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-62c313d68ad9e5",
-      "title": "Сайт-визитка для музыкальной школы - 150USD",
-      "url": "https://freelancehunt.com/project/sayt-vizitka-dlya-muzyikalnoy-shkolyi/1669546.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-15T00:17:42+00:00",
-      "summary": "Нужен простой сайт-визитка для музыкальной школы на несколько страниц. Есть старый сайт, всю информацию для заполнения нужно взять оттуда. Приоритет на дизайн. Тоесть задача обновить внешний вид сайта с упором на красивый дизайн, простоту и удобство использования. Сайт должен быть адаптирован для всех...",
-      "budget": 150,
-      "currency": "USD",
-      "beginnerFriendly": true
     },
     {
       "id": "fl.ru-e041d072eb2ddb",
