@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:59:47.580191+00:00",
+  "updatedAt": "2026-12-17T09:03:41.259587+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,39 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-ebe9fdad5841bd",
+      "title": "Наполнение Wordpress - 720UAH",
+      "url": "https://freelancehunt.com/project/napovnennya-wordpress/1669927.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-17T08:49:22+00:00",
+      "summary": "Необходимо наполнить несколько страниц на английской версии сайта. Аналогично украинской версии сайта. Оплата 120 гривен в час. Работы на 6 часов на первом этапе. Нужен специалист с опытом наполнения сайтов на Wordpress.",
+      "budget": 720,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-53d8a0fd029014",
+      "title": "Техническая модернизация и обновление существующего Laravel-проекта - 700UAH",
+      "url": "https://freelancehunt.com/project/tehnicheskaya-modernizatsiya-obnovlenie-suschestvuyuschego-laravel-proekta/1669920.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-17T08:38:35+00:00",
+      "summary": "Ищем опытного PHP / Laravel-разработчика для технической модернизации существующего веб-проекта. Необходимо провести обновление серверной и программной части, устранить обнаруженные уязвимости, исправить ошибки интерфейса и повысить общую стабильность работы сайта. Основные задачи: Обновление PHP и Laravel Анализ...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-a957bf26efb0b1",
+      "title": "Оптимизация скорости сайта. Конструктор OkayCMS - 4000UAH",
+      "url": "https://freelancehunt.com/project/optimizatsiya-skorosti-sayta-konstruktor-okaycms/1669911.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-17T06:31:47+00:00",
+      "summary": "Нужно увеличить скорость загрузки страниц, сейчас желтая зона. \"Значение показателя \"LCP\" слишком велико: более 2,5 с (мобильные устройства)\"",
+      "budget": 4000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-f85fa7143a03f0",
       "title": "Сайт на Wix для индивидуальных зеркал с живым краем - 101USD",
