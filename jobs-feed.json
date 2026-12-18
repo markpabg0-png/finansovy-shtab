@@ -1,12 +1,102 @@
 {
-  "updatedAt": "2026-12-18T16:52:40.885927+00:00",
+  "updatedAt": "2026-12-18T20:52:18.105831+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [],
+  "errors": [
+    "Пишем24 41040: URLError"
+  ],
   "jobs": [
+    {
+      "id": "freelancehunt-393bf54fbfe0b7",
+      "title": "Красиво оформить сайт от прома, если нужно то подкл внешний дрмен, помощь в равкрутке и развитии",
+      "url": "https://freelancehunt.com/project/krasivo-oformit-sayt-ot-proma-esli/1670140.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T18:47:59+00:00",
+      "summary": "Ищем специалиста для оформления, развития и продвижения интернет-магазина Prom.ua Проект: Nout.Shop — магазин б/у ноутбуков и компьютерной техники. Ищу толкового, креативного и заинтересованного в результате специалиста для долгосрочного сотрудничества. Нужен не просто исполнитель, который сделает работу...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-5d77735263c5f8",
+      "title": "Создание мобильного приложения для книжного магазина с интеграцией WooCommerce и программой лояльности - 11500UAH",
+      "url": "https://freelancehunt.com/project/stvorennya-mobilnogo-zastosunku-dlya-knigarni/1670134.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T17:57:04+00:00",
+      "summary": "Ищу разработчика для создания мобильного приложения для моей книжной лавки. У меня уже есть действующий интернет-магазин на WordPress с WooCommerce. Хочу создать собственное мобильное приложение для Android и iOS на основе готового шаблона (Template), чтобы не разрабатывать все с нуля и оптимизировать...",
+      "budget": 11500,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-00686c5fa275a2",
+      "title": "Windows-агент + web-панель для просмотра экранов ПК в реальном времени",
+      "url": "https://freelancehunt.com/project/windows-agent-web-panel-dlya-pereglyadu-ekraniv/1670133.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T17:53:08+00:00",
+      "summary": "Нужен простой сервис, чтобы просматривать экраны компьютеров в реальном времени из любого браузера. Любой ПК, на который установлен агент, привязывается к моему аккаунту и появляется в единой панели. Местоположение ПК значения не имеет — связь идет через интернет. Что нужно сделать 1. Программа для...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-fbdd0173710ebf",
+      "title": "Разработка 4 акционных баннеров (B2B) для 3D-стикеров (Desktop + Mobile) - 1100UAH",
+      "url": "https://freelancehunt.com/project/rozrobka-aktsiynih-baneriv-b2b-dlya/1670131.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T17:43:36+00:00",
+      "summary": "Необходимо разработать серию из 4 рекламных баннеров на сайт для корпоративного направления (B2B) — объемные 3D-стикеры из смолы. Тематика: акционные предложения для продаж (все детали акций, тексты, логотипы и фирменные цвета предоставлю в переписке). Концепция и визуальное сообщение: Показать премиальность,...",
+      "budget": 1100,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-444d8873401cc4",
+      "title": "Сайт онлайн-заказов для пиццерии-кафе с двусторонней интеграцией Poster",
+      "url": "https://freelancehunt.com/project/sayt-onlayn-zamovlen-dlya-pitseriyi-kav-yarni-dvostoronnoyu/1670129.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T17:41:15+00:00",
+      "summary": "Что нужно сделатьСобственный сайт онлайн-заказов для пиццерии-кафе вместо ChoiceQR. Не конструктор и не шаблон: сайт должен быть полностью интегрирован с Poster POS.Функционал для гостей: онлайн-меню с Poster: категории, фото, цены, модификаторы, стоп-лист в реальном времени; корзина и оформление заказа:...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-5b95d464484b3a",
+      "title": "Дизайн для сайта бетонных памятников amarant.in.ua - 15000UAH",
+      "url": "https://freelancehunt.com/project/dizayn-dlya-sayta-betonnyih-pamyatnikov-amarant-in-ua/1670128.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T17:34:12+00:00",
+      "summary": "Новый дизайн для сайта памятников amarant.in.ua (WordPress, украинская и русская версии) и первые работы на действующем сайте. Это первый этап из трёх: потом сайт станет интернет-магазином на WooCommerce, а исполнитель, который хорошо сдаст этот этап, получит следующий в первую очередь.Нужно дорисовать...",
+      "budget": 15000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-21a9c2b3f2467e",
+      "title": "End-to-end брендбук и дизайн-система для салона и магазина профкосметики (2 этапа) - 1000PLN",
+      "url": "https://freelancehunt.com/project/end-to-end-brendbuk-dizayn-sistema-dlya-salona/1670125.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T16:58:52+00:00",
+      "summary": "Ищу бренд-дизайнера / арт-директора с подтверждённым опытом сквозных проектов (брендбук + веб/e-commerce + соцсети + видео 16:9 и 9:16). Нужен премиальный, дорогой, сдержанный визуальный язык — уровень клиники и editorial-издания, без «инфобизнеса» и шума.Формат работы — обязательно в диалоге со мной:На...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-271310b37fc5df",
+      "title": "Звонки владельцам усадеб: 1 час в день, оплата за результат",
+      "url": "https://freelancehunt.com/project/dzvinki-vlasnikam-sadib-godina-na/1670123.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T16:53:53+00:00",
+      "summary": "Ищу человека, который в будние дни будет звонить владельцам усадеб и коттеджей (Карпаты, озера, Подолье). Что делать: — до 20 коротких звонков в день по готовому списку и скрипту (30 секунд); — цель одна: спросить, можно ли отправить в Telegram пример сайта для их усадьбы. Ничего не продаете; — после...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-2d905a80ff084b",
       "title": "Ищу опытного специалиста по переносу Wordpress сайта с одного хостинга на другой",
@@ -105,39 +195,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-f50b3d6a9e2b22",
-      "title": "Создание логотипа интернет-магазина товаров для сада",
-      "url": "https://freelancehunt.com/project/stvorennya-logotipa-internet-magazinu-tovariv-dlya-sadu/1669996.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-17T16:16:00+00:00",
-      "summary": "Ищу дизайнера для создания логотипа интернет-магазина «Сад и огород». Будем продавать семена, саженцы, растения, удобрения и товары для садоводства. Что нужно Иконка слева, полное название «Сад и огород» справа. Логотип будет в шапке сайта, а иконка должна хорошо читаться и отдельно, даже в маленьком...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b8f69fc58b9207",
-      "title": "Техническая сборка онлайн-курса (1 пилотный урок) на Kwiga / WordPress LMS с DRM-защитой видео и опл",
-      "url": "https://freelancehunt.com/project/tehnicheskaya-sborka-onlayn-kursa-pilotnyiy-urok/1669995.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-17T15:34:13+00:00",
-      "summary": "Ищем опытного технического специалиста / веб-разработчика для сборки IT-инфраструктуры под запуск онлайн-курса (рынок ЕС / мир). Маркетинг, прогревы и продвижение делаем сами — нужна только качественная, надежная техническая часть «под ключ».Масштаб на старте: запускаем 1 тестовый видеоурок (пилотный...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-f1c5cc352e4431",
-      "title": "Многостраничный сайт - 18000UAH",
-      "url": "https://freelancehunt.com/project/bagatostorinkoviy-sayt/1669976.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-17T13:48:55+00:00",
-      "summary": "Необходимо сделать сайт Premier Mebel вместо лендинга на Tilda — с готовой SEO/ GEO-структурой и текстами для всех страниц. Компактный объем, который дает полноценный сайт для поиска без лишних затрат. ● Тексты для 28 страниц. Уникальные, под реальные запросы покупателей кухонь и мебели на заказ в Одессе:...",
-      "budget": 18000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "fl.ru-6c6f1639cf126d",
