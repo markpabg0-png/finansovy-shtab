@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:02:16.241057+00:00",
+  "updatedAt": "2026-12-18T13:11:27.560568+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -9,6 +9,28 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-d32216495879db",
+      "title": "Создать лендинг на указанном сервисе - 2",
+      "url": "https://freelancehunt.com/project/stvoriti-posadkovu-storinku-na-vkazanomu-servisi/1670067.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T10:26:02+00:00",
+      "summary": "На сайте https://landi.click/uk Создать реальную страницу для себя (для исполнителя). Применить необходимые картинки, свои тексты, опубликовать страницу. Сайт позволяет 1 публикацию бесплатно - так что сделайте это. Тематика страницы на выбор исполнителя, лучше всего - реальная потребность для себя самого...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-5ca66ffc05d614",
+      "title": "Добавлять товары на сайт Opencart 2.3 - 700UAH",
+      "url": "https://freelancehunt.com/project/dobavlyat-tovaryi-na-sayt-opencart-2-3/1670065.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T10:13:52+00:00",
+      "summary": "Нужно добавлять товары с прайса ексель. На одном языке, на русском. Цену указал ориентировочно так как не знаю, пишите цены за 1 товар, на пробу начнем с 20-30 товаров. Поля для заполнения: 1. Название товара (Берем из топ 3 гугл) 2. Заголовок Ad-Words (переносим тоже что и название товара) 3. Мета-тег...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-b28908f0bfc81a",
       "title": "Новогодний баннер для сайта meatchips.com.ua",
@@ -85,17 +107,6 @@
       "budget": 18000,
       "currency": "UAH",
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-f85fa7143a03f0",
-      "title": "Сайт на Wix для индивидуальных зеркал с живым краем - 101USD",
-      "url": "https://freelancehunt.com/project/sayt-na-wix-dlya-custom-live/1669878.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-16T19:44:17+00:00",
-      "summary": "Создание сайта на Wix — Fedenko Mirrors Необходимо быстро оформить стильный сайт-магазин для мастера, который изготавливает дизайнерские зеркала ручной работы из натурального дерева (Live Edge Mirrors). Платформа: исключительно Wix, платная подписка уже оплачена. Рынок: США. Язык сайта: английский. Цель:...",
-      "budget": 101,
-      "currency": "USD",
-      "beginnerFriendly": false
     }
   ]
 }
