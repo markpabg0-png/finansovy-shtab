@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:00:53.260851+00:00",
+  "updatedAt": "2026-12-19T16:51:51.123809+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-befb3fa9f6d92c",
+      "title": "Danken X Portal",
+      "url": "https://freelancehunt.com/project/danken-portal/1670212.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T15:40:29+00:00",
+      "summary": "Danken X Portal — это сайт сообщества, который я создал самостоятельно. Он может стать маркетинговым сайтом, торговой площадкой или просто сайтом вопросов и ответов. Всё это можно реализовать на этом сайте. Для получения дополнительной информации перейдите по этой ссылке: https://danken-x-portal....",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-7930cca69b4818",
+      "title": "Вёрстка и наполнение внутренних страниц сайта на WordPress на украинском и русском языках. - 1000UAH",
+      "url": "https://freelancehunt.com/project/verstka-ta-napovnennya-vnutrishnih-storinok-saytu/1670203.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T14:29:13+00:00",
+      "summary": "Нужен специалист (или несколько специалистов для параллельной работы) для создания и оформления внутренних страниц существующего сайта на WordPress (тематика — складская техника, B2B-каталог).Главная страница сайта уже готова, стиль и базовые блоки настроены. Общий объем — около 20 страниц (в двух языковых...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-f55095c7cfbdbe",
       "title": "Участие в UX-тестировании сайта стоматологической клиники (15-20 мин)",
@@ -179,39 +201,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-18T08:39:44+00:00",
       "summary": "Нужен один главный баннер для сайта meatchips.com.ua в стиле новогодних праздников. Баннер должен передавать праздничное настроение, тепло и дружескую атмосферу за новогодним столом или у елки, а не просто показывать продукт. Мясные чипсы Meat Chips должны быть естественной частью композиции и хорошо...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-8b4ebb595fcde2",
-      "title": "Создать и настроить корпоративные эл. почтовые ящики - 1005UAH",
-      "url": "https://freelancehunt.com/project/stvoriti-ta-nalashtuvati-korporativni-el-skrinki/1670039.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T06:18:39+00:00",
-      "summary": "Необходимо зарегистрировать домен и создать на нем 10+ корпоративных электронных почтовых ящиков. А также подключить для них веб-интерфейс (любой) для получения и отправки электронных писем. Или, если у вас есть готовые - использовать их. Цель/задача - регистрация на онлайн платформе для вайб-кодинга...",
-      "budget": 1005,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-f9a3fd183f15aa",
-      "title": "Настройка шаблона Астра (без корзины) на WordPress - 2500UAH",
-      "url": "https://freelancehunt.com/project/nastroyka-shablona-astra-bez-korzinyi-na/1670037.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T06:05:03+00:00",
-      "summary": "Задача: Настройка шаблона Астра (без корзины) на WordPressРеференс структуры и дизайна: https://www.rokla.shop Ключевое требование: Сайт должен быть сдан в полностью оформленном виде — с картинками (демо-изображениями, баннерами, иконками) и всеми готовыми разделами и страницами, чтобы я в дальнейшем...",
-      "budget": 2500,
-      "currency": "UAH",
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-67edc3511c9801",
-      "title": "Арбитражный бот для криптовалюты",
-      "url": "https://freelancehunt.com/project/arbitrazhniy-bot-dlya-kriptovalyuti/1670033.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T02:40:02+00:00",
-      "summary": "Необходимо сделать арбитражного автоматического бота для криптовалюты, с dex на cex, чтобы бот автоматически искал спреды и автоматически их выполнял.",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
