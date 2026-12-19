@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:53:31.051002+00:00",
+  "updatedAt": "2026-12-19T08:53:39.233318+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-eb4ae02df35ac9",
+      "title": "Работа над брендом",
+      "url": "https://freelancehunt.com/project/robota-nad-brendom/1670166.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T06:20:21+00:00",
+      "summary": "Новый сайт sell-vix.com Это сервис по выкупу техники в США Нужно поработать над доверием к бренду, так как клиент отправляет свой товар без денег и может бояться доверить свой девайс незнакомой компании У нас нет отзывов пока что, и это проблема Нас интересует не только доверие к бренду, а и раскрутка,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-8ff810f1a7d23d",
       "title": "Продвижение сайта - 2080PLN",
@@ -193,6 +204,17 @@
       "budget": 2500,
       "currency": "UAH",
       "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-67edc3511c9801",
+      "title": "Арбитражный бот для криптовалюты",
+      "url": "https://freelancehunt.com/project/arbitrazhniy-bot-dlya-kriptovalyuti/1670033.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T02:40:02+00:00",
+      "summary": "Необходимо сделать арбитражного автоматического бота для криптовалюты, с dex на cex, чтобы бот автоматически искал спреды и автоматически их выполнял.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
     },
     {
       "id": "fl.ru-27154da8ab055f",
