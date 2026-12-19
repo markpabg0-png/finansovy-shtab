@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:51:51.123809+00:00",
+  "updatedAt": "2026-12-19T20:48:55.577402+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-4aba6709d0b46d",
+      "title": "Создание рекламных роликов для ретаргетинга мебельной компании",
+      "url": "https://freelancehunt.com/project/stvorennya-reklamnih-rolikiv-dlya-retargetingu-mebleva/1670232.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T19:32:38+00:00",
+      "summary": "ТЕХНИЧЕСКОЕ ЗАДАНИЕ Модернизация рекламного видео «ФАЙНІ МЕБЛІ» Цель: повысить эффективность рекламного видео, увеличить количество переходов на сайт, интерес к ассортименту и конверсию в обращения и покупки. 1. Общая концепция Взять за основу существующий рекламный ролик. Сохранить общую сюжетную линию:...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-befb3fa9f6d92c",
       "title": "Danken X Portal",
@@ -140,17 +151,6 @@
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-21a9c2b3f2467e",
-      "title": "End-to-end брендбук и дизайн-система для салона и магазина профкосметики (2 этапа) - 1000PLN",
-      "url": "https://freelancehunt.com/project/end-to-end-brendbuk-dizayn-sistema-dlya-salona/1670125.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T16:58:52+00:00",
-      "summary": "Ищу бренд-дизайнера / арт-директора с подтверждённым опытом сквозных проектов (брендбук + веб/e-commerce + соцсети + видео 16:9 и 9:16). Нужен премиальный, дорогой, сдержанный визуальный язык — уровень клиники и editorial-издания, без «инфобизнеса» и шума.Формат работы — обязательно в диалоге со мной:На...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-271310b37fc5df",
       "title": "Звонки владельцам усадеб: 1 час в день, оплата за результат",
       "url": "https://freelancehunt.com/project/dzvinki-vlasnikam-sadib-godina-na/1670123.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -190,17 +190,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-12-18T08:57:00+00:00",
       "summary": "PHP сайт проверка доменов:WHOIS/IP и скорость интернета Нужно обновить действующий сайт - сервис проверки скорости интернета, доменов и IP-адресов. Основные задачи: -Обновить...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-b28908f0bfc81a",
-      "title": "Новогодний баннер для сайта meatchips.com.ua",
-      "url": "https://freelancehunt.com/project/novorichniy-banner-dlya-saytu-meatchips-com-ua/1670050.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T08:39:44+00:00",
-      "summary": "Нужен один главный баннер для сайта meatchips.com.ua в стиле новогодних праздников. Баннер должен передавать праздничное настроение, тепло и дружескую атмосферу за новогодним столом или у елки, а не просто показывать продукт. Мясные чипсы Meat Chips должны быть естественной частью композиции и хорошо...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
