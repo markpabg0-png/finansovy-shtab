@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:53:39.233318+00:00",
+  "updatedAt": "2026-12-19T13:00:53.260851+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-f55095c7cfbdbe",
+      "title": "Участие в UX-тестировании сайта стоматологической клиники (15-20 мин)",
+      "url": "https://freelancehunt.com/project/uchast-ux-testuvanni-saytu-stomatologichnoyi-kliniki/1670180.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T11:16:55+00:00",
+      "summary": "Ищу нескольких участников для тестирования удобства пользования сайтом стоматологической клиники в рамках дипломной работы в Университете SWPS. Требования к участникам: возраст от 18 лет; опыт поиска стоматологических услуг в интернете в течение последних двух лет для себя или близких; свободное владение...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-eb4ae02df35ac9",
       "title": "Работа над брендом",
@@ -127,17 +138,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-2d905a80ff084b",
-      "title": "Ищу опытного специалиста по переносу Wordpress сайта с одного хостинга на другой",
-      "url": "https://freelancehunt.com/project/shukayu-dosvidchenogo-spetsialista-perenesennya-wordpress/1670118.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T16:27:46+00:00",
-      "summary": "Ищу опытного специалиста, который исправит баг при переносе Wordpress сайта с одного хостинга на другой. Сайт на Hostinger, также уже подключен новый домен. Сайт уже перенесен по всем инструкциям Hostinger. SQL файл загружен, база сайта перенесена, Url изменен на новый, но произошел какой-то баг и сайт...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-d32216495879db",
