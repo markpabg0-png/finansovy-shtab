@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:16:43.049245+00:00",
+  "updatedAt": "2026-12-19T04:53:31.051002+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,17 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-8ff810f1a7d23d",
+      "title": "Продвижение сайта - 2080PLN",
+      "url": "https://freelancehunt.com/project/prosuvannya-saytu/1670161.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-19T03:20:08+00:00",
+      "summary": "- Анализ и корректировка стратегий назначения ставок и бюджетов кампаний - Работа с поисковыми запросами, расширение списка минус-слов на основе нецелевых запросов - Проверка мест размещения Performance Max, исключение нерелевантных - Добавление новых групп объектов и сигналов аудиторий в кампании Performance...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-2f193b17bf2128",
       "title": "Розмещение 138 карточек компаний в региональных каталогах Украины (0xxx.ua, ua-region, list.in.ua...)",
@@ -182,17 +193,6 @@
       "budget": 2500,
       "currency": "UAH",
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-67edc3511c9801",
-      "title": "Арбитражный бот для криптовалюты",
-      "url": "https://freelancehunt.com/project/arbitrazhniy-bot-dlya-kriptovalyuti/1670033.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T02:40:02+00:00",
-      "summary": "Необходимо сделать арбитражного автоматического бота для криптовалюты, с dex на cex, чтобы бот автоматически искал спреды и автоматически их выполнял.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
     },
     {
       "id": "fl.ru-27154da8ab055f",
