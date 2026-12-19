@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-18T20:52:18.105831+00:00",
+  "updatedAt": "2026-12-19T01:16:43.049245+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "Пишем24 41040: URLError"
-  ],
+  "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-2f193b17bf2128",
+      "title": "Розмещение 138 карточек компаний в региональных каталогах Украины (0xxx.ua, ua-region, list.in.ua...)",
+      "url": "https://freelancehunt.com/project/rozmischennya-138-kartok-kompaniy-regionalnih/1670156.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-18T22:49:36+00:00",
+      "summary": "Необходимо вручную разместить 138 бесплатных карточек компаний для 4 сайтов (kidzone — 41, sun-if — 41, euro-travel — 14, web-host — 42) на городских порталах сети 0xxx.ua (35 городов — все областные центры подконтрольной территории и большие города) и в каталогах ua-region.com.ua, list.in.ua, catalog.i.ua,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-393bf54fbfe0b7",
       "title": "Красиво оформить сайт от прома, если нужно то подкл внешний дрмен, помощь в равкрутке и развитии",
