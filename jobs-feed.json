@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:36:56.152377+00:00",
+  "updatedAt": "2026-12-20T20:08:04.581293+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -7,6 +7,28 @@
   ],
   "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-fbdc5a6ad0d77b",
+      "title": "Комплексный email/SMS/Viber-маркетинг для интернет-магазина Ecovent Expert (с целью роста LTV) - 15000UAH",
+      "url": "https://freelancehunt.com/project/kompleksniy-email-sms-viber-marketing-dlya-internet-magazinu-ecovent-expert/1670292.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-20T16:22:39+00:00",
+      "summary": "Ecovent Expert — интернет-магазин климатической техники, работаем по Украине. Сайт на OpenCart. В наличии большая база мобильных телефонов (30 000+), база email-адресов небольшая (600+), собираем ее всего два месяца.Кого ищем Специалиста или агентство, которые выстроят у нас email-маркетинг как отдельный...",
+      "budget": 15000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-63aee46c29154c",
+      "title": "проект для инвестиций (для всех)",
+      "url": "https://www.fl.ru/projects/5533015/proekt-dlya-investitsiy.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-20T15:40:27+00:00",
+      "summary": "Всем привет! Ищу проект для инвестиций. Если вы уже сделали продукт, но для роста или запуска не хватает финансирования - прочитайте до конца. Кого ищу в первую очередь: Тех, кто уже создал что-то руками. Мне не интересны идеи на словах или красивые презентации. Нужен работающий продукт, MVP или хотя бы прототип, который можно потрогать. Отлично, если уже есть пользователи или первые продажи. Проекты, которые встали ",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-5418b332764c4c",
       "title": "Семантическое ядро для расширения сайта - 900UAH",
@@ -137,28 +159,6 @@
       "summary": "Что нужно сделатьСобственный сайт онлайн-заказов для пиццерии-кафе вместо ChoiceQR. Не конструктор и не шаблон: сайт должен быть полностью интегрирован с Poster POS.Функционал для гостей: онлайн-меню с Poster: категории, фото, цены, модификаторы, стоп-лист в реальном времени; корзина и оформление заказа:...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-d32216495879db",
-      "title": "Создать лендинг на указанном сервисе - 2",
-      "url": "https://freelancehunt.com/project/stvoriti-posadkovu-storinku-na-vkazanomu-servisi/1670067.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T10:26:02+00:00",
-      "summary": "На сайте https://landi.click/uk Создать реальную страницу для себя (для исполнителя). Применить необходимые картинки, свои тексты, опубликовать страницу. Сайт позволяет 1 публикацию бесплатно - так что сделайте это. Тематика страницы на выбор исполнителя, лучше всего - реальная потребность для себя самого...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-5ca66ffc05d614",
-      "title": "Добавлять товары на сайт Opencart 2.3 - 700UAH",
-      "url": "https://freelancehunt.com/project/dobavlyat-tovaryi-na-sayt-opencart-2-3/1670065.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T10:13:52+00:00",
-      "summary": "Нужно добавлять товары с прайса ексель. На одном языке, на русском. Цену указал ориентировочно так как не знаю, пишите цены за 1 товар, на пробу начнем с 20-30 товаров. Поля для заполнения: 1. Название товара (Берем из топ 3 гугл) 2. Заголовок Ad-Words (переносим тоже что и название товара) 3. Мета-тег...",
-      "budget": 700,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -311,28 +311,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-12-10T06:57:50+00:00",
       "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-72820eb1fb71b6",
-      "title": "На основе исследовательской работы разработать веб-приложение для анализа российского рынка EdTech",
-      "url": "https://www.fl.ru/projects/5531971/na-osnove-issledovatelskoy-rabotyi-razrabotat-veb-prilojenie-dlya-analiza-rossiyskogo-ryinka-edtech-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-10T05:55:00+00:00",
-      "summary": "EdTech Market Intelligence Dashboard Задача: разработать интерактивное веб-приложение на основе моей исследовательской работы по российскому рынку EdTech. Функционал: Анализ...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-c8660e3c6103bf",
-      "title": "Создание бота или алгоритма для заполнения сайта",
-      "url": "https://www.fl.ru/projects/5532026/sozdanie-bota-ili-algoritma-dlya-zapolneniya-sayta-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-09T23:31:58+00:00",
-      "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
