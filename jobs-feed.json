@@ -1,14 +1,34 @@
 {
-  "updatedAt": "2026-12-20T04:54:40.493480+00:00",
+  "updatedAt": "2026-12-20T14:36:56.152377+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-5418b332764c4c",
+      "title": "Семантическое ядро для расширения сайта - 900UAH",
+      "url": "https://freelancehunt.com/project/cemantichne-yadro-dlya-rozshirennya-saytu/1670259.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-20T12:08:49+00:00",
+      "summary": "Нужно собрать и кластеризовать семантическое ядро для сайта premier-mebel.net в соответствии с прикрепленной новой картой сайта. География: Одесса и Одесская область. Языки: украинский и русский. Google Search Console: доступ предоставим.Что нужно сделать Проверить текущие страницы и данные Google Search...",
+      "budget": 900,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-4655b756676d13",
+      "title": "Наполнение контентом и целевое продвижение Telegram-канала — Южная Корея",
+      "url": "https://freelancehunt.com/project/napolnenie-kontentom-tselevoe-prodvizhenie-telegram-kanala/1670251.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-20T10:13:02+00:00",
+      "summary": "Необходимо выполнить комплекс работ по первичному наполнению и продвижению нового информационного Telegram-канала, ориентированного на русскоязычное население Южной Кореи. На данный момент на канале публикуются новости Кореи. Также реализован Telegram-бот, через который пользователи могут самостоятельно...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-4aba6709d0b46d",
       "title": "Создание рекламных роликов для ретаргетинга мебельной компании",
@@ -16,17 +36,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-19T19:32:38+00:00",
       "summary": "ТЕХНИЧЕСКОЕ ЗАДАНИЕ Модернизация рекламного видео «ФАЙНІ МЕБЛІ» Цель: повысить эффективность рекламного видео, увеличить количество переходов на сайт, интерес к ассортименту и конверсию в обращения и покупки. 1. Общая концепция Взять за основу существующий рекламный ролик. Сохранить общую сюжетную линию:...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-befb3fa9f6d92c",
-      "title": "Danken X Portal",
-      "url": "https://freelancehunt.com/project/danken-portal/1670212.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-19T15:40:29+00:00",
-      "summary": "Danken X Portal — это сайт сообщества, который я создал самостоятельно. Он может стать маркетинговым сайтом, торговой площадкой или просто сайтом вопросов и ответов. Всё это можно реализовать на этом сайте. Для получения дополнительной информации перейдите по этой ссылке: https://danken-x-portal....",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -49,17 +58,6 @@
       "source": "Freelancehunt",
       "publishedAt": "2026-12-19T11:16:55+00:00",
       "summary": "Ищу нескольких участников для тестирования удобства пользования сайтом стоматологической клиники в рамках дипломной работы в Университете SWPS. Требования к участникам: возраст от 18 лет; опыт поиска стоматологических услуг в интернете в течение последних двух лет для себя или близких; свободное владение...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-eb4ae02df35ac9",
-      "title": "Работа над брендом",
-      "url": "https://freelancehunt.com/project/robota-nad-brendom/1670166.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-19T06:20:21+00:00",
-      "summary": "Новый сайт sell-vix.com Это сервис по выкупу техники в США Нужно поработать над доверием к бренду, так как клиент отправляет свой товар без денег и может бояться доверить свой девайс незнакомой компании У нас нет отзывов пока что, и это проблема Нас интересует не только доверие к бренду, а и раскрутка,...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -142,23 +140,199 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-5b95d464484b3a",
-      "title": "Дизайн для сайта бетонных памятников amarant.in.ua - 15000UAH",
-      "url": "https://freelancehunt.com/project/dizayn-dlya-sayta-betonnyih-pamyatnikov-amarant-in-ua/1670128.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-d32216495879db",
+      "title": "Создать лендинг на указанном сервисе - 2",
+      "url": "https://freelancehunt.com/project/stvoriti-posadkovu-storinku-na-vkazanomu-servisi/1670067.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T17:34:12+00:00",
-      "summary": "Новый дизайн для сайта памятников amarant.in.ua (WordPress, украинская и русская версии) и первые работы на действующем сайте. Это первый этап из трёх: потом сайт станет интернет-магазином на WooCommerce, а исполнитель, который хорошо сдаст этот этап, получит следующий в первую очередь.Нужно дорисовать...",
-      "budget": 15000,
-      "currency": "UAH",
+      "publishedAt": "2026-12-18T10:26:02+00:00",
+      "summary": "На сайте https://landi.click/uk Создать реальную страницу для себя (для исполнителя). Применить необходимые картинки, свои тексты, опубликовать страницу. Сайт позволяет 1 публикацию бесплатно - так что сделайте это. Тематика страницы на выбор исполнителя, лучше всего - реальная потребность для себя самого...",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": true
     },
     {
-      "id": "freelancehunt-271310b37fc5df",
-      "title": "Звонки владельцам усадеб: 1 час в день, оплата за результат",
-      "url": "https://freelancehunt.com/project/dzvinki-vlasnikam-sadib-godina-na/1670123.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-5ca66ffc05d614",
+      "title": "Добавлять товары на сайт Opencart 2.3 - 700UAH",
+      "url": "https://freelancehunt.com/project/dobavlyat-tovaryi-na-sayt-opencart-2-3/1670065.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-18T16:53:53+00:00",
-      "summary": "Ищу человека, который в будние дни будет звонить владельцам усадеб и коттеджей (Карпаты, озера, Подолье). Что делать: — до 20 коротких звонков в день по готовому списку и скрипту (30 секунд); — цель одна: спросить, можно ли отправить в Telegram пример сайта для их усадьбы. Ничего не продаете; — после...",
+      "publishedAt": "2026-12-18T10:13:52+00:00",
+      "summary": "Нужно добавлять товары с прайса ексель. На одном языке, на русском. Цену указал ориентировочно так как не знаю, пишите цены за 1 товар, на пробу начнем с 20-30 товаров. Поля для заполнения: 1. Название товара (Берем из топ 3 гугл) 2. Заголовок Ad-Words (переносим тоже что и название товара) 3. Мета-тег...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-d46f842c541db5",
+      "title": "PHP сайт проверка доменов:WHOIS/IP и скорость интернета",
+      "url": "https://www.fl.ru/projects/5532843/php-sayt-proverka-domenovwhois-ip-i-skorost-interneta.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-18T08:57:00+00:00",
+      "summary": "PHP сайт проверка доменов:WHOIS/IP и скорость интернета Нужно обновить действующий сайт - сервис проверки скорости интернета, доменов и IP-адресов. Основные задачи: -Обновить...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-27154da8ab055f",
+      "title": "Сделать модернизацию всего сайта на Bitrix",
+      "url": "https://www.fl.ru/projects/5532813/sdelat-modernizatsiyu-vsego-sayta-na-bitrix.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-17T19:21:59+00:00",
+      "summary": "Сделать модернизацию всего сайта на Bitrix Здравствуйте! ))) Мой клиент хочет полностью переделать сайт. Он работает на CMS - bitrix. Я для наглядного понимания как мы хотим...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-6c6f1639cf126d",
+      "title": "Разработка мобильного приложения для клиента и технического веб-кабинета для команды PHD",
+      "url": "https://www.fl.ru/projects/5532692/razrabotka-mobilnogo-prilojeniya-dlya-klienta-i-tehnicheskogo-veb-kabineta-dlya-komandyi-phd.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-16T15:58:32+00:00",
+      "summary": "На первом этапе BIM-проектировщик собирает исполнительную модель дома (As-Built) и выгружает структурированные данные: плоскую базу в Excel/CSV со сквозными ID и флагами...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-7ee9cbec43ec54",
+      "title": "Оформление и реализация сайта просветительского проект",
+      "url": "https://www.fl.ru/projects/5532624/oformlenie-i-realizatsiya-sayta-prosvetitelskogo-proekt.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-16T07:03:57+00:00",
+      "summary": "Ищу исполнителя для визуального оформления готового материала сайта и реализации этого оформления на подходящем конструкторе. ## О проекте и задаче Просветительский проект,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-d451f3a2869ac3",
+      "title": "Fullstack-разработчик (Python/FastAPI + React/Vue) на MVP веб-сервиса (Бюджет: 150 000 ₽)",
+      "url": "https://www.fl.ru/projects/5532607/fullstack-razrabotchik-python-fastapi--react-vue-na-mvp-veb-servisa.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-15T21:54:44+00:00",
+      "summary": "Ищу одного частного Fullstack-разработчика (Python/FastAPI + React/Vue, PostgreSQL, Docker) для сборки MVP веб-сервиса оценки кандидатов (HR / профайлинг). Агентства и команды...",
+      "budget": 150000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-46ccaab676b535",
+      "title": "Заполнить таблицу Exel по данным с сайта статистики банков",
+      "url": "https://www.fl.ru/projects/5532583/zapolnit-tablitsu-exel-po-dannyim-s-sayta-statistiki-bankov.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-15T15:56:54+00:00",
+      "summary": "Нужно на странице рейтингов банков Banki.ru выбирать эти 10 строк и заполнить данные за 2021-2026 года (какая-то часть уже заполнена): 1. Основные показатели: • Активы нетто...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-7be4b2abdab416",
+      "title": "Создать интернет-магазин под ключ с личным кабинетом и отчётами",
+      "url": "https://www.fl.ru/projects/5532472/sozdat-internet-magazin-pod-klyuch-s-lichnyim-kabinetom-i-otchtami.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-14T18:44:21+00:00",
+      "summary": "Нужен интернет-магазин офисных товаров для компаний. Покупатель должен найти товар в каталоге, добавить его в корзину и оформить заказ. В личном кабинете он видит историю и...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-c1aa2e523530aa",
+      "title": "iOS-приложение: клиент сервиса по подписке (для всех)",
+      "url": "https://www.fl.ru/projects/5532370/ios-prilojenie-klient-servisa-po-podpiske.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-14T06:15:05+00:00",
+      "summary": "> Нужен iOS-разработчик на приложение-клиент для сервиса по подписке. > > Что делает приложение: > > - подключается к сервису по готовому сетевому ядру > - показывает статус подписки и срок действия > - кнопка продления: открывает сайт или Telegram-бота (покупок внутри приложения нет) > - простой личный кабинет: данные аккаунта, устройства, инструкция > > Что важно: > > - Swift / SwiftUI, минимальная поддержка iOS 15",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-69320625576df8",
+      "title": "Администрирование сервера (для всех)",
+      "url": "https://www.fl.ru/projects/5532389/administrirovanie-servera.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-14T05:44:06+00:00",
+      "summary": "Сервер компорметирован, похоже на Web shell найти причину взлома Стоимость договорная",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-0fdf8262d93ede",
+      "title": "Telegram-бот: Аукцион автомобилей",
+      "url": "https://www.fl.ru/projects/5532311/telegram-bot-auktsion-avtomobiley-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-13T08:08:53+00:00",
+      "summary": "Нужен разработчик Telegram-бота для аукциона автомобилей Есть Telegram-канал, требуется запустить в нём онлайн-аукцион автомобилей. Каждый лот публикуется постом (видео, фото,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-9e0fb7979c9086",
+      "title": "Приложение Crypto (Бюджет: 999 999 ₽)",
+      "url": "https://www.fl.ru/projects/5532250/prilojenie-crypto.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-12T08:41:00+00:00",
+      "summary": "Создание децентрализованного веб-приложения, позволяющего пользователям подключать криптокошельки, блокировать (стейкать) токены стандарта ERC-20 для получения пассивного...",
+      "budget": 999999,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-c3d0bf0cdb0faa",
+      "title": "Кросс-платформенное мобильное и web-приложение",
+      "url": "https://www.fl.ru/projects/5532169/kross-platformennoe-mobilnoe-i-web-prilojenie.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-11T10:31:48+00:00",
+      "summary": "Нужна разработка сервиса для российского рынка: люди размещают просьбы о помощи на карте, другие пользователи на них откликаются. В проекте мобильные приложения для iOS и...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-fd6ebb9b65e9b6",
+      "title": "Доработка CRM-системы на PHP, интеграция MAX и ИИ (Бюджет: 3 000 ₽)",
+      "url": "https://www.fl.ru/projects/5532162/dorabotka-crm-sistemyi-na-php-integratsiya-max-i-ii.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-11T09:45:39+00:00",
+      "summary": "Необходимо доработать существующий функционал сайта, написанного на чистом PHP. Необходимо доработать существующий сайт и внутреннюю CRM-систему, написанную на чистом PHP....",
+      "budget": 3000,
+      "currency": "RUB",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-a20ffa1cfcf02c",
+      "title": "Написать бота для распределения бюджета",
+      "url": "https://www.fl.ru/projects/5532035/napisat-bota-dlya-raspredeleniya-byudjeta.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T06:57:50+00:00",
+      "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-72820eb1fb71b6",
+      "title": "На основе исследовательской работы разработать веб-приложение для анализа российского рынка EdTech",
+      "url": "https://www.fl.ru/projects/5531971/na-osnove-issledovatelskoy-rabotyi-razrabotat-veb-prilojenie-dlya-analiza-rossiyskogo-ryinka-edtech-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-10T05:55:00+00:00",
+      "summary": "EdTech Market Intelligence Dashboard Задача: разработать интерактивное веб-приложение на основе моей исследовательской работы по российскому рынку EdTech. Функционал: Анализ...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-c8660e3c6103bf",
+      "title": "Создание бота или алгоритма для заполнения сайта",
+      "url": "https://www.fl.ru/projects/5532026/sozdanie-bota-ili-algoritma-dlya-zapolneniya-sayta-.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-09T23:31:58+00:00",
+      "summary": "Выбирать заявки по очереди и заполнять данные с ексель файла и в конце подписывать",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
