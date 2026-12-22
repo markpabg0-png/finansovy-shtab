@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:57:59.349835+00:00",
+  "updatedAt": "2026-12-22T02:11:40.032507+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -8,15 +8,47 @@
   "errors": [],
   "jobs": [
     {
-      "id": "pishem24-41074",
-      "source": "Пишем24",
-      "url": "https://pishem24.ru/projects/philosophy/referat/41074",
-      "title": "Концептуальные и историко-методологические основания диссертации",
-      "summary": "Реферат · Сдать до 24.12.2026\nТема самой диссертации: сравнительно-сопоставительный анализ проф. образования в странах Персидского залива. Требования по оформлению – по актуальному ГОСТУ, 20-25 страниц, структура аналогичная \"Введению\" в автореферат диссертации.",
-      "publishedAt": "2026-12-21T16:50:00+00:00",
-      "deadline": "2026-12-24",
-      "budget": 7000,
-      "currency": "RUB",
+      "id": "freelancehunt-7c4a27f62986ff",
+      "title": "Ищу команду для создания простой доски объявлений (и дальнейшей технической поддержки)",
+      "url": "https://freelancehunt.com/project/ischu-komandu-dlya-sozdaniya-prostoy-doski/1670461.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-21T21:27:11+00:00",
+      "summary": "Ищу опытную команду (или сильного разработчика) для создания чистой, удобной и максимально простой в использовании доски объявлений для страны в Центральной Америке. Требование к общению:вся переписка, созвоны и обсуждение проекта — строго на русском языке. Главная задача и дизайн: • Сайт должен быть...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-8f730edcac7628",
+      "title": "Ищем креативного Web/UI/UX-дизайнера - 27000UAH",
+      "url": "https://freelancehunt.com/project/shukaemo-kreativnogo-web-ui-ux-dizaynera/1670454.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-21T20:33:39+00:00",
+      "summary": "Для международного проекта Continental Heritage Agency ищем талантливого веб-дизайнера для разработки индивидуального дизайна многостраничного сайта. Continental Heritage Agency — историческая онлайн-платформа для сообщества агентов Пинкертона, которая сейчас находится на этапе активной разработки. ...",
+      "budget": 27000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "fl.ru-5b6fdf9da9ada8",
+      "title": "Разработка веб-приложения «Дашборд продаж» (учет товаров, выручки и аналитика) по готовому прототипу",
+      "url": "https://www.fl.ru/projects/5533138/razrabotka-veb-prilojeniya-dashbord-prodaj-uchet-tovarov-vyiruchki-i-analitika-po-gotovomu-prototipu.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-21T20:33:05+00:00",
+      "summary": "Требуется разработать адаптивное веб-приложение (MVP) для учета продаж и аналитики. Есть готовый визуальный прототип (предоставлю ссылку и скриншоты). Основной функционал: 1....",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-fc0dc2e81b5c23",
+      "title": "Сделать пару чат-ботов на SendPulse. - 1000UAH",
+      "url": "https://freelancehunt.com/project/zrobiti-paru-chat-botiv-na-send/1670452.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-21T20:12:10+00:00",
+      "summary": "Здравствуйте! Нужно сделать одного чат-бота с анкетой в директе, которую человек заполнит, ответив на 3 вопроса, а мы получим её в Telegram. И ещё один — вопросы и ответы (второй чат-бот). Текст для 15 вопросов предоставлю, но нужно, чтобы человек возвращался к первому. Сколько будет стоить два...",
+      "budget": 1000,
+      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -95,17 +127,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-fbdc5a6ad0d77b",
-      "title": "Комплексный email/SMS/Viber-маркетинг для интернет-магазина Ecovent Expert (с целью роста LTV) - 15000UAH",
-      "url": "https://freelancehunt.com/project/kompleksniy-email-sms-viber-marketing-dlya-internet-magazinu-ecovent-expert/1670292.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-20T16:22:39+00:00",
-      "summary": "Ecovent Expert — интернет-магазин климатической техники, работаем по Украине. Сайт на OpenCart. В наличии большая база мобильных телефонов (30 000+), база email-адресов небольшая (600+), собираем ее всего два месяца.Кого ищем Специалиста или агентство, которые выстроят у нас email-маркетинг как отдельный...",
-      "budget": 15000,
-      "currency": "UAH",
-      "beginnerFriendly": true
     },
     {
       "id": "fl.ru-63aee46c29154c",
@@ -240,24 +261,24 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-c3d0bf0cdb0faa",
-      "title": "Кросс-платформенное мобильное и web-приложение",
-      "url": "https://www.fl.ru/projects/5532169/kross-platformennoe-mobilnoe-i-web-prilojenie.html",
+      "id": "fl.ru-a20ffa1cfcf02c",
+      "title": "Написать бота для распределения бюджета",
+      "url": "https://www.fl.ru/projects/5532035/napisat-bota-dlya-raspredeleniya-byudjeta.html",
       "source": "FL.ru",
-      "publishedAt": "2026-12-11T10:31:48+00:00",
-      "summary": "Нужна разработка сервиса для российского рынка: люди размещают просьбы о помощи на карте, другие пользователи на них откликаются. В проекте мобильные приложения для iOS и...",
+      "publishedAt": "2026-12-10T06:57:50+00:00",
+      "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-fd6ebb9b65e9b6",
-      "title": "Доработка CRM-системы на PHP, интеграция MAX и ИИ (Бюджет: 3 000 ₽)",
-      "url": "https://www.fl.ru/projects/5532162/dorabotka-crm-sistemyi-na-php-integratsiya-max-i-ii.html",
+      "id": "fl.ru-2d22e09fe38da5",
+      "title": "Front-end разработчик для автомобильного сайта - фронт (HTML5, CSS3, JS, jQuery, Angular, Vue, PHP7) (Бюджет: 30 000 ₽, для всех)",
+      "url": "https://www.fl.ru/projects/5384118/front-end-razrabotchik-dlya-avtomobilnogo-sayta---front-html5-css3-js-jquery-angular-vue-php7.html",
       "source": "FL.ru",
-      "publishedAt": "2026-12-11T09:45:39+00:00",
-      "summary": "Необходимо доработать существующий функционал сайта, написанного на чистом PHP. Необходимо доработать существующий сайт и внутреннюю CRM-систему, написанную на чистом PHP....",
-      "budget": 3000,
+      "publishedAt": "2026-12-09T10:41:57+00:00",
+      "summary": "Требуется взять автомобильный сайт каталог на доработку (front-end). Нужен веб-разработчик фронт (HTML5, CSS3, JS, свой шаблонизатор, jQuery 1.11, иногда AngularJS 1.7, иногда Vue 2.5). Блок на 30 часов. Сам сайт PHP 7.0, свой движок, MySQL. Нужен человек с опытом, кому будет интересно заниматься такими вопросами как - верстка frontend. В ответе пишите цену часа для ориентира. А так же ориентир по времени по фронт-за",
+      "budget": 30000,
       "currency": "RUB",
       "beginnerFriendly": false
     }
