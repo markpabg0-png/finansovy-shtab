@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:33:23.391754+00:00",
+  "updatedAt": "2026-12-23T19:03:48.133559+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -9,6 +9,72 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-af7259d93582bf",
+      "title": "Ищем маркетингового партнёра для развития международного IT-проекта iXYt.info",
+      "url": "https://freelancehunt.com/project/ischem-marketingovogo-partnyora-dlya-razvitiya-mezhdunarodnogo/1670714.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T18:24:53+00:00",
+      "summary": "О проекте Привет! Ищем опытного маркетолога для стратегического партнёрства и совместного развития международного IT-проектаiXYt.info — интерактивной карты-календаря мероприятий по всему миру. Сайт:https://ixyt.info/ Это действующий проект с историей около 8 лет. За это время была создана программная...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-8853f98fcb8eb2",
+      "title": "Продвижение существующего сайта с помощью Google Ads - 800UAH",
+      "url": "https://freelancehunt.com/project/prosuvannya-isnuyuchogo-saytu-google-ads/1670698.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T15:25:32+00:00",
+      "summary": "Продвинуть существующий сайт выше конкурента без повышения ставки... Бюджет 800–1000 грн Просьба звонить 067335е768",
+      "budget": 800,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-782d3bc96e3941",
+      "title": "Рассылки от интернет магазина - 25EUR",
+      "url": "https://freelancehunt.com/project/rassyilki-ot-internet-magazina/1670691.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T14:47:41+00:00",
+      "summary": "Я хочу объединить базу клиентов действующего интернет-магазина ILUMe.CZ с базой клиентов старого сайта и настроить регулярные рекламные email-рассылки через сервис Ecomail.cz. Необходимо импортировать обе базы в Ecomail, удалить дубликаты и настроить возможность рассылки клиентам, которым разрешено отправлять...",
+      "budget": 25,
+      "currency": "EUR",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-28248aa3e4d19e",
+      "title": "Настройка поисковой рекламы Google Ads для Move Out Cleaning в Чикаго (США)",
+      "url": "https://freelancehunt.com/project/nalashtuvannya-google-ads-search-dlya-move/1670688.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T14:13:47+00:00",
+      "summary": "Ищу PPC-специалиста для настройки и запуска поисковой рекламы Google Ads (Search) для клининговой компании в Чикаго, США. Сайт: https://moveoutcleaningchicago.com/ Основное направление — уборка при переезде (Move Out / Move In Cleaning). Цель — получать целевые звонки и заявки от клиентов, которые...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-dfcaec70e39a8b",
+      "title": "Отчёт Ahrefs",
+      "url": "https://freelancehunt.com/project/zvit-ahrefs/1670667.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T12:21:44+00:00",
+      "summary": "Нужен отчет Ahrefs: Overview, Organic keywords, Organic Positions, Content gap, Organic competitors, Brand Radar Для следующих сайтов: snov.io apollo.io instantly.ai smartlead.ai",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f8fa94b216208e",
+      "title": "Бот для Kleinanzeigen",
+      "url": "https://freelancehunt.com/project/bot-dlya-kleinanzeigen/1670662.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-23T11:59:20+00:00",
+      "summary": "Нужен бот для Kleinanzeigen (Германия): мониторинг новых объявлений + мгновенная автоотправка первого сообщения.Как должно работать: Я задаю одну или несколько ссылок на поиск (с уже настроенными фильтрами на сайте). Бот постоянно следит за появлением новых объявлений по этим ссылкам. Как только появляется...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-967efae3f4069a",
       "title": "Нужно найти все ошибки на сайте shkolaradosti.ua - 700UAH",
@@ -21,23 +87,12 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-885cbb1e986d1d",
-      "title": "Ищем Full-Stack-разработчика на MODX",
-      "url": "https://freelancehunt.com/project/shukaemo-modx-full-stack-developer/1670650.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-23T09:46:22+00:00",
-      "summary": "Объявление для программиста Ищем MODX Full-Stack Developer Для разработки корпоративного B2B-сайта с каталогом промышленного оборудования ищем программиста с практическим опытом работы с MODX Revolution. Основные требования: Опыт разработки сайтов на MODX Revolution. Знание Templates, Chunks, Snippets,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "freelancehunt-c105b3ed37aa70",
-      "title": "Редизайн страниц сайта и брендинг в Figma: 3 страницы, постоянная работа (финтех) - 850EUR",
+      "title": "Редизайн и брендинг страниц сайта в Figma: 3 страницы, постоянная работа (финтех) - 850EUR",
       "url": "https://freelancehunt.com/project/website-pages-redesign-branding-figma/1670645.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
       "publishedAt": "2026-12-23T08:44:01+00:00",
-      "summary": "О проектеFP Markets — международный брокер, предоставляющий доступ к рынку Forex и CFD. Мы переводим наш сайт на новый бренд и ищем внешнего веб-дизайнера, который будет помогать нашей внутренней команде, когда она загружена работой.Это оплачиваемое тестовое задание на 3 страницы. Если всё пройдёт хорошо,...",
+      "summary": "О проекте FP Markets — международный форекс- и CFD-брокер. Мы переводим наш сайт на новый бренд и ищем опытного внешнего веб-дизайнера, который будет помогать нашей внутренней команде дизайнеров. В настоящее время у нас около 18 страниц сайта, которые необходимо переработать. Мы ищем надёжного партнёра...",
       "budget": 850,
       "currency": "EUR",
       "beginnerFriendly": false
@@ -105,39 +160,6 @@
       "publishedAt": "2026-12-22T08:58:08+00:00",
       "summary": "Подобрать/улучшить оптимальные теги title, description, h1, заголовки h1-6 для Главной и страницы основной функции Watermark photos. Подкорректировать заголовки чтобы сайт имел хорошую SEO-структуру соответствующую ключевым фразам. Сразу скажу - то, что я пробовал сделать сам с ИИ (учитываяосновные фразы...",
       "budget": 700,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-7c4a27f62986ff",
-      "title": "Ищу команду для создания простой доски объявлений (и дальнейшей технической поддержки)",
-      "url": "https://freelancehunt.com/project/ischu-komandu-dlya-sozdaniya-prostoy-doski/1670461.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-21T21:27:11+00:00",
-      "summary": "Ищу опытную команду (или сильного разработчика) для создания чистой, удобной и максимально простой в использовании доски объявлений для страны в Центральной Америке. Требование к общению:вся переписка, созвоны и обсуждение проекта — строго на русском языке. Главная задача и дизайн: • Сайт должен быть...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-8f730edcac7628",
-      "title": "Ищем креативного Web/UI/UX-дизайнера - 27000UAH",
-      "url": "https://freelancehunt.com/project/shukaemo-kreativnogo-web-ui-ux-dizaynera/1670454.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-21T20:33:39+00:00",
-      "summary": "Для международного проекта Continental Heritage Agency ищем талантливого веб-дизайнера для разработки индивидуального дизайна многостраничного сайта. Continental Heritage Agency — историческая онлайн-платформа для сообщества агентов Пинкертона, которая сейчас находится на этапе активной разработки. ...",
-      "budget": 27000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-fc0dc2e81b5c23",
-      "title": "Сделать пару чат-ботов на SendPulse. - 1000UAH",
-      "url": "https://freelancehunt.com/project/zrobiti-paru-chat-botiv-na-send/1670452.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-21T20:12:10+00:00",
-      "summary": "Здравствуйте! Нужно сделать одного чат-бота с анкетой в директе, которую человек заполнит, ответив на 3 вопроса, а мы получим её в Telegram. И ещё один — вопросы и ответы (второй чат-бот). Текст для 15 вопросов предоставлю, но нужно, чтобы человек возвращался к первому. Сколько будет стоить два...",
-      "budget": 1000,
       "currency": "UAH",
       "beginnerFriendly": false
     }
