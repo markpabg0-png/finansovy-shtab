@@ -1,14 +1,59 @@
 {
-  "updatedAt": "2026-12-24T11:35:36.585384+00:00",
+  "updatedAt": "2026-12-24T18:50:05.604107+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
   "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
+    "FL.ru: HTTP Error 403: Forbidden",
+    "Пишем24 41026: URLError"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-b63bef2a222f7c",
+      "title": "Контент-менеджер (WordPress) - 1000UAH",
+      "url": "https://freelancehunt.com/project/kontent-menedzher-wordpress/1670841.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-24T18:30:49+00:00",
+      "summary": "Ищу контент-менеджера для администрирования сайтов на WordPress с опытом работы: - хорошее знание панели администратора - базовые знания HTML и CSS - Elementor Нужно: - актуализировать контент на сайтах - публиковать статьи - создавать и наполнять новые страницы - добавлять страницы в меню В идеале,...",
+      "budget": 1000,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
+    {
+      "id": "freelancehunt-b89953ad7200a5",
+      "title": "Продвижение существующего сайта в Google Ads - 800UAH",
+      "url": "https://freelancehunt.com/project/prosuvannya-isnuyuchogo-saytu-google-ads/1670817.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-24T13:19:39+00:00",
+      "summary": "Продвижение существующего сайта и существующей рекламы в Google Ads выше конкурента без повышения ставки! Бюджет проекта ограничен 800 грн.",
+      "budget": 800,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-9714da3fdb997e",
+      "title": "Перенос интернет-магазина ocStore 2.3 на новый домен под ключ",
+      "url": "https://freelancehunt.com/project/perenesennya-internet-magazinu-ocstore-2-3-na-noviy/1670809.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-24T12:18:19+00:00",
+      "summary": "Нужно перенести действующий интернет-магазин на базе ocStore 2.3 со старого домена на новый. Хостинг остаётся прежним. Необходимо полностью сохранить функциональность, дизайн, структуру сайта, товары, клиентов, историю заказов, настройки и все установленные модули.Перечень необходимых работ 1. Перенос...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d87b2f2c7d530d",
+      "title": "Проверьте онлайн-сервис глазами владельца сайта (1 час) - 700UAH",
+      "url": "https://freelancehunt.com/project/perevirte-onlayn-servis-ochima-vlasnika-saytu/1670807.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-24T11:50:21+00:00",
+      "summary": "Представьте, что у вас есть сайт и вы хотите получать больше клиентов из Google и из ответов ИИ. Вы впервые зашли на https://yositeup.com/ru-ua/ и ничего о нём не знаете. Как именно всё делать, мы намеренно не объясняем. Разбирайтесь сами, как обычный посетитель. Если что-то непонятно, это не ваша ошибка,...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-6e6152c9a1ad0d",
       "title": "Разработка дизайна этикеток, визуальных материалов для сайта и баннеров для автохимии и бытовой химии",
@@ -18,17 +63,6 @@
       "summary": "Мы — украинский производитель профессиональной автохимии и бытовой химии под брендами ATOM и PinClean. В связи с расширением ассортимента ищем креативного графического дизайнера для долгосрочного сотрудничества на проектной основе. Основные задачи: Разработка дизайна этикеток для новых продуктов. Редизайн...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-eff5511bfa2f25",
-      "title": "Разработка сайта доставки суши и пиццы Sushi Ешь - 10000UAH",
-      "url": "https://freelancehunt.com/project/razrabotka-sayta-dostavki-sushi-pitstsyi/1670734.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-23T20:15:05+00:00",
-      "summary": "Ищу разработчика для создания современного сайта доставки суши, роллов, пиццы и шаурмы для ресторана Sushi Їж. Что нужно Современный дизайн сайта в фирменном стиле Sushi Їж. Адаптация для мобильных телефонов. Каталог товаров с категориями. Карточки товаров с фотографиями, составом, весом и ценой. Возможность...",
-      "budget": 10000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -106,28 +140,6 @@
       "summary": "О проекте FP Markets — международный форекс- и CFD-брокер. Мы переводим наш сайт на новый бренд и ищем опытного внешнего веб-дизайнера, который будет помогать нашей внутренней команде дизайнеров. В настоящее время у нас около 18 страниц сайта, которые необходимо переработать. Мы ищем надёжного партнёра...",
       "budget": 850,
       "currency": "EUR",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-034e1a7af01589",
-      "title": "Разработка сайта онлайн-школы Beauty Academy с личными кабинетами и системой продажи курсов",
-      "url": "https://freelancehunt.com/project/rozrobka-saytu-onlayn-shkoli-beauty-academy/1670638.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-23T07:34:10+00:00",
-      "summary": "Ищу разработчика для создания современной онлайн-школы в сфере красоты для продажи обучающих курсов по всей Украине. Необходимый функционал: Современный дизайн и адаптация для мобильных устройств. Каталог и продажа онлайн-курсов. Личные кабинеты учеников. Видеоуроки, PDF-материалы и электронные сертификаты....",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-5b74cc1a221c8e",
-      "title": "CARENYX",
-      "url": "https://freelancehunt.com/project/carenyx/1670582.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-22T16:46:29+00:00",
-      "summary": "Завершить и доработать существующий сайт во Framer для американского B2B-агентства Исправить проблемы с вёрсткой и отступами, а также проверить, чтобы мобильная версия корректно отображалась на iPhone и Android Настроить работу кнопок и контактных форм (например, ссылки на электронную почту или календарь)\\Критерии...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
