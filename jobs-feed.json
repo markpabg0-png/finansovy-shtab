@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:19:07.285279+00:00",
+  "updatedAt": "2026-12-25T11:36:18.410513+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -8,15 +8,26 @@
   "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-3179c7789b2ad6",
-      "title": "Сладкий неон - 5000UAH",
-      "url": "https://freelancehunt.com/project/solodkiy-neon/1670847.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-3f7e5e00184603",
+      "title": "Figma несколько экранов для приложения - 2000UAH",
+      "url": "https://freelancehunt.com/project/figma-neskolko-ekranov-dlya-prilozheniya/1670874.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-24T20:10:13+00:00",
-      "summary": "О проекте: Мы масштабируемся и открываем офлайн-пространство формата «3 в 1» — магазин сладостей «Солодкий неон», уютную мини-кофейню и детскую игровую зону. Сейчас ищем разработчика, который поможет перенести эту яркую неоновую концепцию в онлайн и запустить полноценный продающий сайт. Ассортимент и...",
-      "budget": 5000,
+      "publishedAt": "2026-12-25T10:15:39+00:00",
+      "summary": "Добрый день, необходимо отрисовать три варианта экрана для приложения. Нечто похожее на адвент-календарь. В приложении будет доступно получение подарков на ежедневной основе. Есть сгенерированные нейросетью образцы (прикреплены здесь же). Также нужно будет нарисовать схематически анимацию открытия окошка...",
+      "budget": 2000,
       "currency": "UAH",
       "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-cca4c7bcd1a146",
+      "title": "Комплексная доработка двух сайтов на WordPress: объединение тем, дизайн, безопасность, скорость - 20000UAH",
+      "url": "https://freelancehunt.com/project/kompleksne-doopratsyuvannya-dvoh-wordpress-saytiv-ob-ednannya-tem/1670864.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-25T07:59:09+00:00",
+      "summary": "Есть два WordPress-сайта автосервиса для рынков Украины и Польши (языки UA/PL/RU/EN). Они работают на двух отдельных копиях одной темы. Необходимо объединить их в единую кодовую базу, обновить дизайн, усилить защиту и наладить обработку заявок. 1. Объединение тем: общая родительская тема и две дочерние,...",
+      "budget": 20000,
+      "currency": "UAH",
+      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-bf1de484ce219e",
@@ -39,28 +50,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-b63bef2a222f7c",
-      "title": "Контент-менеджер (WordPress) - 1000UAH",
-      "url": "https://freelancehunt.com/project/kontent-menedzher-wordpress/1670841.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-24T18:30:49+00:00",
-      "summary": "Ищу контент-менеджера для администрирования сайтов на WordPress с опытом работы: - хорошее знание панели администратора - базовые знания HTML и CSS - Elementor Нужно: - актуализировать контент на сайтах - публиковать статьи - создавать и наполнять новые страницы - добавлять страницы в меню В идеале,...",
-      "budget": 1000,
-      "currency": "UAH",
-      "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-b89953ad7200a5",
-      "title": "Продвижение существующего сайта в Google Ads - 800UAH",
-      "url": "https://freelancehunt.com/project/prosuvannya-isnuyuchogo-saytu-google-ads/1670817.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-24T13:19:39+00:00",
-      "summary": "Продвижение существующего сайта и существующей рекламы в Google Ads выше конкурента без повышения ставки! Бюджет проекта ограничен 800 грн.",
-      "budget": 800,
-      "currency": "UAH",
-      "beginnerFriendly": false
     },
     {
       "id": "freelancehunt-9714da3fdb997e",
@@ -173,17 +162,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "freelancehunt-dfcaec70e39a8b",
-      "title": "Отчёт Ahrefs",
-      "url": "https://freelancehunt.com/project/zvit-ahrefs/1670667.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-23T12:21:44+00:00",
-      "summary": "Нужен отчет Ahrefs: Overview, Organic keywords, Organic Positions, Content gap, Organic competitors, Brand Radar Для следующих сайтов: snov.io apollo.io instantly.ai smartlead.ai",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-fb4b8dcbe33f85",
       "title": "Программа учета движения контейнеров на терминале (Бюджет: 150 000 ₽)",
       "url": "https://www.fl.ru/projects/5533274/programma-ucheta-dvijeniya-konteynerov-na-terminale.html",
@@ -203,17 +181,6 @@
       "summary": "Создание децентрализованного веб-приложения, позволяющего пользователям подключать криптокошельки, блокировать (стейкать) токены стандарта ERC-20 для получения пассивного...",
       "budget": 300000,
       "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-86fa9f2ee230f9",
-      "title": "Сайт + моб приложение (спецтехника, самосвалы, разнорабочие, диспетчерская)",
-      "url": "https://www.fl.ru/projects/5533244/sayt--mob-prilojenie-spetstehnika-samosvalyi-raznorabochie-dispetcherskaya.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-23T05:56:21+00:00",
-      "summary": "Здравствуй уважаемый специалист. Мы компания которая занимается содержанием межквартальных проездов (проезды, придомовые территории) в городе Петропавловске-Камчатском. Нам...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     },
     {
