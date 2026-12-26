@@ -1,24 +1,34 @@
 {
-  "updatedAt": "2026-12-25T18:46:16.243726+00:00",
+  "updatedAt": "2026-12-26T00:07:38.252895+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
   "errors": [
-    "FL.ru: HTTP Error 403: Forbidden",
-    "Пишем24 41075: URLError"
+    "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
     {
-      "id": "freelancehunt-885d57c1751572",
-      "title": "Настройка Google Ads для нового сайта: создание кабинета + запуск рекламы",
-      "url": "https://freelancehunt.com/project/nalashtuvannya-google-ads-dlya-novogo-saytu/1670909.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-869574750eaa5f",
+      "title": "Поиск, выкуп и восстановление дроп-доменов из Web Archive (.il, .co.il)",
+      "url": "https://freelancehunt.com/project/poisk-vyikup-vosstanovlenie-drop-domenov-iz/1670916.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-25T18:31:58+00:00",
-      "summary": "Ищу специалиста по контекстной рекламе для запуска Google Ads на новом сайте. Нужно создать/настроить рекламный кабинет и запустить первые кампании. Что нужно сделать: Создать или настроить аккаунт Google Ads, подключить платёжный профиль. Подключить/проверить GA4 и Google Tag Manager, настроить отслеживание...",
+      "publishedAt": "2026-12-25T21:30:54+00:00",
+      "summary": "Ищем опытного специалиста по поиску, приобретению и техническому восстановлению дроп-доменов для долгосрочного сотрудничества. Работа исключительно с израильским рынком, доменными зонами .il и .co.il. Основные задачи: Систематический поиск освобождающихся и освободившихся доменов. Анализ истории доменов...",
       "budget": 0,
       "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-ee183e04fca51a",
+      "title": "Ищу опытного программиста для разработки приложения и сайта - 100USD",
+      "url": "https://freelancehunt.com/project/ischu-opyitnogo-programmista-dlya-razrabotki-prilozheniya/1670911.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-25T19:06:37+00:00",
+      "summary": "Ищу опытного программиста для разработки приложения RESTORAN BONUS. Нужно создать систему лояльности с интеграцией в терминал. Основные функции: Регистрация по номеру телефона. Индивидуальный QR-код клиента. Начисление 10% бонусов после оплаты. Оплата до 100% следующего счёта бонусами. Личный кабинет...",
+      "budget": 100,
+      "currency": "USD",
       "beginnerFriendly": false
     },
     {
@@ -107,17 +117,6 @@
       "summary": "Мы — украинский производитель профессиональной автохимии и бытовой химии под брендами ATOM и PinClean. В связи с расширением ассортимента ищем креативного графического дизайнера для долгосрочного сотрудничества на проектной основе. Основные задачи: Разработка дизайна этикеток для новых продуктов. Редизайн...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-02d1064769df0b",
-      "title": "Закупка и размещение вечных ссылок на качественных донорах (Украина) - 3000UAH",
-      "url": "https://freelancehunt.com/project/zakupivlya-ta-rozmischennya-vichnih-posilan-na/1670722.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-23T19:32:14+00:00",
-      "summary": "Здравствуйте! Ищу опытного линкбилдера для первоначального наращивания ссылочной массы для сайта автомобильной тематики (техосмотр / ОТК, сертификация автомобилей из Европы и США, ЕКМТ, оформление). Географическая привязка — Закарпатская область (Ужгород и район) и общенациональные автомобильные ресурсы.Что...",
-      "budget": 3000,
-      "currency": "UAH",
       "beginnerFriendly": false
     }
   ]
