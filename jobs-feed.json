@@ -1,14 +1,26 @@
 {
-  "updatedAt": "2026-12-27T20:43:30.081277+00:00",
+  "updatedAt": "2026-12-28T06:46:58.324089+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
   "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
+    "FL.ru: HTTP Error 403: Forbidden",
+    "Пишем24 41038: URLError"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-9d81e791eab0c3",
+      "title": "Оптимизация хостинга компании и миграция сайтов и почты (nazwa.pl, home.pl)",
+      "url": "https://freelancehunt.com/project/optimizatsiya-hostingu-kompaniyi-ta-migratsiya-saytiv/1671110.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-28T06:30:06+00:00",
+      "summary": "Здравствуйте! У нашей компании сейчас 3 отдельных сервера на двух хостингах: nazwa.pl и home.pl. Из-за этого расходы распределены неоптимально, а управлять всем неудобно. Ищем исполнителя, который проанализирует текущее состояние, предложит оптимальное решение и полностью выполнит перенос. ЧТО НУЖНО...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-f1c26fd90f81d3",
       "title": "Ищу специалиста по лидогенерации / долгосрочное сотрудничество - 18000UAH",
