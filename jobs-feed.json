@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:40:17.827705+00:00",
+  "updatedAt": "2026-12-29T22:15:07.330193+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -9,6 +9,50 @@
     "FL.ru: HTTP Error 403: Forbidden"
   ],
   "jobs": [
+    {
+      "id": "freelancehunt-803fbd5fa4baad",
+      "title": "Telegram-бот для продажи цифровых товаров с автоматизацией работы с двумя поставщиками - 12000UAH",
+      "url": "https://freelancehunt.com/project/telegram-bot-dlya-prodazhu-tsifrovih-tovariv/1671387.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-29T21:32:39+00:00",
+      "summary": "Ищу разработчика для создания Telegram-бота по продаже цифровых товаров (Telegram Stars, Premium, игровые товары и т. д.). Необходимый функционал: • Автоматизация закупки и выдачи товаров через двух поставщиков — Fragment и Lolzteam Market. • Автоматическая оплата криптовалютой, желательно через...",
+      "budget": 12000,
+      "currency": "UAH",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-f7974cd7f9f5ea",
+      "title": "Рекламный рилс сайта",
+      "url": "https://freelancehunt.com/project/reklamniy-rils-saytu/1671370.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-29T19:30:45+00:00",
+      "summary": "Нужно разработать рилс о нашем сайте для рекламы платформы. Без ИИ Нужно рассказать, что скоро у нас 2-й этап открытого бета-тестирования сайта И мы приглашаем всех желающих присоединиться и занять первые места",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-bc9446974f6e91",
+      "title": "Настройка рекламы в Google для онлайн-школы английского языка English Tonight Online",
+      "url": "https://freelancehunt.com/project/nalashtuvannya-reklami-google-dlya-onlayn-shkoli/1671325.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-29T14:23:47+00:00",
+      "summary": "Добрый день! Ищу специалиста по настройке контекстной рекламы в Google Ads для привлечения студентов в онлайн-школу английского языка English Tonight Online. Сайт школы — https://english-today.kh.ua/ Сейчас я нахожусь на этапе запуска собственного образовательного проекта. Хочу протестировать спрос на...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-d132f450504271",
+      "title": "Вычитка 4 текстов на чешском языке",
+      "url": "https://freelancehunt.com/project/vichitka-tekstiv-cheskoyu-movoyu/1671303.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-29T12:35:03+00:00",
+      "summary": "Ищем редактора или корректора, который вычитает 4 готовых текста на чешском языке для сайта логистической компании. Объём: около 25 600 символов с пробелами (3 700 слов). Темы: логистика косметики, таможенное представительство, морские перевозки. Что нужно сделать: – исправить грамматические, орфографические...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
     {
       "id": "freelancehunt-c03e83bd43a778",
       "title": "Реклама товаров интернет-магазина (Косметика, Препараты) Google Ads (Shopping) - 9000UAH",
@@ -63,17 +107,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-60c78a2ccbc955",
-      "title": "Доработка страниц каталога и категорий WooCommerce (WordPress, UX/UI, калькулятор)",
-      "url": "https://freelancehunt.com/project/doopratsyuvannya-storinok-katalogu-ta-kategoriy-woocommerce/1671147.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-28T10:46:19+00:00",
-      "summary": "Доработать страницы категорий товаров и страницу каталога «Продукция» по тому же принципу, что и карточку товара: на каждой странице есть путь через корзину и путь через заявку. Это косметические правки, а не полная переработка страниц. Нужно учитывать UX/UI-дизайн. Страницы категорий и каталога должны...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     }
   ]
 }
