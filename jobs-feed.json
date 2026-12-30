@@ -1,22 +1,57 @@
 {
-  "updatedAt": "2026-12-30T16:13:06.300199+00:00",
+  "updatedAt": "2026-12-30T22:11:54.171978+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [],
+  "errors": [
+    "FL.ru: HTTP Error 403: Forbidden"
+  ],
   "jobs": [
     {
-      "id": "freelancehunt-6264908459b220",
-      "title": "Удаление вредоносного кода с сайта на хостинге SiteGround - 25EUR",
-      "url": "https://freelancehunt.com/project/udalenie-vredonosnogo-koda-sayta-na/1671491.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-9ad8a98796d65a",
+      "title": "Парсер + Telegram-бот - 350PLN",
+      "url": "https://freelancehunt.com/project/parser-tg-bot/1671510.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2026-12-30T15:57:39+00:00",
-      "summary": "Необходимо срочно очистить сайт на хостинге SiteGround от вредоносного кода и предотвратить его блокировку. Удалить вредоносный код и восстановить работоспособность заражённых файлов. Устранить уязвимости, принять меры для предотвращения повторного заражения. Провести повторное сканирование и убедиться,...",
-      "budget": 25,
-      "currency": "EUR",
+      "publishedAt": "2026-12-30T19:48:32+00:00",
+      "summary": "Всех с наступающим! С Новым годом! Нужно раз в 24 часа, как только начинается новый аукцион. Сайт auto1.com Парсить: фото, видео, информацию об автомобиле и стоимость доставки в Польшу. Всё это должно быть ответом на запрос в Telegram-боте. + Подключить платёжную систему Monobank. С созданием бота...",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-379449672c4db6",
+      "title": "Сайт-онлайн-агрегатор радиостанций (база) для прослушивания радио.",
+      "url": "https://freelancehunt.com/project/sayt-onlayn-agregaor-radiostantsiy-baza-dlya/1671506.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-30T19:02:55+00:00",
+      "summary": "В повседневной жизни я слушаю радио почти круглосуточно, и давно хочу создать собственный онлайн-каталог радиостанций. Причём сразу с расчётом на высокие нагрузки. Думаю, сервис Online Radio Box станет отличным наглядным примером (образцом и аналогом всех идей), чтобы понять, что планируется. На сайте...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-8ea8846a5c083d",
+      "title": "BILE MARKET",
+      "url": "https://freelancehunt.com/project/bile-market/1671504.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-30T18:23:42+00:00",
+      "summary": "ВАКАНСИЯ | WEB-DEVELOPER / FULL-STACK DEVELOPER BILE MARKET — создаём новый цифровой маркетплейс Туркменистана. Мы ищем опытного разработчика или команду разработчиков, готовых присоединиться к созданию современной e-commerce платформы с нуля. Наша цель — создать полноценную экосистему онлайн-покупок,...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-9194022d8526d1",
+      "title": "Meta Ads, Facebook и Instagram",
+      "url": "https://freelancehunt.com/project/meta-ads-facebook-instagram/1671502.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-30T18:12:10+00:00",
+      "summary": "Ищем человека, который будет помогать нам рекламировать наш новый сайт. Для начала протестируем ваш метод продвижения сайта, затем будем заказывать больший объем работ. Мы небольшая команда, поэтому не предлагайте космические суммы. Спасибо. Сейчас у нас есть только видео, готовые к рекламе.",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-c84f35ae36cabc",
@@ -41,6 +76,17 @@
       "beginnerFriendly": false
     },
     {
+      "id": "freelancehunt-86ad65071e6e7a",
+      "title": "Таргетолог для рекламы разработки сайтов в Instagram и TikTok",
+      "url": "https://freelancehunt.com/project/targetolog-dlya-reklami-rozrobki-saytiv/1671452.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2026-12-30T12:04:40+00:00",
+      "summary": "Задача: запустить тестовую рекламу услуг по разработке сайтов в Instagram и Facebook на Бельгию и вести её в течение двух недель.Что должен сделать исполнитель: Создать и настроить рекламный кабинет на нашу компанию Подобрать аудиторию — местный бизнес в Бельгии Подготовить 3–5 объявлений, тексты и изображения...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
       "id": "freelancehunt-d3f7173ed6531f",
       "title": "Реклама для строительной компании - 10000UAH",
       "url": "https://freelancehunt.com/project/reklama-dlya-budivelnoyi-kompaniyi/1671443.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -50,17 +96,6 @@
       "budget": 10000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-1f4e172bd0b8f5",
-      "title": "Удаление ненужных сообщений в восстановленном архиве переписок ВК",
-      "url": "https://www.fl.ru/projects/5533845/udalenie-nenujnyih-soobscheniy-v-vosstanovlennom-arhive-perepisok-vk.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-30T11:08:19+00:00",
-      "summary": "«У меня есть экспортированный из VK HTML-архив переписки (мой собственный). Нужно локально удалить несколько HTML-блоков сообщений из определённых диалоговых файлов. Результат...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     },
     {
       "id": "freelancehunt-e653ca0cef0ab8",
@@ -96,17 +131,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-01e30c030af729",
-      "title": "Удаление сообщений из архива переписки ВК",
-      "url": "https://www.fl.ru/projects/5533829/udalenie-soobscheniy-iz-arhiva-perepiski-vk.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-30T06:32:50+00:00",
-      "summary": "«У меня есть экспортированный из VK HTML-архив переписки (мой собственный). Нужно локально удалить несколько HTML-блоков сообщений из определённых диалоговых файлов. Результат...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
       "id": "freelancehunt-bc9446974f6e91",
       "title": "Настройка рекламы в Google для онлайн-школы английского языка English Tonight Online",
       "url": "https://freelancehunt.com/project/nalashtuvannya-reklami-google-dlya-onlayn-shkoli/1671325.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
@@ -115,17 +139,6 @@
       "summary": "Добрый день! Ищу специалиста по настройке контекстной рекламы в Google Ads для привлечения студентов в онлайн-школу английского языка English Tonight Online. Сайт школы — https://english-today.kh.ua/ Сейчас я нахожусь на этапе запуска собственного образовательного проекта. Хочу протестировать спрос на...",
       "budget": 0,
       "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-c03e83bd43a778",
-      "title": "Реклама товаров интернет-магазина (Косметика, Препараты) Google Ads (Shopping) - 9000UAH",
-      "url": "https://freelancehunt.com/project/reklama-tovarov-internet-magazina-kosmetika-preparatyi-google/1671300.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-29T12:25:37+00:00",
-      "summary": "Настройка гугл рекламы для продажи товаров. Косметика, Препараты и так далее. Сайт - skini.gg Нужен человек с опытом рекламы в этой нише, или похожей. Но главное е-комерс. На данном этапе сам настраивал рекламу с помощью ИИ. Результаты есть, реклама себя окупает. Но хочу увеличить обьемы. По оплате предложение...",
-      "budget": 9000,
-      "currency": "UAH",
       "beginnerFriendly": false
     },
     {
@@ -149,237 +162,6 @@
       "budget": 12000,
       "currency": "UAH",
       "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-e12bc4c56637a7",
-      "title": "Расширение прав управления заявками",
-      "url": "https://www.fl.ru/projects/5533732/rasshirenie-prav-upravleniya-zayavkami.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-29T04:49:47+00:00",
-      "summary": "Необходимо получить доступ к административной части сайта, чтобы обеспечить возможность самостоятельного подтверждения поступающих заявок по биометрии или сделать способом...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-36c67bf9a28332",
-      "title": "Скачать видео",
-      "url": "https://www.fl.ru/projects/5533744/skachat-video.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-28T21:04:25+00:00",
-      "summary": "Всем привет! Нужно скачать в интернете сериал на фр языке без субтитров, RANI на фр я купила диск но он защищен от копирования... как и сайт на котором он есть онлайн Сериал...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-e2023bdebbc373",
-      "title": "Сборка No-Code платформы для онлайн-тестирования по английскому языку + автоматическая выдача сертификатов - 15000UAH",
-      "url": "https://freelancehunt.com/project/zbirka-no-code-platformi-onlayn-testuvannya-angliyskoyi-movi/1671226.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-28T18:30:54+00:00",
-      "summary": "Необходимо собрать MVP-платформу «под ключ» для проведения платного специализированного онлайн-экзамена по английскому языку (интерфейс строго на английском языке, минималистичный международный стиль по аналогии с Duolingo English Test / Coursera / TestCEFR). Логика воронки для пользователя: Заходит...",
-      "budget": 15000,
-      "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-1ce6c0cbb10dc6",
-      "title": "Подключить прием оплаты на сайт",
-      "url": "https://www.fl.ru/projects/5533712/podklyuchit-priem-oplatyi-na-sayt.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-28T14:01:36+00:00",
-      "summary": "Есть готовый сайт. Нужно подключить приём оплаты через российского платёжного провайдера Т-Банк и синхронизировать платежи с CRM. Состав работ 1. Подключение платёжного...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-2d29524945ccfa",
-      "title": "Спарсить и наполнить маректплейс товаров и услуг 200 стран",
-      "url": "https://www.fl.ru/projects/5533669/sparsit-i-napolnit-marektpleys-tovarov-i-uslug-200-stran.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-28T06:14:57+00:00",
-      "summary": "Задание: разработать систему международного наполнения (Laravel) товарами, услугами, компаниями и тендерами. Суть: автоматический поиск сайтов-доноров по странам и отраслям;...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-bb5856efa4c5c3",
-      "title": "Создать чекер",
-      "url": "https://www.fl.ru/projects/5533567/sozdat-cheker-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-26T12:54:33+00:00",
-      "summary": "Нужно создать чекер для сервиса гифт карт. Что бы работал по API анти-бот/капча/фингерпринтинг присутствуют, нужно это обходить чекер должен корректно отправлять запросы и...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-c5b3108fc657ee",
-      "title": "Чат-бот",
-      "url": "https://www.fl.ru/projects/5533524/chat-bot.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-25T17:20:04+00:00",
-      "summary": "Чат-бот в Макс, который будет присылать сообщения о пересечении ценой SМА50",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-351e91975debde",
-      "title": "Требуется создать парсер вакансий",
-      "url": "https://www.fl.ru/projects/5533513/trebuetsya-sozdat-parser-vakansiy-.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-25T14:23:08+00:00",
-      "summary": "Нужен сервис или бот для получения актуальных вакансий с любых специализирвоанных ресурсов или ТГ каналов про работу. Точно нужны: - специализация (если есть) - название...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-b00a4f7a34955d",
-      "title": "Связать две формы сайта, Битрикс24 и оплату",
-      "url": "https://www.fl.ru/projects/5533378/svyazat-dve-formyi-sayta-bitriks24-i-oplatu.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-24T07:03:07+00:00",
-      "summary": "Заказчик хочет видеть путь каждой заявки от формы до оплаты. Менеджеру важно сразу заметить обращение без ответственного и понять, к какой сделке относится платёж. Две формы,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-42d07369a375f3",
-      "title": "Выгрузка из Keys.so 2 домена",
-      "url": "https://www.fl.ru/projects/5533375/vyigruzka-iz-keysso-2-domena.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-24T06:16:48+00:00",
-      "summary": "1. Объявления в РСЯ — все доступные регионы, включая архивные объявления. 2. Запросы сайта в контекстной рекламе — по всем доступным региональным базам. 3. Объявления сайта в...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-1b979605a52540",
-      "title": "Создать функционал самостоятельной загрузки, редактирования и публикации готовых HTML-лендингов.",
-      "url": "https://www.fl.ru/projects/5533328/sozdat-funktsional-samostoyatelnoy-zagruzki-redaktirovaniya-i-publikatsii-gotovyih-html-lendingov.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-23T15:38:54+00:00",
-      "summary": "Необходимо реализовать на действующем сайте функционал самостоятельной загрузки, редактирования и публикации готовых HTML-лендингов через административную панель. Разработка...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
-    },
-    {
-      "id": "fl.ru-c7fab33ec94ed8",
-      "title": "Crypto приложение (Бюджет: 300 000 ₽)",
-      "url": "https://www.fl.ru/projects/5533265/crypto--prilojenie.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-23T07:22:19+00:00",
-      "summary": "Создание децентрализованного веб-приложения, позволяющего пользователям подключать криптокошельки, блокировать (стейкать) токены стандарта ERC-20 для получения пассивного...",
-      "budget": 300000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-45ad047d054bf1",
-      "title": "Бот для Max",
-      "url": "https://www.fl.ru/projects/5533171/bot-dlya-max.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-22T08:21:25+00:00",
-      "summary": "Создать чат-бота в MAX для проверки заявок в CRM, получения ссылок на модели техники и просмотра её наличия.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-5b6fdf9da9ada8",
-      "title": "Разработка веб-приложения «Дашборд продаж» (учет товаров, выручки и аналитика) по готовому прототипу",
-      "url": "https://www.fl.ru/projects/5533138/razrabotka-veb-prilojeniya-dashbord-prodaj-uchet-tovarov-vyiruchki-i-analitika-po-gotovomu-prototipu.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-21T20:33:05+00:00",
-      "summary": "Требуется разработать адаптивное веб-приложение (MVP) для учета продаж и аналитики. Есть готовый визуальный прототип (предоставлю ссылку и скриншоты). Основной функционал: 1....",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-a5a06626c464af",
-      "title": "Создать телеграм бота",
-      "url": "https://www.fl.ru/projects/5533036/sozdat-telegram-bota.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-21T06:09:37+00:00",
-      "summary": "Нужен разработчик (Python) для создания Telegram-бота по подбору авто из Китая. Задача: 1. Парсинг объявлений об авто с китайского сайта [указать точную ссылку, например,...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-66bd9c73b973c8",
-      "title": "Разработка B2B-сервиса поиска по базам (Excel) с ИИ-чатом и оплатой под ключ",
-      "url": "https://www.fl.ru/projects/5533031/razrabotka-b2b-servisa-poiska-po-bazam-excel-s-ii-chatom-i-oplatoy-pod-klyuch.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-21T06:09:16+00:00",
-      "summary": "Нужно с нуля разработать и запустить на российском сервере B2B веб-сервис интеллектуального поиска по закрытым таблицам (Excel/CSV) с умным ИИ-чатом (RAG) и продажей платных...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-63aee46c29154c",
-      "title": "проект для инвестиций (для всех)",
-      "url": "https://www.fl.ru/projects/5533015/proekt-dlya-investitsiy.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-20T15:40:27+00:00",
-      "summary": "Всем привет! Ищу проект для инвестиций. Если вы уже сделали продукт, но для роста или запуска не хватает финансирования - прочитайте до конца. Кого ищу в первую очередь: Тех, кто уже создал что-то руками. Мне не интересны идеи на словах или красивые презентации. Нужен работающий продукт, MVP или хотя бы прототип, который можно потрогать. Отлично, если уже есть пользователи или первые продажи. Проекты, которые встали ",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-69320625576df8",
-      "title": "Администрирование сервера (для всех)",
-      "url": "https://www.fl.ru/projects/5532389/administrirovanie-servera.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-14T05:44:06+00:00",
-      "summary": "Сервер компорметирован, похоже на Web shell найти причину взлома Стоимость договорная",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-a20ffa1cfcf02c",
-      "title": "Написать бота для распределения бюджета",
-      "url": "https://www.fl.ru/projects/5532035/napisat-bota-dlya-raspredeleniya-byudjeta.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-10T06:57:50+00:00",
-      "summary": "Нужен бот на Pyrus для проверки бюджетов при согласовании платежей ТЗ имеется",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-2d22e09fe38da5",
-      "title": "Front-end разработчик для автомобильного сайта - фронт (HTML5, CSS3, JS, jQuery, Angular, Vue, PHP7) (Бюджет: 30 000 ₽, для всех)",
-      "url": "https://www.fl.ru/projects/5384118/front-end-razrabotchik-dlya-avtomobilnogo-sayta---front-html5-css3-js-jquery-angular-vue-php7.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-09T10:41:57+00:00",
-      "summary": "Требуется взять автомобильный сайт каталог на доработку (front-end). Нужен веб-разработчик фронт (HTML5, CSS3, JS, свой шаблонизатор, jQuery 1.11, иногда AngularJS 1.7, иногда Vue 2.5). Блок на 30 часов. Сам сайт PHP 7.0, свой движок, MySQL. Нужен человек с опытом, кому будет интересно заниматься такими вопросами как - верстка frontend. В ответе пишите цену часа для ориентира. А так же ориентир по времени по фронт-за",
-      "budget": 30000,
-      "currency": "RUB",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-67a70ac86e1134",
-      "title": "Накрутка опыта frontend разработчику и легенда для трудоустройства (для всех)",
-      "url": "https://www.fl.ru/projects/5531795/nakrutka-opyita-frontend-razrabotchiku-i-legenda-dlya-trudoustroystva.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-08T05:17:56+00:00",
-      "summary": "Нужно накрутить опыт джуну до 3 лет и более, а также придумать легенду для трудоустройства. Стек: js(typescript), html, css, react, redux, rtk query + на ваше усмотрение что необходимо добавить.",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": true
     }
   ]
 }
