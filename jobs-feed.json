@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-29T22:15:07.330193+00:00",
+  "updatedAt": "2026-12-30T06:39:05.285764+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
   "errors": [
-    "FL.ru: HTTP Error 403: Forbidden"
+    "FL.ru: HTTP Error 403: Forbidden",
+    "Пишем24: <urlopen error timed out>"
   ],
   "jobs": [
     {
@@ -95,17 +96,6 @@
       "summary": "Необходимо собрать MVP-платформу «под ключ» для проведения платного специализированного онлайн-экзамена по английскому языку (интерфейс строго на английском языке, минималистичный международный стиль по аналогии с Duolingo English Test / Coursera / TestCEFR). Логика воронки для пользователя: Заходит...",
       "budget": 15000,
       "currency": "UAH",
-      "beginnerFriendly": false
-    },
-    {
-      "id": "freelancehunt-427f45f508e2c1",
-      "title": "Разработка Telegram Mini App (дейтинг-сервис для украинцев в Польше) под ключ - 4000PLN",
-      "url": "https://freelancehunt.com/project/razrabotka-telegram-mini-app-deyting-servis-dlya/1671217.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-28T17:29:49+00:00",
-      "summary": "Ищу опытного Fullstack-разработчика (или мини-команду с UI/UX-дизайнером) для создания MVP приложения знакомств в формате Telegram Mini App (TMA) с привязкой к Telegram-боту.Суть проекта: Аналог Tinder/Badoo внутри Telegram для украинской аудитории в Польше. На первом этапе монетизации и платежных шлюзов...",
-      "budget": 0,
-      "currency": null,
       "beginnerFriendly": false
     }
   ]
