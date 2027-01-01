@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2027-01-01T01:26:18.615969+00:00",
+  "updatedAt": "2027-01-01T12:53:47.748945+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [],
+  "errors": [
+    "Пишем24: <urlopen error timed out>"
+  ],
   "jobs": [
+    {
+      "id": "fl.ru-8cad33d3b3e327",
+      "title": "Разработка мультивалютной системы управленческого финансового учёта",
+      "url": "https://www.fl.ru/projects/5533888/razrabotka-multivalyutnoy-sistemyi-upravlencheskogo-finansovogo-uchta.html",
+      "source": "FL.ru",
+      "publishedAt": "2027-01-01T07:08:37+00:00",
+      "summary": "Нужна единая веб-система для управленческого учёта группы компаний. Она должна объединить данные из таблиц, банков, платёжных сервисов и внутренних систем, автоматизировать...",
+      "budget": 0,
+      "currency": null,
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-4150552bf1ad09",
+      "title": "Из Figma в HTML/CSS - 55USD",
+      "url": "https://freelancehunt.com/project/figma-html-css/1671604.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2027-01-01T06:13:50+00:00",
+      "summary": "Редизайн одностраничного сайта в сфере здравоохранения. Необходимо сверстать его в HTML/CSS с точностью до пикселя. Файл Figma доступен.",
+      "budget": 55,
+      "currency": "USD",
+      "beginnerFriendly": true
+    },
     {
       "id": "freelancehunt-aea596e3acd779",
       "title": "Лендинг на WordPress - 7000UAH",
@@ -168,17 +192,6 @@
       "source": "FL.ru",
       "publishedAt": "2026-12-29T04:49:47+00:00",
       "summary": "Необходимо получить доступ к административной части сайта, чтобы обеспечить возможность самостоятельного подтверждения поступающих заявок по биометрии или сделать способом...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
-      "id": "fl.ru-36c67bf9a28332",
-      "title": "Скачать видео",
-      "url": "https://www.fl.ru/projects/5533744/skachat-video.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-28T21:04:25+00:00",
-      "summary": "Всем привет! Нужно скачать в интернете сериал на фр языке без субтитров, RANI на фр я купила диск но он защищен от копирования... как и сайт на котором он есть онлайн Сериал...",
       "budget": 0,
       "currency": null,
       "beginnerFriendly": false
@@ -347,17 +360,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "fl.ru-52f5ca528c6d0a",
-      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
-      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-06T04:26:38+00:00",
-      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
-      "budget": 70000,
-      "currency": "RUB",
-      "beginnerFriendly": false
     }
   ]
 }
