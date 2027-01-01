@@ -1,14 +1,34 @@
 {
-  "updatedAt": "2027-01-01T12:53:47.748945+00:00",
+  "updatedAt": "2027-01-01T22:18:50.657988+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
     "Пишем24"
   ],
-  "errors": [
-    "Пишем24: <urlopen error timed out>"
-  ],
+  "errors": [],
   "jobs": [
+    {
+      "id": "freelancehunt-db1b9fd9440b9e",
+      "title": "Целевая аудитооия - 25USD",
+      "url": "https://freelancehunt.com/project/tselevaya-auditooiya/1671621.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2027-01-01T14:10:31+00:00",
+      "summary": "Кто сможет помочь привлеч целевую аудиторию. Желательно пользователей которым это реально нужно. Спасибо. https://cargomanager.co.il/landing",
+      "budget": 25,
+      "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-78e46ae76c62be",
+      "title": "Требуются 15 тестировщиков Android на 14 дней (закрытое тестирование Google Play) - 700UAH",
+      "url": "https://freelancehunt.com/project/potribni-testuvalnikiv-android-na/1671617.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2027-01-01T13:34:30+00:00",
+      "summary": "Ищем 15 человек с телефонами Android для закрытого тестирования бесплатного приложения с играми «Раунд» (сайт raund.com.ua) в Google Play. Работа простая: установить приложение, не удалять его в течение 14 дней и понемногу играть. Опыт тестирования не требуется. Бюджет — 700 грн. Это оплата одному человеку...",
+      "budget": 700,
+      "currency": "UAH",
+      "beginnerFriendly": true
+    },
     {
       "id": "fl.ru-8cad33d3b3e327",
       "title": "Разработка мультивалютной системы управленческого финансового учёта",
@@ -173,17 +193,6 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
-    },
-    {
-      "id": "freelancehunt-bc9446974f6e91",
-      "title": "Настройка рекламы в Google для онлайн-школы английского языка English Tonight Online",
-      "url": "https://freelancehunt.com/project/nalashtuvannya-reklami-google-dlya-onlayn-shkoli/1671325.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
-      "source": "Freelancehunt",
-      "publishedAt": "2026-12-29T14:23:47+00:00",
-      "summary": "Добрый день! Ищу специалиста по настройке контекстной рекламы в Google Ads для привлечения студентов в онлайн-школу английского языка English Tonight Online. Сайт школы — https://english-today.kh.ua/ Сейчас я нахожусь на этапе запуска собственного образовательного проекта. Хочу протестировать спрос на...",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
     },
     {
       "id": "fl.ru-e12bc4c56637a7",
