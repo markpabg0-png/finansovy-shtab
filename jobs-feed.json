@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:18:50.657988+00:00",
+  "updatedAt": "2027-01-02T06:33:20.932537+00:00",
   "sources": [
     "FL.ru",
     "Freelancehunt",
@@ -8,14 +8,25 @@
   "errors": [],
   "jobs": [
     {
-      "id": "freelancehunt-db1b9fd9440b9e",
-      "title": "Целевая аудитооия - 25USD",
-      "url": "https://freelancehunt.com/project/tselevaya-auditooiya/1671621.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "id": "freelancehunt-5162b90545e3d2",
+      "title": "Сервис криптовалютных платежей - 300USD",
+      "url": "https://freelancehunt.com/project/cryptopayments-service/1671660.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
       "source": "Freelancehunt",
-      "publishedAt": "2027-01-01T14:10:31+00:00",
-      "summary": "Кто сможет помочь привлеч целевую аудиторию. Желательно пользователей которым это реально нужно. Спасибо. https://cargomanager.co.il/landing",
-      "budget": 25,
+      "publishedAt": "2027-01-02T01:53:15+00:00",
+      "summary": "Ищем опытного разработчика, который исправит обнаружение платежей в Solana в существующем шлюзе для приёма платежей в криптовалюте. Требования: Отличное знание Next.js и JavaScript/TypeScript. Опыт работы с блокчейном Solana, RPC API и мониторингом транзакций. Найти и исправить проблему с автоматическим...",
+      "budget": 300,
       "currency": "USD",
+      "beginnerFriendly": false
+    },
+    {
+      "id": "freelancehunt-b576d3cb510e1d",
+      "title": "Сайт по Онлайн Ведению",
+      "url": "https://freelancehunt.com/project/sayt-po-onlayn-vedeniyu/1671654.html?utm_source=rss&utm_medium=feed&utm_campaign=new_projects",
+      "source": "Freelancehunt",
+      "publishedAt": "2027-01-02T00:37:03+00:00",
+      "summary": "Ищу человека который мог бы сделать мне сайт . Я персональный тренер, сейчас тренирую и оналцн, хотел бы сделать сайт через который я б могу раотатать со суоими подопечными",
+      "budget": 0,
+      "currency": null,
       "beginnerFriendly": false
     },
     {
@@ -316,17 +327,6 @@
       "beginnerFriendly": false
     },
     {
-      "id": "fl.ru-5b6fdf9da9ada8",
-      "title": "Разработка веб-приложения «Дашборд продаж» (учет товаров, выручки и аналитика) по готовому прототипу",
-      "url": "https://www.fl.ru/projects/5533138/razrabotka-veb-prilojeniya-dashbord-prodaj-uchet-tovarov-vyiruchki-i-analitika-po-gotovomu-prototipu.html",
-      "source": "FL.ru",
-      "publishedAt": "2026-12-21T20:33:05+00:00",
-      "summary": "Требуется разработать адаптивное веб-приложение (MVP) для учета продаж и аналитики. Есть готовый визуальный прототип (предоставлю ссылку и скриншоты). Основной функционал: 1....",
-      "budget": 0,
-      "currency": null,
-      "beginnerFriendly": false
-    },
-    {
       "id": "fl.ru-69320625576df8",
       "title": "Администрирование сервера (для всех)",
       "url": "https://www.fl.ru/projects/5532389/administrirovanie-servera.html",
@@ -369,6 +369,17 @@
       "budget": 0,
       "currency": null,
       "beginnerFriendly": true
+    },
+    {
+      "id": "fl.ru-52f5ca528c6d0a",
+      "title": "Доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL (Бюджет: 70 000 ₽)",
+      "url": "https://www.fl.ru/projects/5388322/dorabotat-skript-sformirovannyiy-s-pomoschyu-ii-javascript--canvas-html5--php--mysql.html",
+      "source": "FL.ru",
+      "publishedAt": "2026-12-06T04:26:38+00:00",
+      "summary": "Необходимо доработать скрипт сформированный с помощью ИИ (javascript + canvas (html5) + php + MySQL. Для исправления кода можете так же использовать ИИ, однако старайтесь...",
+      "budget": 70000,
+      "currency": "RUB",
+      "beginnerFriendly": false
     }
   ]
 }
